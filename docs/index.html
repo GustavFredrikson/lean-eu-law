@@ -175,7 +175,7 @@
         <select id="f-kind">
           <option value="all">All fault types</option>
           <option value="actInactive">Cited statute repealed</option>
-          <option value="inactive">Cited § or chapter repealed</option>
+          <option value="inactive">Cited article repealed</option>
         </select>
       </div>
       <div class="pills" id="f-ctx-pills">
@@ -294,7 +294,7 @@ const SRC_BASE = "https://github.com/lexifina/european-union-law/tree/773972bb09
 const fmt = n => Number(n).toLocaleString("en-US");
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const leanUrl = mod => `${REPO}/blob/main/${mod.replaceAll('.', '/')}.lean`;
-const fmtPar = p => !p || p === "ingress" ? "" : p.startsWith("kap-") ? `${p.slice(4)} Art.` : p.includes(":") ? `${p.split(":")[0]} Art. ${p.split(":")[1]} §` : `${p} §`;
+const fmtPar = p => !p || p === "ingress" ? "" : p === "text" || p === "sole" ? p : `Art. ${p}`;
 
 const state = {
   summary: null,
@@ -317,10 +317,10 @@ fetch("data/summary.json").then(r => r.json()).then(s => {
   state.summary = s;
   document.getElementById("kpi-acts").textContent = fmt(s.acts_in_force);
   document.getElementById("kpi-refs").textContent = fmt(s.references_proved_ok);
-  document.getElementById("kpi-live").textContent = fmt(s.faults_by_context.live);
+  document.getElementById("kpi-live").textContent = fmt(s.faults_live);
   document.getElementById("kpi-total-faults").textContent = fmt(s.faults);
-  document.getElementById("kpi-defs").textContent = fmt(s.definitions_proved);
-  document.getElementById("kpi-multi-defs").textContent = fmt(s.multi_act_defined_terms);
+  document.getElementById("kpi-defs").textContent = fmt(s.definitions);
+  document.getElementById("kpi-multi-defs").textContent = fmt(s.terms_defined_in_multiple_acts);
   renderAbout();
 });
 
@@ -341,7 +341,17 @@ document.querySelectorAll(".tab-btn").forEach(btn => {
 // ---------------- FAULTS ----------------
 async function ensureFaults() {
   if (!state.faults) {
-    state.faults = await fetch("data/faults.json").then(r => r.json());
+    const all = await fetch("data/faults.json").then(r => r.json());
+    // Display-only de-duplication: the same citing provision quoting the same text about the same cited act
+    // appears more than once when a passage repeats in the source. Keep the first row; data is unchanged.
+    const seen = new Set();
+    state.faults = all.filter(r => {
+      const k = JSON.stringify([r.sa, r.sp, r.w, r.da]);
+      if (seen.has(k)) return false;
+      seen.add(k);
+      return true;
+    });
+    state.faultsRaw = all;
   }
   renderFaults();
 }
@@ -362,7 +372,9 @@ function renderFaults() {
   if (state.fPage >= pages) state.fPage = pages - 1;
   const slice = filtered.slice(state.fPage * perPage, (state.fPage + 1) * perPage);
 
-  document.getElementById("f-count").textContent = `Showing ${fmt(filtered.length)} proved fault${filtered.length === 1 ? "" : "s"}`;
+  const rawCount = state.faultsRaw.filter(r => (state.fCtx === "all" || r.ctx === state.fCtx) && (state.fKind === "all" || r.res === state.fKind)).length;
+  const merged = q ? 0 : rawCount - filtered.length;
+  document.getElementById("f-count").textContent = `Showing ${fmt(filtered.length)} proved fault${filtered.length === 1 ? "" : "s"}` + (merged > 0 ? ` (${fmt(merged)} repeated passage${merged === 1 ? "" : "s"} merged)` : "");
   document.getElementById("f-page-info").textContent = `Page ${state.fPage + 1} of ${pages}`;
   document.getElementById("f-prev").disabled = state.fPage === 0;
   document.getElementById("f-next").disabled = state.fPage >= pages - 1;
@@ -379,7 +391,7 @@ function renderFaults() {
       <td>
         <strong>${esc(r.da)}</strong> ${r.dp ? `<span class="mono">${esc(fmtPar(r.dp))}</span>` : ""}
         <div class="subtext">${esc(r.dt)}</div>
-        <div class="subtext">${r.res === "actInactive" ? "Act repealed" : "§ / chapter repealed"}</div>
+        <div class="subtext">${r.res === "actInactive" ? "Act repealed" : "Article repealed"}</div>
       </td>
       <td>
         <span class="tag ${r.ctx === "live" ? "tag-live" : "tag-ctx"}">${esc(ctxLabels[r.ctx] || r.ctx)}</span>
