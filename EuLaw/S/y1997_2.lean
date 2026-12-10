@@ -1,0 +1,13 @@
+import EuLaw.S.y1997_2.P0
+import EuLaw.Kernel.Index
+
+namespace EuLaw.S.y1997_2
+open EuLaw
+
+/-- Every EU act of the bucket `y1997_2` held in the catalogue, in force or not. -/
+noncomputable def cat : List Act := [«regulation-1997-1714».act, «regulation-1997-1715».act, «regulation-1997-1716».act, «regulation-1997-1729».act, «regulation-1997-1780».act, «regulation-1997-1795».act, «regulation-1997-1875».act, «regulation-1997-1892».act, «regulation-1997-1899».act, «regulation-1997-1977».act, «regulation-1997-2005».act, «regulation-1997-2006».act, «regulation-1997-2007».act, «regulation-1997-2008».act, «regulation-1997-2018».act, «regulation-1997-2019».act, «regulation-1997-2027».act, «regulation-1997-2050».act, «regulation-1997-2051».act, «regulation-1997-2094».act, «regulation-1997-2099».act, «regulation-1997-2116».act, «regulation-1997-2178».act, «regulation-1997-2184».act, «regulation-1997-2190».act, «regulation-1997-2191».act, «regulation-1997-2192».act, «regulation-1997-220».act, «regulation-1997-2241».act, «regulation-1997-226».act, «regulation-1997-2268».act, «regulation-1997-2301».act, «regulation-1997-2325».act, «regulation-1997-2345».act, «regulation-1997-2351».act, «regulation-1997-236».act, «regulation-1997-2395».act, «regulation-1997-2396».act, «regulation-1997-2407».act, «regulation-1997-2436».act, «regulation-1997-2467».act, «regulation-1997-2472».act, «regulation-1997-2492».act, «regulation-1997-2510».act, «regulation-1997-2519».act, «regulation-1997-2525».act, «regulation-1997-2556».act, «regulation-1997-258».act, «regulation-1997-259».act, «regulation-1997-2591».act, «regulation-1997-2592».act, «regulation-1997-2623».act, «regulation-1997-27».act, «regulation-1997-286».act, «regulation-1997-287».act, «regulation-1997-288».act, «regulation-1997-322».act, «regulation-1997-323».act, «regulation-1997-35».act, «regulation-1997-4».act, «regulation-1997-428».act, «regulation-1997-467».act, «regulation-1997-530».act, «regulation-1997-531».act, «regulation-1997-537».act, «regulation-1997-560».act, «regulation-1997-571».act, «regulation-1997-577».act, «regulation-1997-605».act, «regulation-1997-672».act, «regulation-1997-673».act, «regulation-1997-674».act, «regulation-1997-704».act, «regulation-1997-71».act, «regulation-1997-723».act, «regulation-1997-738».act, «regulation-1997-806».act, «regulation-1997-820».act, «regulation-1997-821».act, «regulation-1997-865».act, «regulation-1997-88».act, «regulation-1997-92».act, «regulation-1997-93».act, «regulation-1997-965».act, «regulation-1997-986».act, «regulation-1997-996».act, «treaty-of-amsterdam».act]
+
+-- `cat` lists exactly the acts declared under this namespace, each once.
+#index_complete EuLaw.S.y1997_2.cat : EuLaw.Act under EuLaw.S.y1997_2
+
+end EuLaw.S.y1997_2

@@ -1,0 +1,38 @@
+{
+ "acts_in_catalogue": 47957,
+ "acts_in_force": 44633,
+ "acts_repealed": 1866,
+ "acts_unknown": 1458,
+ "articles_in_force_acts": 266315,
+ "subdivisions_in_force_acts": 1652968,
+ "references_read": 364691,
+ "references_proved_ok": 265962,
+ "references_by_result": {
+  "ok": 275740,
+  "actInactive": 22044,
+  "noArt": 66360,
+  "noSub": 547
+ },
+ "faults": 18581,
+ "faults_live": 10206,
+ "faults_redirected": 8375,
+ "unproved_candidates": {
+  "noArt": 62530,
+  "noSub": 539
+ },
+ "faults_by_kind": {
+  "reference/refToInactive/actInactive": 18581
+ },
+ "modules": {
+  "S": 222,
+  "R": 665,
+  "F": 186,
+  "D": 117,
+  "T": 48
+ },
+ "definitions": 23280,
+ "unique_defined_terms": 12386,
+ "terms_defined_in_multiple_acts": 3467,
+ "lifespans": 47957,
+ "temporal_date_anomalies": 13
+}

@@ -1,0 +1,75 @@
+{
+  "in_force_delegated_acts": 1799,
+  "in_force_implementing_acts": 10096,
+  "secondary_acts_with_repealed_parent": 237,
+  "by_act_kind": {
+    "implementing": 213,
+    "delegated": 24
+  },
+  "by_redirect": {
+    "yes": 37,
+    "no": 200
+  },
+  "top_repealed_parents": [
+    [
+      "regulation-2008-216",
+      15
+    ],
+    [
+      "regulation-2013-1306",
+      9
+    ],
+    [
+      "regulation-2011-305",
+      7
+    ],
+    [
+      "regulation-2016-1150",
+      6
+    ],
+    [
+      "union-customs-code",
+      4
+    ],
+    [
+      "regulation-2014-399",
+      4
+    ],
+    [
+      "directive-1991-477",
+      3
+    ],
+    [
+      "regulation-2012-1119",
+      3
+    ],
+    [
+      "regulation-2015-220",
+      3
+    ],
+    [
+      "regulation-2015-2334",
+      2
+    ],
+    [
+      "regulation-2015-561",
+      2
+    ],
+    [
+      "directive-2010-30",
+      2
+    ],
+    [
+      "regulation-2012-844",
+      2
+    ],
+    [
+      "regulation-2020-596",
+      2
+    ],
+    [
+      "regulation-2020-595",
+      2
+    ]
+  ]
+}

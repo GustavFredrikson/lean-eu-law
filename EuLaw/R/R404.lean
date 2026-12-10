@@ -1,0 +1,497 @@
+import EuLaw.Kernel.Basic
+import EuLaw.S.y1992_1
+import EuLaw.S.y1993_1
+import EuLaw.S.y1995_1
+import EuLaw.S.y2000_1
+import EuLaw.S.y2001_2
+import EuLaw.S.y2002_1
+import EuLaw.S.y2002_2
+import EuLaw.S.y2003_2
+import EuLaw.S.y2003_3
+import EuLaw.S.y2004_2
+import EuLaw.S.y2004_3
+import EuLaw.S.y2005_1
+import EuLaw.S.y2005_2
+import EuLaw.S.y2005_3
+import EuLaw.S.y2006_1
+import EuLaw.S.y2006_2
+import EuLaw.S.y2006_3
+import EuLaw.S.y2007_1
+import EuLaw.S.y2007_2
+import EuLaw.S.y2007_3
+import EuLaw.S.y2008_0
+import EuLaw.S.y2008_4
+import EuLaw.S.y2009_1
+import EuLaw.S.y2009_2
+import EuLaw.S.y2009_3
+import EuLaw.S.y2009_4
+import EuLaw.S.y2010_2
+import EuLaw.S.y2011_3
+import EuLaw.S.y2011_4
+import EuLaw.S.y2012_3
+import EuLaw.S.y2012_4
+import EuLaw.S.y2012_5
+import EuLaw.S.y2013_0
+import EuLaw.S.y2013_4
+import EuLaw.S.y2013_5
+import EuLaw.S.y2014_1
+import EuLaw.S.y2014_2
+import EuLaw.S.y2014_4
+import EuLaw.S.y2014_6
+import EuLaw.S.y2014_7
+import EuLaw.S.y2015_1
+import EuLaw.S.y2015_2
+import EuLaw.S.y2015_3
+import EuLaw.S.y2015_4
+import EuLaw.S.y2015_5
+import EuLaw.S.y2015_6
+import EuLaw.S.y2016_2
+import EuLaw.S.y2016_3
+import EuLaw.S.y2016_4
+import EuLaw.S.y2016_5
+import EuLaw.S.y2017_3
+import EuLaw.S.y2017_4
+import EuLaw.S.y2017_5
+import EuLaw.S.y2017_6
+import EuLaw.S.y2018_1
+import EuLaw.S.y2018_3
+import EuLaw.S.y2018_4
+import EuLaw.S.y2018_5
+import EuLaw.S.y2018_6
+import EuLaw.S.y2019_0
+import EuLaw.S.y2019_1
+import EuLaw.S.y2019_2
+import EuLaw.S.y2019_3
+import EuLaw.S.y2019_4
+import EuLaw.S.y2019_5
+import EuLaw.S.y2019_6
+import EuLaw.S.y2019_7
+import EuLaw.S.y2020_0
+import EuLaw.S.y2020_1
+import EuLaw.S.y2020_2
+import EuLaw.S.y2020_3
+import EuLaw.S.y2020_4
+import EuLaw.S.y2020_5
+import EuLaw.S.y2020_6
+import EuLaw.S.y2021_0
+import EuLaw.S.y2021_4
+import EuLaw.S.y2021_6
+import EuLaw.S.y2022_1
+import EuLaw.S.y2022_2
+import EuLaw.S.y2022_3
+import EuLaw.S.y2022_4
+import EuLaw.S.y2022_5
+import EuLaw.S.y2022_6
+import EuLaw.S.y2022_8
+import EuLaw.S.y2023_0
+import EuLaw.S.y2023_5
+
+namespace EuLaw.R.R404
+open EuLaw
+
+noncomputable def refs : List Ref := [
+  ⟨⟨EuLaw.S.y2020_0.cat, 174, "agreement-body-act-2023-1386", some 0, "1", "p-3", some 7⟩, ⟨EuLaw.S.y2019_5.cat, 40, "regulation-2019-1675", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 174, "agreement-body-act-2023-1386", some 0, "1", "p-3/sp-7", some 9⟩, ⟨EuLaw.S.y2020_4.cat, 221, "regulation-2020-17", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 174, "agreement-body-act-2023-1386", some 0, "1", "p-3/sp-7", some 9⟩, ⟨EuLaw.S.y2009_3.cat, 43, "regulation-2009-1107", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 174, "agreement-body-act-2023-1386", some 0, "1", "p-3/sp-7", some 9⟩, ⟨EuLaw.S.y2011_4.cat, 108, "regulation-2011-540", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 174, "agreement-body-act-2023-1386", some 0, "1", "p-3/sp-9", some 11⟩, ⟨EuLaw.S.y2020_5.cat, 21, "regulation-2020-18", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 174, "agreement-body-act-2023-1386", some 0, "1", "p-3/sp-9", some 11⟩, ⟨EuLaw.S.y2009_3.cat, 43, "regulation-2009-1107", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 174, "agreement-body-act-2023-1386", some 0, "1", "p-3/sp-9", some 11⟩, ⟨EuLaw.S.y2011_4.cat, 108, "regulation-2011-540", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 176, "agreement-body-act-2023-1388", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2014_6.cat, 56, "regulation-2014-548", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 176, "agreement-body-act-2023-1388", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2019_5.cat, 84, "regulation-2019-1783", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 176, "agreement-body-act-2023-1388", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2014_6.cat, 56, "regulation-2014-548", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 176, "agreement-body-act-2023-1388", some 1, "2", "p-3", some 2⟩, ⟨EuLaw.S.y2019_5.cat, 84, "regulation-2019-1783", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 176, "agreement-body-act-2023-1388", some 2, "3", "p-1", some 0⟩, ⟨EuLaw.S.y2019_5.cat, 84, "regulation-2019-1783", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 177, "agreement-body-act-2023-1389", some 0, "1", "p-1/sp-3", some 2⟩, ⟨EuLaw.S.y2019_5.cat, 83, "regulation-2019-1782", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 177, "agreement-body-act-2023-1389", some 1, "2", "p-1/sp-3", some 2⟩, ⟨EuLaw.S.y2019_5.cat, 83, "regulation-2019-1782", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 177, "agreement-body-act-2023-1389", some 2, "3", "p-1", some 0⟩, ⟨EuLaw.S.y2019_5.cat, 83, "regulation-2019-1782", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 178, "agreement-body-act-2023-1390", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2009_4.cat, 102, "solvency-ii", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 178, "agreement-body-act-2023-1390", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2002_2.cat, 110, "directive-2002-87", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 178, "agreement-body-act-2023-1390", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2011_3.cat, 43, "directive-2011-89", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 178, "agreement-body-act-2023-1390", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2011_3.cat, 43, "directive-2011-89", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 179, "agreement-body-act-2023-1391", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2016_4.cat, 132, "regulation-2016-1675", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 179, "agreement-body-act-2023-1391", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2018_3.cat, 248, "regulation-2018-1108", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 179, "agreement-body-act-2023-1391", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2015_1.cat, 140, "anti-money-laundering-directive", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 179, "agreement-body-act-2023-1391", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2018_3.cat, 248, "regulation-2018-1108", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 180, "agreement-body-act-2023-1393", some 0, "1", "p-1/ind-1", some 2⟩, ⟨EuLaw.S.y2019_2.cat, 32, "decision-2019-1269", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 180, "agreement-body-act-2023-1393", some 0, "1", "p-2", some 3⟩, ⟨EuLaw.S.y2014_2.cat, 16, "decision-2014-287", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 180, "agreement-body-act-2023-1393", some 0, "1", "p-2/sp-4", some 5⟩, ⟨EuLaw.S.y2020_2.cat, 225, "decision-2020-534", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 182, "agreement-body-act-2023-1397", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2015_5.cat, 44, "regulation-2015-1998", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 182, "agreement-body-act-2023-1397", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2020_3.cat, 227, "regulation-2020-111", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 182, "agreement-body-act-2023-1397", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2020_3.cat, 227, "regulation-2020-111", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 183, "agreement-body-act-2023-1398", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2006_3.cat, 187, "regulation-2006-474", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 183, "agreement-body-act-2023-1398", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2019_5.cat, 194, "regulation-2019-2105", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 183, "agreement-body-act-2023-1398", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2019_5.cat, 194, "regulation-2019-2105", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 184, "agreement-body-act-2023-1401", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2015_2.cat, 58, "decision-2015-1814", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 184, "agreement-body-act-2023-1401", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2019_6.cat, 227, "regulation-2019-856", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 184, "agreement-body-act-2023-1401", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2003_2.cat, 187, "emissions-trading-directive", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 184, "agreement-body-act-2023-1401", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2019_6.cat, 227, "regulation-2019-856", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 185, "agreement-body-act-2023-1402", some 0, "1", "p-1/sp-3", some 2⟩, ⟨EuLaw.S.y2003_2.cat, 187, "emissions-trading-directive", some 23, "10a", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 185, "agreement-body-act-2023-1402", some 0, "1", "p-1/sp-3", some 2⟩, ⟨EuLaw.S.y2018_6.cat, 75, "regulation-2019-331", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 185, "agreement-body-act-2023-1402", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2018_6.cat, 75, "regulation-2019-331", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 10, "6-2", "p-1", some 0⟩, ⟨EuLaw.S.y1995_1.cat, 171, "regulation-1995-2988", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-4", some 3⟩, ⟨EuLaw.S.y2008_4.cat, 31, "regulation-2008-765", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-4", some 3⟩, ⟨EuLaw.S.y2019_4.cat, 129, "market-surveillance-regulation", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-5", some 4⟩, ⟨EuLaw.S.y2012_3.cat, 48, "regulation-2012-1025", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-5", some 4⟩, ⟨EuLaw.S.y2015_3.cat, 214, "directive-2015-1535", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-6", some 5⟩, ⟨EuLaw.S.y2009_2.cat, 222, "directive-2009-48", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-6", some 5⟩, ⟨EuLaw.S.y2021_4.cat, 198, "directive-2021-903", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-7", some 6⟩, ⟨EuLaw.S.y2006_2.cat, 204, "directive-2006-42", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-7", some 6⟩, ⟨EuLaw.S.y2019_4.cat, 210, "regulation-2019-1243", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-8/ind-2", some 9⟩, ⟨EuLaw.S.y2014_4.cat, 23, "directive-2014-35", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-9", some 10⟩, ⟨EuLaw.S.y2014_4.cat, 23, "directive-2014-35", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-10", some 11⟩, ⟨EuLaw.S.y2019_4.cat, 129, "market-surveillance-regulation", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-10", some 11⟩, ⟨EuLaw.S.y2004_2.cat, 194, "directive-2004-42", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-11", some 12⟩, ⟨EuLaw.S.y2019_4.cat, 129, "market-surveillance-regulation", some 38, "39", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-11", some 12⟩, ⟨EuLaw.S.y2004_2.cat, 194, "directive-2004-42", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-12", some 13⟩, ⟨EuLaw.S.y2019_6.cat, 92, "regulation-2019-515", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-13", some 14⟩, ⟨EuLaw.S.y2010_2.cat, 127, "directive-2001-95", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-13", some 14⟩, ⟨EuLaw.S.y2009_3.cat, 237, "regulation-2009-596", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-14", some 15⟩, ⟨EuLaw.S.y2009_2.cat, 222, "directive-2009-48", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-14", some 15⟩, ⟨EuLaw.S.y2021_4.cat, 198, "directive-2021-903", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-15", some 16⟩, ⟨EuLaw.S.y2016_3.cat, 182, "gdpr", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-16", some 17⟩, ⟨EuLaw.S.y2002_2.cat, 180, "regulation-2002-1749", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-16", some 17⟩, ⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 18, "12", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-16", some 17⟩, ⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 19, "13", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 12, "7-2", "p-17", some 18⟩, ⟨EuLaw.S.y2005_3.cat, 54, "regulation-2005-2104", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 21, "15", "p-1", some 0⟩, ⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 17, "11", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 21, "15", "p-1", some 0⟩, ⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 18, "12", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 21, "15", "p-1", some 0⟩, ⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 19, "13", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 25, "19", "p-1", some 0⟩, ⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 23, "17", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 26, "20", "p-1", some 0⟩, ⟨EuLaw.S.y2023_0.cat, 40, "agreement-body-act-2023-1459", some 23, "17", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 41, "agreement-body-act-2023-1460", some 4, "5", "p-1", some 0⟩, ⟨EuLaw.S.y2023_0.cat, 41, "agreement-body-act-2023-1460", some 3, "4", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 42, "agreement-body-act-2023-1474", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2019_0.cat, 74, "agreement-body-act-2020-0002", some 0, "1", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 43, "agreement-body-act-2023-1522", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2023_5.cat, 101, "regulation-2023-1182", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 43, "agreement-body-act-2023-1522", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2001_2.cat, 111, "medicinal-products-directive", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 43, "agreement-body-act-2023-1522", some 0, "1", "p-2", some 1⟩, ⟨EuLaw.S.y2023_5.cat, 131, "regulation-2023-1231", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 44, "agreement-body-act-2023-1523", some 0, "1", "p-1/pt-1", some 1⟩, ⟨EuLaw.S.y2009_4.cat, 92, "regulation-2009-987", some 94, "90", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 44, "agreement-body-act-2023-1523", some 0, "1", "p-1/pt-a", some 4⟩, ⟨EuLaw.S.y2009_4.cat, 92, "regulation-2009-987", some 94, "90", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 44, "agreement-body-act-2023-1523", some 0, "1", "p-1/pt-c", some 6⟩, ⟨EuLaw.S.y2009_4.cat, 92, "regulation-2009-987", some 94, "90", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 45, "agreement-body-act-2023-1541", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2023_0.cat, 45, "agreement-body-act-2023-1541", some 1, "2", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 186, "agreement-body-act-2023-1722", some 0, "1", "p-1/sp-3", some 2⟩, ⟨EuLaw.S.y2020_4.cat, 127, "regulation-2020-147", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 186, "agreement-body-act-2023-1722", some 0, "1", "p-2", some 3⟩, ⟨EuLaw.S.y2019_5.cat, 158, "regulation-2019-1977", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 186, "agreement-body-act-2023-1722", some 0, "1", "p-2/sp-5", some 5⟩, ⟨EuLaw.S.y2020_4.cat, 127, "regulation-2020-147", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 186, "agreement-body-act-2023-1722", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2020_4.cat, 127, "regulation-2020-147", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 187, "agreement-body-act-2023-1723", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2020_4.cat, 127, "regulation-2020-147", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 187, "agreement-body-act-2023-1723", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2020_5.cat, 159, "regulation-2020-228", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 187, "agreement-body-act-2023-1723", some 0, "1", "p-315", some 3⟩, ⟨EuLaw.S.y2020_5.cat, 160, "regulation-2020-229", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 187, "agreement-body-act-2023-1723", some 0, "1", "p-316", some 4⟩, ⟨EuLaw.S.y2020_5.cat, 165, "regulation-2020-238", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 188, "agreement-body-act-2023-1724", some 0, "1", "p-1/sp-3", some 2⟩, ⟨EuLaw.S.y2020_5.cat, 46, "regulation-2020-196", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 188, "agreement-body-act-2023-1724", some 0, "1", "p-318", some 3⟩, ⟨EuLaw.S.y2020_5.cat, 47, "regulation-2020-197", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 189, "agreement-body-act-2023-1726", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2014_7.cat, 18, "regulation-2014-901", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 189, "agreement-body-act-2023-1726", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2020_5.cat, 166, "regulation-2020-239", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 189, "agreement-body-act-2023-1726", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2020_5.cat, 166, "regulation-2020-239", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 190, "agreement-body-act-2023-1727", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2007_3.cat, 123, "regulation-2007-333", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 190, "agreement-body-act-2023-1727", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2019_5.cat, 188, "regulation-2019-2093", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 190, "agreement-body-act-2023-1727", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2019_5.cat, 188, "regulation-2019-2093", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 191, "agreement-body-act-2023-1729", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2019_2.cat, 191, "decision-2019-1973", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 191, "agreement-body-act-2023-1729", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2020_2.cat, 166, "decision-2020-27", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 191, "agreement-body-act-2023-1729", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2020_2.cat, 166, "decision-2020-27", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 192, "agreement-body-act-2023-1730", some 0, "1", "p-1/ind-1", some 2⟩, ⟨EuLaw.S.y2018_3.cat, 59, "decision-2018-896", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 192, "agreement-body-act-2023-1730", some 0, "1", "p-2", some 3⟩, ⟨EuLaw.S.y2009_1.cat, 6, "decision-2009-292", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 192, "agreement-body-act-2023-1730", some 0, "1", "p-2/sp-4", some 5⟩, ⟨EuLaw.S.y2018_3.cat, 59, "decision-2018-896", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 192, "agreement-body-act-2023-1730", some 0, "1", "p-2/sp-4", some 5⟩, ⟨EuLaw.S.y2005_1.cat, 64, "decision-2005-270", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 192, "agreement-body-act-2023-1730", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2018_3.cat, 59, "decision-2018-896", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 193, "agreement-body-act-2023-1731", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2014_7.cat, 76, "regulation-2015-35", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 193, "agreement-body-act-2023-1731", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2019_7.cat, 68, "regulation-2020-442", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 193, "agreement-body-act-2023-1731", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2019_7.cat, 68, "regulation-2020-442", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 194, "agreement-body-act-2023-1732", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2016_3.cat, 197, "insurance-distribution-directive", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 194, "agreement-body-act-2023-1732", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2019_5.cat, 145, "regulation-2019-1935", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 194, "agreement-body-act-2023-1732", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2019_5.cat, 145, "regulation-2019-1935", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 195, "agreement-body-act-2023-1733", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2014_7.cat, 46, "regulation-2014-945", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 195, "agreement-body-act-2023-1733", some 0, "1", "p-2/ind-1", some 2⟩, ⟨EuLaw.S.y2020_4.cat, 38, "regulation-2020-125", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 195, "agreement-body-act-2023-1733", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2020_4.cat, 38, "regulation-2020-125", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 196, "agreement-body-act-2023-1734", some 0, "1", "p-2", some 4⟩, ⟨EuLaw.S.y2017_5.cat, 0, "regulation-2017-2055", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 196, "agreement-body-act-2023-1734", some 0, "1", "p-2/sp-6", some 6⟩, ⟨EuLaw.S.y2017_6.cat, 147, "regulation-2018-389", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 196, "agreement-body-act-2023-1734", some 0, "1", "p-2/sp-6", some 6⟩, ⟨EuLaw.S.y2015_4.cat, 2, "psd2", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 196, "agreement-body-act-2023-1734", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2017_6.cat, 147, "regulation-2018-389", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 197, "agreement-body-act-2023-1736", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2019_3.cat, 177, "decision-2019-684", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 197, "agreement-body-act-2023-1736", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2012_3.cat, 22, "emir", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 198, "agreement-body-act-2023-1737", some 0, "1", "p-2", some 1⟩, ⟨EuLaw.S.y2019_5.cat, 70, "regulation-2019-1744", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 198, "agreement-body-act-2023-1737", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2019_5.cat, 70, "regulation-2019-1744", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 199, "agreement-body-act-2023-1738", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2009_2.cat, 220, "directive-2009-45", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 199, "agreement-body-act-2023-1738", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2019_7.cat, 67, "regulation-2020-411", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 199, "agreement-body-act-2023-1738", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2019_7.cat, 67, "regulation-2020-411", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 200, "agreement-body-act-2023-1740", some 0, "1", "p-1/ind-1", some 2⟩, ⟨EuLaw.S.y2017_3.cat, 149, "directive-2017-1564", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 200, "agreement-body-act-2023-1740", some 0, "1", "p-2", some 3⟩, ⟨EuLaw.S.y2015_6.cat, 201, "trade-marks-directive", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 200, "agreement-body-act-2023-1740", some 0, "1", "p-2/sp-4", some 5⟩, ⟨EuLaw.S.y2017_3.cat, 149, "directive-2017-1564", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 200, "agreement-body-act-2023-1740", some 0, "1", "p-2/sp-4", some 5⟩, ⟨EuLaw.S.y2001_2.cat, 106, "infosoc-directive", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 200, "agreement-body-act-2023-1740", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2017_3.cat, 149, "directive-2017-1564", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 201, "agreement-body-act-2023-1741", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2018_3.cat, 125, "decision-2019-63", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 201, "agreement-body-act-2023-1741", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2020_2.cat, 221, "decision-2020-519", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 201, "agreement-body-act-2023-1741", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2009_3.cat, 84, "regulation-2009-1221", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 201, "agreement-body-act-2023-1741", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2020_2.cat, 221, "decision-2020-519", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 202, "agreement-body-act-2023-1742", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2018_5.cat, 37, "regulation-2018-2067", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 202, "agreement-body-act-2023-1742", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2019_5.cat, 108, "regulation-2019-1842", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 202, "agreement-body-act-2023-1742", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2003_2.cat, 187, "emissions-trading-directive", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 202, "agreement-body-act-2023-1742", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2019_5.cat, 108, "regulation-2019-1842", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 203, "agreement-body-act-2023-1743", some 0, "1", "p-1/sp-3", some 2⟩, ⟨EuLaw.S.y2019_1.cat, 125, "co2-cars-regulation", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 203, "agreement-body-act-2023-1743", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2019_1.cat, 125, "co2-cars-regulation", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 204, "agreement-body-act-2023-1745", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2013_0.cat, 1, "accounting-directive", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 204, "agreement-body-act-2023-1745", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2016_2.cat, 25, "decision-2016-1910", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 204, "agreement-body-act-2023-1745", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2013_0.cat, 1, "accounting-directive", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 204, "agreement-body-act-2023-1745", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2016_2.cat, 25, "decision-2016-1910", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 210, "agreement-body-act-2023-1751", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y1993_1.cat, 154, "regulation-1993-95", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 210, "agreement-body-act-2023-1751", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2020_4.cat, 132, "regulation-2020-1477", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 210, "agreement-body-act-2023-1751", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2020_4.cat, 132, "regulation-2020-1477", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 211, "agreement-body-act-2023-1980", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2011_3.cat, 213, "regulation-2011-142", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 211, "agreement-body-act-2023-1980", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2020_6.cat, 76, "regulation-2020-735", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 211, "agreement-body-act-2023-1980", some 0, "1", "p-3/ind-1", some 3⟩, ⟨EuLaw.S.y2020_6.cat, 86, "regulation-2020-757", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 211, "agreement-body-act-2023-1980", some 0, "1", "p-3/ind-2", some 4⟩, ⟨EuLaw.S.y2020_6.cat, 87, "regulation-2020-762", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 211, "agreement-body-act-2023-1980", some 0, "1", "p-3/ind-3", some 5⟩, ⟨EuLaw.S.y2020_6.cat, 102, "regulation-2020-797", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 212, "agreement-body-act-2023-1981", some 0, "1", "p-1/sp-3", some 2⟩, ⟨EuLaw.S.y2002_2.cat, 118, "general-food-law", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 212, "agreement-body-act-2023-1981", some 0, "1", "p-1/sp-4", some 3⟩, ⟨EuLaw.S.y2002_2.cat, 118, "general-food-law", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 212, "agreement-body-act-2023-1981", some 0, "1", "p-13", some 6⟩, ⟨EuLaw.S.y2016_5.cat, 138, "regulation-2016-429", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 212, "agreement-body-act-2023-1981", some 0, "1", "p-13/ind-1", some 7⟩, ⟨EuLaw.S.y2017_5.cat, 230, "regulation-2017-625", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 212, "agreement-body-act-2023-1981", some 0, "1", "p-13/ind-2", some 8⟩, ⟨EuLaw.S.y2018_4.cat, 153, "regulation-2018-1629", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 212, "agreement-body-act-2023-1981", some 0, "1", "p-13a", some 21⟩, ⟨EuLaw.S.y2018_4.cat, 230, "regulation-2018-1882", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 212, "agreement-body-act-2023-1981", some 0, "1", "p-13b", some 23⟩, ⟨EuLaw.S.y2019_7.cat, 78, "regulation-2020-690", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 212, "agreement-body-act-2023-1981", some 0, "1", "p-13b", some 23⟩, ⟨EuLaw.S.y2016_5.cat, 138, "regulation-2016-429", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 212, "agreement-body-act-2023-1981", some 0, "1", "p-3", some 25⟩, ⟨EuLaw.S.y2000_1.cat, 247, "regulation-2000-1760", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 212, "agreement-body-act-2023-1981", some 0, "1", "p-3", some 25⟩, ⟨EuLaw.S.y2003_3.cat, 77, "regulation-2003-2160", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 212, "agreement-body-act-2023-1981", some 0, "1", "p-3/sp-13", some 27⟩, ⟨EuLaw.S.y2016_5.cat, 138, "regulation-2016-429", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 212, "agreement-body-act-2023-1981", some 0, "1", "p-5", some 29⟩, ⟨EuLaw.S.y2015_3.cat, 207, "directive-1964-432", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 212, "agreement-body-act-2023-1981", some 0, "1", "p-5", some 29⟩, ⟨EuLaw.S.y2016_3.cat, 150, "directive-1991-68", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 212, "agreement-body-act-2023-1981", some 0, "1", "p-5", some 29⟩, ⟨EuLaw.S.y2021_4.cat, 170, "directive-1988-407", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 212, "agreement-body-act-2023-1981", some 0, "1", "p-5", some 29⟩, ⟨EuLaw.S.y1992_1.cat, 1, "directive-1992-65", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 212, "agreement-body-act-2023-1981", some 0, "1", "p-6", some 30⟩, ⟨EuLaw.S.y2003_2.cat, 179, "directive-2003-85", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 212, "agreement-body-act-2023-1981", some 0, "1", "p-6", some 30⟩, ⟨EuLaw.S.y2001_2.cat, 98, "directive-2001-89", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 212, "agreement-body-act-2023-1981", some 0, "1", "p-6", some 30⟩, ⟨EuLaw.S.y2006_2.cat, 174, "directive-2005-94", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 212, "agreement-body-act-2023-1981", some 0, "1", "p-6", some 30⟩, ⟨EuLaw.S.y2002_2.cat, 102, "directive-2002-60", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 212, "agreement-body-act-2023-1981", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2016_5.cat, 138, "regulation-2016-429", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 212, "agreement-body-act-2023-1981", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2018_4.cat, 153, "regulation-2018-1629", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 214, "agreement-body-act-2023-1984", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2020_5.cat, 47, "regulation-2020-197", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 214, "agreement-body-act-2023-1984", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2020_5.cat, 193, "regulation-2020-376", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 214, "agreement-body-act-2023-1984", some 0, "1", "p-320", some 3⟩, ⟨EuLaw.S.y2020_5.cat, 194, "regulation-2020-377", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 214, "agreement-body-act-2023-1984", some 0, "1", "p-321", some 4⟩, ⟨EuLaw.S.y2020_5.cat, 195, "regulation-2020-378", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 215, "agreement-body-act-2023-1985", some 0, "1", "p-1/sp-3", some 2⟩, ⟨EuLaw.S.y2020_5.cat, 183, "regulation-2020-354", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 215, "agreement-body-act-2023-1985", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2020_5.cat, 183, "regulation-2020-354", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 216, "agreement-body-act-2023-1986", some 0, "1", "p-1/sp-3", some 2⟩, ⟨EuLaw.S.y2020_6.cat, 149, "regulation-2020-993", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 216, "agreement-body-act-2023-1986", some 0, "1", "p-324", some 3⟩, ⟨EuLaw.S.y2020_6.cat, 150, "regulation-2020-994", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 216, "agreement-body-act-2023-1986", some 0, "1", "p-326", some 5⟩, ⟨EuLaw.S.y2020_6.cat, 151, "regulation-2020-996", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 216, "agreement-body-act-2023-1986", some 0, "1", "p-327", some 6⟩, ⟨EuLaw.S.y2020_6.cat, 152, "regulation-2020-997", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 216, "agreement-body-act-2023-1986", some 0, "1", "p-328", some 7⟩, ⟨EuLaw.S.y2020_6.cat, 153, "regulation-2020-998", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 216, "agreement-body-act-2023-1986", some 0, "1", "p-330", some 9⟩, ⟨EuLaw.S.y2020_3.cat, 188, "regulation-2020-1032", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 217, "agreement-body-act-2023-1987", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2002_2.cat, 98, "directive-2002-55", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 218, "agreement-body-act-2023-1989", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2005_3.cat, 94, "regulation-2005-396", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 218, "agreement-body-act-2023-1989", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2020_5.cat, 43, "regulation-2020-192", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 218, "agreement-body-act-2023-1989", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2005_3.cat, 94, "regulation-2005-396", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 218, "agreement-body-act-2023-1989", some 1, "2", "p-3", some 2⟩, ⟨EuLaw.S.y2020_5.cat, 43, "regulation-2020-192", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 218, "agreement-body-act-2023-1989", some 2, "3", "p-1", some 0⟩, ⟨EuLaw.S.y2020_5.cat, 43, "regulation-2020-192", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 221, "agreement-body-act-2023-1996", some 0, "1", "p-1/sp-3", some 2⟩, ⟨EuLaw.S.y2020_5.cat, 77, "regulation-2020-206", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 221, "agreement-body-act-2023-1996", some 0, "1", "p-2", some 3⟩, ⟨EuLaw.S.y2020_5.cat, 167, "regulation-2020-24", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 221, "agreement-body-act-2023-1996", some 0, "1", "p-2/sp-5", some 5⟩, ⟨EuLaw.S.y2020_5.cat, 77, "regulation-2020-206", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 221, "agreement-body-act-2023-1996", some 0, "1", "p-2/sp-5", some 5⟩, ⟨EuLaw.S.y2015_5.cat, 125, "regulation-2015-2283", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 221, "agreement-body-act-2023-1996", some 0, "1", "p-2/sp-5", some 5⟩, ⟨EuLaw.S.y2017_5.cat, 132, "regulation-2017-2470", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 221, "agreement-body-act-2023-1996", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2020_5.cat, 77, "regulation-2020-206", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 222, "agreement-body-act-2023-1998", some 0, "1", "p-1/sp-3", some 2⟩, ⟨EuLaw.S.y2020_6.cat, 132, "regulation-2020-916", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 222, "agreement-body-act-2023-1998", some 0, "1", "p-1/ind-1", some 3⟩, ⟨EuLaw.S.y2020_6.cat, 140, "regulation-2020-973", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 222, "agreement-body-act-2023-1998", some 0, "1", "p-2", some 4⟩, ⟨EuLaw.S.y2020_5.cat, 235, "regulation-2020-500", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 222, "agreement-body-act-2023-1998", some 0, "1", "p-2/sp-5", some 6⟩, ⟨EuLaw.S.y2020_6.cat, 132, "regulation-2020-916", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 222, "agreement-body-act-2023-1998", some 0, "1", "p-2/sp-5", some 6⟩, ⟨EuLaw.S.y2015_5.cat, 125, "regulation-2015-2283", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 222, "agreement-body-act-2023-1998", some 0, "1", "p-2/sp-5", some 6⟩, ⟨EuLaw.S.y2017_5.cat, 132, "regulation-2017-2470", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 222, "agreement-body-act-2023-1998", some 0, "1", "p-180", some 7⟩, ⟨EuLaw.S.y2020_6.cat, 140, "regulation-2020-973", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 222, "agreement-body-act-2023-1998", some 0, "1", "p-180", some 7⟩, ⟨EuLaw.S.y2017_5.cat, 132, "regulation-2017-2470", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 223, "agreement-body-act-2023-2000", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2009_4.cat, 96, "regulation-2010-37", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 223, "agreement-body-act-2023-2000", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2020_5.cat, 210, "regulation-2020-42", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 223, "agreement-body-act-2023-2000", some 0, "1", "p-3/ind-1", some 3⟩, ⟨EuLaw.S.y2020_5.cat, 215, "regulation-2020-43", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 224, "agreement-body-act-2023-2001", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2008_0.cat, 205, "clp-regulation", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 224, "agreement-body-act-2023-2001", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2019_7.cat, 61, "regulation-2020-217", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 224, "agreement-body-act-2023-2001", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2019_7.cat, 61, "regulation-2020-217", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 225, "agreement-body-act-2023-2002", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2008_0.cat, 205, "clp-regulation", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 225, "agreement-body-act-2023-2002", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2020_4.cat, 7, "regulation-2020-1182", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 225, "agreement-body-act-2023-2002", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2020_4.cat, 7, "regulation-2020-1182", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 226, "agreement-body-act-2023-2003", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2002_1.cat, 72, "decision-2002-364", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 226, "agreement-body-act-2023-2003", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2019_2.cat, 24, "decision-2019-1244", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 226, "agreement-body-act-2023-2003", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2019_2.cat, 24, "decision-2019-1244", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 227, "agreement-body-act-2023-2004", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2017_6.cat, 19, "regulation-2017-746", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 227, "agreement-body-act-2023-2004", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2019_4.cat, 8, "decision-2019-939", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 227, "agreement-body-act-2023-2004", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2019_4.cat, 8, "decision-2019-939", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 228, "agreement-body-act-2023-2006", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2013_5.cat, 46, "regulation-2013-543", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 228, "agreement-body-act-2023-2006", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2015_4.cat, 80, "regulation-2015-1222", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 228, "agreement-body-act-2023-2006", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2015_4.cat, 80, "regulation-2015-1222", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 229, "agreement-body-act-2023-2007", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2015_4.cat, 80, "regulation-2015-1222", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 229, "agreement-body-act-2023-2007", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2016_4.cat, 142, "regulation-2016-1719", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 229, "agreement-body-act-2023-2007", some 0, "1", "p-4/pt-b", some 5⟩, ⟨EuLaw.S.y2020_0.cat, 229, "agreement-body-act-2023-2007", some 3, "4", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 229, "agreement-body-act-2023-2007", some 0, "1", "p-4/pt-i", some 6⟩, ⟨EuLaw.S.y2020_0.cat, 229, "agreement-body-act-2023-2007", some 3, "4", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 229, "agreement-body-act-2023-2007", some 0, "1", "p-4/pt-ii", some 7⟩, ⟨EuLaw.S.y2020_0.cat, 229, "agreement-body-act-2023-2007", some 3, "4", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 229, "agreement-body-act-2023-2007", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2016_4.cat, 142, "regulation-2016-1719", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 230, "agreement-body-act-2023-2008", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2016_4.cat, 142, "regulation-2016-1719", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 230, "agreement-body-act-2023-2008", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2017_4.cat, 95, "regulation-2017-1485", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 230, "agreement-body-act-2023-2008", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2017_4.cat, 95, "regulation-2017-1485", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 231, "agreement-body-act-2023-2009", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2017_4.cat, 95, "regulation-2017-1485", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 231, "agreement-body-act-2023-2009", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2017_5.cat, 38, "regulation-2017-2195", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 231, "agreement-body-act-2023-2009", some 0, "1", "p-4/pt-b", some 5⟩, ⟨EuLaw.S.y2020_0.cat, 231, "agreement-body-act-2023-2009", some 3, "4", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 231, "agreement-body-act-2023-2009", some 0, "1", "p-4/pt-i", some 6⟩, ⟨EuLaw.S.y2020_0.cat, 231, "agreement-body-act-2023-2009", some 3, "4", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 231, "agreement-body-act-2023-2009", some 0, "1", "p-4/pt-ii", some 7⟩, ⟨EuLaw.S.y2020_0.cat, 231, "agreement-body-act-2023-2009", some 3, "4", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 231, "agreement-body-act-2023-2009", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2017_5.cat, 38, "regulation-2017-2195", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 233, "agreement-body-act-2023-2012", some 0, "1-2", "p-1/pt-e", some 5⟩, ⟨EuLaw.S.y2004_3.cat, 202, "social-security-coordination", some 0, "1", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 233, "agreement-body-act-2023-2012", some 0, "1-2", "p-1/pt-e", some 5⟩, ⟨EuLaw.S.y2009_4.cat, 92, "regulation-2009-987", some 0, "1", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 233, "agreement-body-act-2023-2012", some 3, "2", "p-1/pt-c", some 3⟩, ⟨EuLaw.S.y2004_3.cat, 202, "social-security-coordination", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 233, "agreement-body-act-2023-2012", some 3, "2", "p-5", some 8⟩, ⟨EuLaw.S.y2004_3.cat, 202, "social-security-coordination", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 233, "agreement-body-act-2023-2012", some 5, "3", "p-1", some 0⟩, ⟨EuLaw.S.y2004_3.cat, 202, "social-security-coordination", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 233, "agreement-body-act-2023-2012", some 5, "3", "p-1", some 0⟩, ⟨EuLaw.S.y2009_4.cat, 92, "regulation-2009-987", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 233, "agreement-body-act-2023-2012", some 5, "3", "p-2", some 1⟩, ⟨EuLaw.S.y2004_3.cat, 202, "social-security-coordination", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 233, "agreement-body-act-2023-2012", some 6, "4", "p-1", some 0⟩, ⟨EuLaw.S.y2020_0.cat, 233, "agreement-body-act-2023-2012", some 3, "2", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 233, "agreement-body-act-2023-2012", some 6, "4", "p-1/pt-a", some 1⟩, ⟨EuLaw.S.y2004_3.cat, 202, "social-security-coordination", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 233, "agreement-body-act-2023-2012", some 6, "4", "p-1/sp-1", some 2⟩, ⟨EuLaw.S.y2004_3.cat, 202, "social-security-coordination", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 233, "agreement-body-act-2023-2012", some 6, "4", "p-1/pt-b", some 3⟩, ⟨EuLaw.S.y2004_3.cat, 202, "social-security-coordination", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 233, "agreement-body-act-2023-2012", some 6, "4", "p-1/pt-c", some 4⟩, ⟨EuLaw.S.y2004_3.cat, 202, "social-security-coordination", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 233, "agreement-body-act-2023-2012", some 6, "4", "p-1/pt-d", some 5⟩, ⟨EuLaw.S.y2004_3.cat, 202, "social-security-coordination", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 233, "agreement-body-act-2023-2012", some 6, "4", "p-1/pt-e", some 6⟩, ⟨EuLaw.S.y2004_3.cat, 202, "social-security-coordination", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 233, "agreement-body-act-2023-2012", some 6, "4", "p-1/pt-e", some 6⟩, ⟨EuLaw.S.y2009_4.cat, 92, "regulation-2009-987", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 233, "agreement-body-act-2023-2012", some 6, "4", "p-2", some 7⟩, ⟨EuLaw.S.y2004_3.cat, 202, "social-security-coordination", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 233, "agreement-body-act-2023-2012", some 6, "4", "p-2/sp-2", some 8⟩, ⟨EuLaw.S.y2004_3.cat, 202, "social-security-coordination", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 233, "agreement-body-act-2023-2012", some 7, "5", "p-1", some 0⟩, ⟨EuLaw.S.y2020_0.cat, 233, "agreement-body-act-2023-2012", some 3, "2", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 234, "agreement-body-act-2023-2013", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2005_2.cat, 159, "directive-2005-36", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 234, "agreement-body-act-2023-2013", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2019_3.cat, 155, "decision-2019-608", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 234, "agreement-body-act-2023-2013", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2019_3.cat, 155, "decision-2019-608", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 235, "agreement-body-act-2023-2015", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2017_6.cat, 147, "regulation-2018-389", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 235, "agreement-body-act-2023-2015", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2018_6.cat, 94, "regulation-2019-410", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 235, "agreement-body-act-2023-2015", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2015_4.cat, 2, "psd2", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 235, "agreement-body-act-2023-2015", some 0, "1", "p-4", some 3⟩, ⟨EuLaw.S.y2018_6.cat, 95, "regulation-2019-411", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 235, "agreement-body-act-2023-2015", some 0, "1", "p-4", some 3⟩, ⟨EuLaw.S.y2015_4.cat, 2, "psd2", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 235, "agreement-body-act-2023-2015", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2018_6.cat, 95, "regulation-2019-411", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 235, "agreement-body-act-2023-2015", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2018_6.cat, 94, "regulation-2019-410", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 236, "agreement-body-act-2023-2016", some 0, "1", "p-1/ind-1", some 2⟩, ⟨EuLaw.S.y2017_4.cat, 233, "regulation-2017-1991", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 236, "agreement-body-act-2023-2016", some 0, "1", "p-2", some 5⟩, ⟨EuLaw.S.y2013_4.cat, 188, "regulation-2013-346", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 236, "agreement-body-act-2023-2016", some 0, "1", "p-2/ind-1", some 7⟩, ⟨EuLaw.S.y2017_4.cat, 233, "regulation-2017-1991", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 236, "agreement-body-act-2023-2016", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2017_4.cat, 233, "regulation-2017-1991", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 237, "agreement-body-act-2023-2017", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2018_4.cat, 39, "regulation-2018-1229", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 237, "agreement-body-act-2023-2017", some 0, "1", "p-2/ind-1", some 2⟩, ⟨EuLaw.S.y2019_5.cat, 50, "regulation-2019-1689", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 237, "agreement-body-act-2023-2017", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2019_5.cat, 50, "regulation-2019-1689", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 238, "agreement-body-act-2023-2018", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2018_1.cat, 231, "decision-2018-1538", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 238, "agreement-body-act-2023-2018", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2018_1.cat, 231, "decision-2018-1538", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 239, "agreement-body-act-2023-2023", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2020_5.cat, 226, "regulation-2020-473", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 239, "agreement-body-act-2023-2023", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2017_3.cat, 161, "directive-2017-2397", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 239, "agreement-body-act-2023-2023", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2020_5.cat, 226, "regulation-2020-473", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 240, "agreement-body-act-2023-2024", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2016_3.cat, 160, "directive-2016-1629", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 240, "agreement-body-act-2023-2024", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2020_5.cat, 227, "regulation-2020-474", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 240, "agreement-body-act-2023-2024", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2020_5.cat, 227, "regulation-2020-474", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 241, "agreement-body-act-2023-2025", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2018_3.cat, 216, "regulation-2018-1042", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 241, "agreement-body-act-2023-2025", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2012_5.cat, 22, "regulation-2012-965", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 241, "agreement-body-act-2023-2025", some 0, "1", "p-2/ind-1", some 2⟩, ⟨EuLaw.S.y2020_6.cat, 82, "regulation-2020-745", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 241, "agreement-body-act-2023-2025", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2020_6.cat, 82, "regulation-2020-745", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 242, "agreement-body-act-2023-2029", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2018_1.cat, 151, "decision-2018-1135", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 242, "agreement-body-act-2023-2029", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2019_2.cat, 207, "decision-2019-2031", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 242, "agreement-body-act-2023-2029", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2010_2.cat, 170, "industrial-emissions-directive", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 242, "agreement-body-act-2023-2029", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2019_2.cat, 207, "decision-2019-2031", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 244, "agreement-body-act-2023-2032", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2003_2.cat, 187, "emissions-trading-directive", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 245, "agreement-body-act-2023-2033", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2018_6.cat, 75, "regulation-2019-331", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 245, "agreement-body-act-2023-2033", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2019_3.cat, 184, "decision-2019-708", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 245, "agreement-body-act-2023-2033", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2003_2.cat, 187, "emissions-trading-directive", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 245, "agreement-body-act-2023-2033", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2019_3.cat, 184, "decision-2019-708", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 246, "agreement-body-act-2023-2034", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2019_1.cat, 125, "co2-cars-regulation", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 246, "agreement-body-act-2023-2034", some 0, "1", "p-2/ind-1", some 2⟩, ⟨EuLaw.S.y2019_7.cat, 62, "regulation-2020-22", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 246, "agreement-body-act-2023-2034", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2019_7.cat, 62, "regulation-2020-22", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 247, "agreement-body-act-2023-2035", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2019_1.cat, 125, "co2-cars-regulation", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 247, "agreement-body-act-2023-2035", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2020_2.cat, 59, "decision-2020-174", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 247, "agreement-body-act-2023-2035", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2019_1.cat, 125, "co2-cars-regulation", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 247, "agreement-body-act-2023-2035", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2020_2.cat, 59, "decision-2020-174", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 248, "agreement-body-act-2023-2036", some 0, "1", "p-1/sp-2", some 1⟩, ⟨EuLaw.S.y2019_6.cat, 93, "regulation-2019-516", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 248, "agreement-body-act-2023-2036", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2019_6.cat, 93, "regulation-2019-516", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 249, "agreement-body-act-2023-2037", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2007_2.cat, 204, "directive-2007-36", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 249, "agreement-body-act-2023-2037", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2017_3.cat, 168, "directive-2017-828", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_0.cat, 249, "agreement-body-act-2023-2037", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2017_3.cat, 168, "directive-2017-828", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_1.cat, 0, "agreement-body-act-2023-2038", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2007_2.cat, 204, "directive-2007-36", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_1.cat, 0, "agreement-body-act-2023-2038", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2018_4.cat, 33, "regulation-2018-1212", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_1.cat, 0, "agreement-body-act-2023-2038", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2007_2.cat, 204, "directive-2007-36", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_1.cat, 0, "agreement-body-act-2023-2038", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2018_4.cat, 33, "regulation-2018-1212", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_1.cat, 2, "agreement-body-act-2023-2040", some 0, "1", "p-2", some 3⟩, ⟨EuLaw.S.y2007_1.cat, 156, "decision-2007-453", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_1.cat, 2, "agreement-body-act-2023-2040", some 0, "1", "p-2/sp-5", some 5⟩, ⟨EuLaw.S.y2020_2.cat, 148, "decision-2020-2212", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_1.cat, 2, "agreement-body-act-2023-2040", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2020_2.cat, 148, "decision-2020-2212", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_1.cat, 3, "agreement-body-act-2023-2041", some 0, "1", "p-1/ind-1", some 2⟩, ⟨EuLaw.S.y2020_5.cat, 100, "regulation-2020-2108", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_1.cat, 3, "agreement-body-act-2023-2041", some 1, "2", "p-2", some 3⟩, ⟨EuLaw.S.y2019_6.cat, 132, "regulation-2019-627", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_1.cat, 3, "agreement-body-act-2023-2041", some 1, "2", "p-2/ind-1", some 5⟩, ⟨EuLaw.S.y2020_5.cat, 100, "regulation-2020-2108", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_1.cat, 4, "agreement-body-act-2023-2043", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2018_4.cat, 39, "regulation-2018-1229", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_1.cat, 4, "agreement-body-act-2023-2043", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2014_1.cat, 126, "csdr", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_1.cat, 6, "agreement-body-act-2023-2045", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2019_6.cat, 82, "regulation-2019-494", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2020_1.cat, 8, "agreement-body-act-2023-2047", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2020_1.cat, 8, "agreement-body-act-2023-2047", some 2, "3", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2022_1.cat, 143, "agreement-body-act-2023-2069", some 1, "2", "p-6", some 5⟩, ⟨EuLaw.S.y2021_0.cat, 82, "agreement-body-act-2023-0697", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 49, "agreement-body-act-2023-2118", some 2, "3", "p-1", some 0⟩, ⟨EuLaw.S.y2023_0.cat, 49, "agreement-body-act-2023-2118", some 0, "1", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 50, "agreement-body-act-2023-2232", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2021_6.cat, 183, "regulation-2021-2156", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 50, "agreement-body-act-2023-2232", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2022_6.cat, 237, "regulation-2022-2304", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 50, "agreement-body-act-2023-2232", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2022_6.cat, 237, "regulation-2022-2304", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 51, "agreement-body-act-2023-2233", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2019_4.cat, 138, "regulation-2019-1009", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 51, "agreement-body-act-2023-2233", some 1, "2", "p-1/sp-3", some 2⟩, ⟨EuLaw.S.y2019_4.cat, 138, "regulation-2019-1009", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 51, "agreement-body-act-2023-2233", some 1, "2", "p-1/ind-1", some 3⟩, ⟨EuLaw.S.y2021_6.cat, 13, "regulation-2021-1768", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 51, "agreement-body-act-2023-2233", some 1, "2", "p-1/pt-b", some 6⟩, ⟨EuLaw.S.y2023_0.cat, 51, "agreement-body-act-2023-2233", some 0, "1", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 51, "agreement-body-act-2023-2233", some 1, "2", "p-2", some 11⟩, ⟨EuLaw.S.y2006_1.cat, 113, "decision-2006-390", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 51, "agreement-body-act-2023-2233", some 1, "2", "p-2/sp-8", some 13⟩, ⟨EuLaw.S.y2020_1.cat, 136, "decision-2020-1178", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 51, "agreement-body-act-2023-2233", some 1, "2", "p-7", some 14⟩, ⟨EuLaw.S.y2009_4.cat, 104, "tfeu", some 113, "114", "p-4", some 3⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 51, "agreement-body-act-2023-2233", some 1, "2", "p-7", some 14⟩, ⟨EuLaw.S.y2020_1.cat, 139, "decision-2020-1184", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 51, "agreement-body-act-2023-2233", some 1, "2", "p-8", some 15⟩, ⟨EuLaw.S.y2009_4.cat, 104, "tfeu", some 113, "114", "p-4", some 3⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 51, "agreement-body-act-2023-2233", some 1, "2", "p-8", some 15⟩, ⟨EuLaw.S.y2020_1.cat, 145, "decision-2020-1205", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 51, "agreement-body-act-2023-2233", some 1, "2", "p-3", some 18⟩, ⟨EuLaw.S.y2009_3.cat, 43, "regulation-2009-1107", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 51, "agreement-body-act-2023-2233", some 1, "2", "p-3/sp-12", some 21⟩, ⟨EuLaw.S.y2019_4.cat, 138, "regulation-2019-1009", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 51, "agreement-body-act-2023-2233", some 2, "3", "p-1", some 0⟩, ⟨EuLaw.S.y2019_4.cat, 138, "regulation-2019-1009", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 51, "agreement-body-act-2023-2233", some 2, "3", "p-1", some 0⟩, ⟨EuLaw.S.y2021_6.cat, 13, "regulation-2021-1768", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 52, "agreement-body-act-2023-2234", some 0, "1", "p-1/sp-3", some 2⟩, ⟨EuLaw.S.y2022_8.cat, 148, "regulation-2022-931", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 52, "agreement-body-act-2023-2234", some 0, "1", "p-1/sp-3", some 2⟩, ⟨EuLaw.S.y2017_5.cat, 230, "regulation-2017-625", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 52, "agreement-body-act-2023-2234", some 0, "1", "p-11g", some 3⟩, ⟨EuLaw.S.y2022_8.cat, 149, "regulation-2022-932", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 52, "agreement-body-act-2023-2234", some 0, "1", "p-2", some 4⟩, ⟨EuLaw.S.y2021_6.cat, 216, "regulation-2021-2244", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 52, "agreement-body-act-2023-2234", some 0, "1", "p-2/sp-5", some 6⟩, ⟨EuLaw.S.y2022_8.cat, 148, "regulation-2022-931", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 52, "agreement-body-act-2023-2234", some 0, "1", "p-2/sp-5", some 6⟩, ⟨EuLaw.S.y2017_5.cat, 230, "regulation-2017-625", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 52, "agreement-body-act-2023-2234", some 0, "1", "p-31v", some 7⟩, ⟨EuLaw.S.y2022_8.cat, 149, "regulation-2022-932", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 52, "agreement-body-act-2023-2234", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2021_6.cat, 216, "regulation-2021-2244", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 52, "agreement-body-act-2023-2234", some 1, "2", "p-3", some 2⟩, ⟨EuLaw.S.y2022_8.cat, 148, "regulation-2022-931", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 52, "agreement-body-act-2023-2234", some 1, "2", "p-3", some 2⟩, ⟨EuLaw.S.y2017_5.cat, 230, "regulation-2017-625", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 52, "agreement-body-act-2023-2234", some 1, "2", "p-4", some 3⟩, ⟨EuLaw.S.y2022_8.cat, 149, "regulation-2022-932", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 52, "agreement-body-act-2023-2234", some 2, "3", "p-1", some 0⟩, ⟨EuLaw.S.y2022_8.cat, 148, "regulation-2022-931", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 52, "agreement-body-act-2023-2234", some 2, "3", "p-1", some 0⟩, ⟨EuLaw.S.y2022_8.cat, 149, "regulation-2022-932", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 53, "agreement-body-act-2023-2235", some 0, "1", "p-1/sp-3", some 2⟩, ⟨EuLaw.S.y2022_5.cat, 172, "regulation-2022-1362", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 53, "agreement-body-act-2023-2235", some 0, "1", "p-1/sp-3", some 2⟩, ⟨EuLaw.S.y2009_3.cat, 236, "regulation-2009-595", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 53, "agreement-body-act-2023-2235", some 0, "1", "p-1/sp-3", some 2⟩, ⟨EuLaw.S.y2020_6.cat, 52, "regulation-2020-683", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 53, "agreement-body-act-2023-2235", some 0, "1", "p-2", some 3⟩, ⟨EuLaw.S.y2020_6.cat, 52, "regulation-2020-683", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 53, "agreement-body-act-2023-2235", some 0, "1", "p-2/sp-5", some 5⟩, ⟨EuLaw.S.y2022_5.cat, 172, "regulation-2022-1362", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 53, "agreement-body-act-2023-2235", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2022_5.cat, 172, "regulation-2022-1362", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 54, "agreement-body-act-2023-2236", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2019_4.cat, 138, "regulation-2019-1009", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 54, "agreement-body-act-2023-2236", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2021_6.cat, 146, "regulation-2021-2086", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 54, "agreement-body-act-2023-2236", some 0, "1", "p-3/ind-1", some 3⟩, ⟨EuLaw.S.y2021_6.cat, 147, "regulation-2021-2087", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 54, "agreement-body-act-2023-2236", some 0, "1", "p-3/ind-2", some 4⟩, ⟨EuLaw.S.y2021_6.cat, 148, "regulation-2021-2088", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 55, "agreement-body-act-2023-2237", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2019_4.cat, 138, "regulation-2019-1009", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 55, "agreement-body-act-2023-2237", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2022_6.cat, 15, "regulation-2022-1519", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 55, "agreement-body-act-2023-2237", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2022_6.cat, 15, "regulation-2022-1519", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 56, "agreement-body-act-2023-2238", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2019_4.cat, 138, "regulation-2019-1009", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 56, "agreement-body-act-2023-2238", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2022_8.cat, 179, "regulation-2022-973", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 56, "agreement-body-act-2023-2238", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2019_4.cat, 138, "regulation-2019-1009", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 56, "agreement-body-act-2023-2238", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2022_8.cat, 179, "regulation-2022-973", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 57, "agreement-body-act-2023-2239", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2022_4.cat, 157, "decision-2022-874", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 57, "agreement-body-act-2023-2239", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2022_2.cat, 113, "decision-2022-1484", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 57, "agreement-body-act-2023-2239", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2012_4.cat, 84, "regulation-2012-528", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 57, "agreement-body-act-2023-2239", some 0, "1", "p-5", some 4⟩, ⟨EuLaw.S.y2012_4.cat, 84, "regulation-2012-528", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 57, "agreement-body-act-2023-2239", some 0, "1", "p-7", some 6⟩, ⟨EuLaw.S.y2012_4.cat, 84, "regulation-2012-528", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 57, "agreement-body-act-2023-2239", some 0, "1", "p-9", some 8⟩, ⟨EuLaw.S.y2022_2.cat, 115, "decision-2022-1488", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 57, "agreement-body-act-2023-2239", some 0, "1", "p-9", some 8⟩, ⟨EuLaw.S.y2012_4.cat, 84, "regulation-2012-528", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 57, "agreement-body-act-2023-2239", some 0, "1", "p-11", some 10⟩, ⟨EuLaw.S.y2022_2.cat, 116, "decision-2022-1489", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 57, "agreement-body-act-2023-2239", some 0, "1", "p-11", some 10⟩, ⟨EuLaw.S.y2012_4.cat, 84, "regulation-2012-528", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 57, "agreement-body-act-2023-2239", some 0, "1", "p-13", some 12⟩, ⟨EuLaw.S.y2022_2.cat, 117, "decision-2022-1494", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 57, "agreement-body-act-2023-2239", some 0, "1", "p-13", some 12⟩, ⟨EuLaw.S.y2012_4.cat, 84, "regulation-2012-528", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 57, "agreement-body-act-2023-2239", some 0, "1", "p-15", some 14⟩, ⟨EuLaw.S.y2022_2.cat, 118, "decision-2022-1495", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 57, "agreement-body-act-2023-2239", some 0, "1", "p-15", some 14⟩, ⟨EuLaw.S.y2012_4.cat, 84, "regulation-2012-528", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 57, "agreement-body-act-2023-2239", some 0, "1", "p-17", some 16⟩, ⟨EuLaw.S.y2022_2.cat, 119, "decision-2022-1496", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 57, "agreement-body-act-2023-2239", some 0, "1", "p-17", some 16⟩, ⟨EuLaw.S.y2012_4.cat, 84, "regulation-2012-528", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 57, "agreement-body-act-2023-2239", some 0, "1", "p-19", some 18⟩, ⟨EuLaw.S.y2012_4.cat, 84, "regulation-2012-528", some 2, "3", "p-3", some 41⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 57, "agreement-body-act-2023-2239", some 0, "1", "p-19", some 18⟩, ⟨EuLaw.S.y2022_2.cat, 120, "decision-2022-1497", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 57, "agreement-body-act-2023-2239", some 0, "1", "p-21", some 20⟩, ⟨EuLaw.S.y2022_2.cat, 132, "decision-2022-1515", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 57, "agreement-body-act-2023-2239", some 0, "1", "p-21", some 20⟩, ⟨EuLaw.S.y2012_4.cat, 84, "regulation-2012-528", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 58, "agreement-body-act-2023-2240", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2022_2.cat, 132, "decision-2022-1515", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 58, "agreement-body-act-2023-2240", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2022_2.cat, 114, "decision-2022-1485", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 58, "agreement-body-act-2023-2240", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2012_4.cat, 84, "regulation-2012-528", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 58, "agreement-body-act-2023-2240", some 1, "2", "p-1", some 0⟩, ⟨EuLaw.S.y2022_2.cat, 114, "decision-2022-1485", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 59, "agreement-body-act-2023-2241", some 0, "1", "p-1", some 0⟩, ⟨EuLaw.S.y2022_2.cat, 114, "decision-2022-1485", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 59, "agreement-body-act-2023-2241", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2022_3.cat, 64, "decision-2022-2325", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 59, "agreement-body-act-2023-2241", some 0, "1", "p-3", some 2⟩, ⟨EuLaw.S.y2012_4.cat, 84, "regulation-2012-528", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 59, "agreement-body-act-2023-2241", some 0, "1", "p-5", some 4⟩, ⟨EuLaw.S.y2022_3.cat, 65, "decision-2022-2326", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 59, "agreement-body-act-2023-2241", some 0, "1", "p-5", some 4⟩, ⟨EuLaw.S.y2012_4.cat, 84, "regulation-2012-528", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 59, "agreement-body-act-2023-2241", some 0, "1", "p-7", some 6⟩, ⟨EuLaw.S.y2022_3.cat, 66, "decision-2022-2327", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 59, "agreement-body-act-2023-2241", some 0, "1", "p-7", some 6⟩, ⟨EuLaw.S.y2012_4.cat, 84, "regulation-2012-528", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 60, "agreement-body-act-2023-2242", some 0, "1", "p-1/sp-2", some 1⟩, ⟨EuLaw.S.y2022_6.cat, 115, "regulation-2022-1990", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 60, "agreement-body-act-2023-2242", some 0, "1", "p-1/sp-2", some 1⟩, ⟨EuLaw.S.y2012_4.cat, 84, "regulation-2012-528", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 60, "agreement-body-act-2023-2242", some 0, "1", "p-2/sp-3", some 3⟩, ⟨EuLaw.S.y2022_6.cat, 108, "regulation-2022-1950", none, "", "", none⟩⟩,
+  ⟨⟨EuLaw.S.y2023_0.cat, 60, "agreement-body-act-2023-2242", some 0, "1", "p-2/sp-3", some 3⟩, ⟨EuLaw.S.y2012_4.cat, 84, "regulation-2012-528", none, "", "", none⟩⟩]
+
+/-- Every reference here starts at a subdivision that exists and lands on an article, subdivision or act in force. -/
+theorem ok : refs.all Ref.ok = true := by decide +kernel
+
+end EuLaw.R.R404

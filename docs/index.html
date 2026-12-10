@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>lean-eu-law — European Union Legislation in Lean 4</title>
+  <meta name="description" content="Interactive explorer for European Union legislation (EUR-Lex) formalized in Lean 4: kernel-proved cross-references, repealed-law faults, what cites each act, and statutory definitions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #ffffff;
+      --surface: #ffffff;
+      --surface-alt: #f6f6f4;
+      --surface-2: #f1f1ef;
+      --border: #e4e4e0;
+      --border-strong: #8c8b88;
+      --text: #1c1c1e;
+      --muted: #6e6e73;
+      --ink-2: #5c5c61;
+      --accent: #0e7c6b;
+      --accent-ink: #0a5c50;
+      --accent-tint: #eaf4f1;
+      --red: #b42318;
+      --red-soft: #fdf0ee;
+      --amber-soft: #fdf3e3;
+      --amber-ink: #8a5300;
+      --mono: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+      --sans: "Geist", system-ui, -apple-system, "Segoe UI", sans-serif;
+      --radius: 8px;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 16px/1.5 var(--sans); background: var(--bg); color: var(--text); -webkit-font-smoothing: antialiased; }
+    a { color: var(--accent-ink); text-decoration: underline; text-decoration-color: rgb(14 124 107 / 0.35); text-underline-offset: 2px; }
+    a:hover { text-decoration-color: currentColor; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    h1, h2, h3 { letter-spacing: -0.02em; font-weight: 600; }
+    strong { font-weight: 600; }
+
+    .container { max-width: 1152px; margin: 0 auto; padding: 0 24px; }
+    header { padding: 48px 0 32px; }
+    .header-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; flex-wrap: wrap; }
+    .brand h1 { margin: 0; font-size: clamp(32px, 6vw, 48px); line-height: 1.08; letter-spacing: -0.03em; }
+    .brand p { margin: 12px 0 0; color: var(--ink-2); max-width: 640px; font-size: 18px; line-height: 1.55; }
+    .header-links { display: flex; gap: 20px; flex-wrap: wrap; padding-top: 12px; font-size: 14px; }
+    .header-links a { color: var(--text); text-decoration: none; font-weight: 500; }
+    .header-links a:hover { color: var(--accent-ink); }
+    .header-links a.primary { color: var(--accent-ink); }
+
+    .kpi-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 32px; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .kpi { padding: 16px 16px 16px 0; }
+    .kpi + .kpi { padding-left: 16px; border-left: 1px solid var(--border); }
+    .kpi .num { font-size: 32px; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: -0.03em; line-height: 1.15; }
+    .kpi .label { font-size: 14px; color: var(--muted); margin-top: 2px; }
+    @media (max-width: 720px) {
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .kpi:nth-child(3) { border-left: 0; padding-left: 0; }
+      .kpi:nth-child(n+3) { border-top: 1px solid var(--border); }
+    }
+
+    nav.tabs { background: var(--bg); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 20; }
+    .tabs-inner { display: flex; gap: 24px; overflow-x: auto; }
+    .tab-btn { background: none; border: none; border-bottom: 2px solid transparent; padding: 14px 0 12px; font: 500 15px var(--sans); color: var(--muted); cursor: pointer; white-space: nowrap; }
+    .tab-btn:hover { color: var(--text); }
+    .tab-btn.active { color: var(--text); border-bottom-color: var(--text); }
+
+    main { padding-top: 32px; padding-bottom: 64px; }
+    .panel { display: none; }
+    .panel.active { display: block; }
+
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px 24px; margin-bottom: 16px; }
+    .card h2 { font-size: 22px; line-height: 1.3; }
+    .card h3 { font-size: 18px; line-height: 1.35; }
+    .controls { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-bottom: 16px; }
+    input[type="search"], input[type="text"], select { font: 16px var(--sans); height: 44px; padding: 0 12px; border: 1px solid var(--border-strong); border-radius: 8px; background: var(--surface); color: var(--text); outline: none; }
+    input[type="search"]:focus, input[type="text"]:focus, select:focus { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+    .search-grow { flex: 1 1 280px; }
+    .pills { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+    .pill { font: 500 13px var(--sans); height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--ink-2); cursor: pointer; }
+    .pill:hover { border-color: var(--text); color: var(--text); }
+    .pill.active { background: var(--text); color: #fff; border-color: var(--text); }
+
+    .tag { display: inline-block; font-size: 12px; font-weight: 500; padding: 1px 8px; border-radius: 999px; vertical-align: middle; }
+    .tag-live { background: var(--red-soft); color: var(--red); }
+    .tag-ctx { background: var(--surface-2); color: var(--ink-2); }
+    .tag-ok { background: var(--accent-tint); color: var(--accent-ink); }
+    .tag-scope { background: var(--surface-2); color: var(--ink-2); }
+    .tag-gold { background: var(--amber-soft); color: var(--amber-ink); }
+
+    .meta-bar { display: flex; justify-content: space-between; align-items: center; font-size: 14px; color: var(--muted); margin-bottom: 12px; flex-wrap: wrap; gap: 8px; }
+
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th { text-align: left; font-size: 13px; font-weight: 500; color: var(--muted); padding: 8px 12px 8px 0; border-bottom: 1px solid var(--text); }
+    td { padding: 12px 12px 12px 0; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tr:hover td { background: var(--surface-alt); }
+    .mono { font-family: var(--mono); font-size: 13px; }
+    .quote { display: inline-block; font-family: var(--mono); font-size: 13px; background: var(--surface-2); color: var(--text); padding: 1px 6px; border-radius: 4px; margin-top: 4px; }
+    .subtext { font-size: 14px; color: var(--muted); margin-top: 2px; }
+    .pager { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; font-size: 14px; color: var(--muted); }
+    .btn { font: 500 14px var(--sans); height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; }
+    .btn:hover:not(:disabled) { border-color: var(--text); }
+    .btn:disabled { color: #aeaeb2; cursor: not-allowed; }
+
+    .ac-wrap { position: relative; flex: 1 1 340px; }
+    .ac-wrap input { width: 100%; }
+    .ac-list { position: absolute; top: calc(100% + 4px); left: 0; right: 0; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; box-shadow: 0 8px 24px rgb(0 0 0 / 0.08); max-height: 300px; overflow-y: auto; z-index: 30; display: none; padding: 4px; }
+    .ac-item { padding: 8px 10px; cursor: pointer; border-radius: 4px; font-size: 14px; }
+    .ac-item:hover { background: var(--surface-alt); }
+    .split-2 { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px; }
+    @media (max-width: 860px) { .split-2 { grid-template-columns: minmax(0, 1fr); } }
+
+    .defs-layout { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 24px; align-items: start; }
+    @media (max-width: 860px) { .defs-layout { grid-template-columns: minmax(0, 1fr); } }
+    .term-list { max-height: 620px; overflow-y: auto; border: 1px solid var(--border); border-radius: 8px; }
+    .term-row { display: flex; justify-content: space-between; align-items: center; padding: 8px 12px; border-bottom: 1px solid var(--border); cursor: pointer; font-size: 14px; }
+    .term-row:last-child { border-bottom: 0; }
+    .term-row:hover { background: var(--surface-alt); }
+    .term-row.active { background: var(--accent-tint); color: var(--accent-ink); font-weight: 500; }
+    .def-card { border: 1px solid var(--border); border-radius: 8px; padding: 16px; margin-bottom: 12px; }
+    .def-card-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; margin-bottom: 4px; }
+    .def-words { font-size: 15px; line-height: 1.6; background: var(--surface-alt); padding: 12px; border-radius: 8px; margin: 8px 0; }
+
+    .bar-row { display: grid; grid-template-columns: 190px minmax(0, 1fr) 70px; gap: 12px; align-items: center; margin: 8px 0; font-size: 14px; }
+    .bar-track { height: 8px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
+    .bar-fill { height: 100%; background: var(--text); border-radius: 999px; }
+    .bar-fill.live { background: var(--red); }
+
+    footer { font-size: 13px; color: var(--muted); padding: 24px 0 40px; border-top: 1px solid var(--border); }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="header-top">
+      <div class="brand">
+        <h1>EU law in Lean 4</h1>
+        <p>The European Union legal corpus (EUR-Lex) with every cross-reference checked by Lean’s kernel. Browse the references that still point at repealed law, see what cites an act, and compare statutory definitions.</p>
+      </div>
+      <div class="header-links">
+        <a class="primary" href="graph/">Graph</a>
+        <a href="https://github.com/GustavFredrikson/lean-eu-law" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://github.com/GustavFredrikson/lean-eu-law/blob/main/REPORT.md" target="_blank" rel="noopener">Report</a>
+        <a href="https://github.com/GustavFredrikson/lean-eu-law/blob/main/REPRODUCE.md" target="_blank" rel="noopener">Reproduce</a>
+      </div>
+    </div>
+
+    <div class="kpi-grid" id="kpi-grid">
+      <div class="kpi"><div class="num" id="kpi-acts">—</div><div class="label">Acts in force</div></div>
+      <div class="kpi"><div class="num" id="kpi-refs">—</div><div class="label">Cross-references proved</div></div>
+      <div class="kpi"><div class="num" id="kpi-live">—</div><div class="label">Faults in live law, of <span id="kpi-total-faults">—</span> proved</div></div>
+      <div class="kpi"><div class="num" id="kpi-defs">—</div><div class="label">Definitions, <span id="kpi-multi-defs">—</span> terms in several acts</div></div>
+    </div>
+  </div>
+</header>
+
+<nav class="tabs">
+  <div class="container tabs-inner">
+    <button class="tab-btn active" data-tab="faults">Faults</button>
+    <button class="tab-btn" data-tab="impact">What cites an act</button>
+    <button class="tab-btn" data-tab="defs">Definitions</button>
+    <button class="tab-btn" data-tab="about">Method</button>
+  </div>
+</nav>
+
+<main class="container">
+  <!-- TAB 1: FAULTS -->
+  <section id="tab-faults" class="panel active">
+    <div class="card">
+      <div class="controls">
+        <input type="search" id="f-search" class="search-grow" placeholder="Search act id, CELEX, title or quoted words">
+        <select id="f-kind">
+          <option value="all">All fault types</option>
+          <option value="actInactive">Cited statute repealed</option>
+          <option value="inactive">Cited § or chapter repealed</option>
+        </select>
+      </div>
+      <div class="pills" id="f-ctx-pills">
+        <button class="pill active" data-ctx="live">Live law</button>
+        <button class="pill" data-ctx="all">All contexts</button>
+        <button class="pill" data-ctx="past_period">Past period</button>
+        <button class="pill" data-ctx="temporary">Temporary or transitional</button>
+        <button class="pill" data-ctx="earlier_law">Earlier law named</button>
+        <button class="pill" data-ctx="treaty">Treaty</button>
+      </div>
+      <div class="meta-bar">
+        <span id="f-count">Loading faults...</span>
+        <span>Every row is proved by Lean's kernel (<span class="mono">decide +kernel</span>) from the extracted structure.</span>
+      </div>
+      <div style="overflow-x:auto;">
+        <table>
+          <thead>
+            <tr>
+              <th>Citing provision</th>
+              <th>Quoted reference</th>
+              <th>Cited repealed law</th>
+              <th>Context and proof</th>
+            </tr>
+          </thead>
+          <tbody id="f-tbody"></tbody>
+        </table>
+      </div>
+      <div class="pager">
+        <button class="btn" id="f-prev">Previous</button>
+        <span id="f-page-info"></span>
+        <button class="btn" id="f-next">Next</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 2: BLAST RADIUS -->
+  <section id="tab-impact" class="panel">
+    <div class="card">
+      <h2 style="margin:0 0 4px;">What cites an act</h2>
+      <p class="subtext" style="margin:0 0 16px;">Pick an act, and optionally a chapter, to see every other act in force that cites it, and what it cites. This is what to check before changing it.</p>
+      <div class="controls">
+        <div class="ac-wrap">
+          <input type="text" id="i-search" placeholder="number or title">
+          <div class="ac-list" id="i-ac"></div>
+        </div>
+        <input type="text" id="i-chap" style="width:140px;" placeholder="Chapter">
+      </div>
+      <div class="pills" id="i-quick">
+        <button class="pill" data-sfs="gdpr" data-chap="">GDPR (2016/679)</button>
+        <button class="pill" data-sfs="tfeu" data-chap="">TFEU</button>
+        <button class="pill" data-sfs="ai-act" data-chap="">AI Act (2024/1689)</button>
+        <button class="pill" data-sfs="mifid-ii" data-chap="">MiFID II (2014/65)</button>
+        <button class="pill" data-sfs="reach" data-chap="">REACH (1907/2006)</button>
+        <button class="pill" data-sfs="vat-directive" data-chap="">VAT Directive (2006/112)</button>
+      </div>
+    </div>
+
+    <div id="i-result"></div>
+  </section>
+
+  <!-- TAB 3: DEFINITIONS -->
+  <section id="tab-defs" class="panel">
+    <div class="card">
+      <div class="controls">
+        <input type="search" id="d-search" class="search-grow" placeholder="Search a term, such as personal data or näringsidkare">
+      </div>
+      <div class="pills" id="d-filter-pills">
+        <button class="pill active" data-mode="multi">Defined in two or more acts</button>
+        <button class="pill" data-mode="all">All terms</button>
+      </div>
+      <div class="defs-layout">
+        <div>
+          <div class="meta-bar"><span id="d-list-count">Loading...</span></div>
+          <div class="term-list" id="d-term-list"></div>
+        </div>
+        <div id="d-detail"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 4: METHODOLOGY -->
+  <section id="tab-about" class="panel">
+    <div class="card">
+      <h2 style="margin-top:0;">Where the proved faults sit</h2>
+      <p class="subtext" style="margin-bottom:16px;">Lean's kernel proves all <strong>1,683</strong> faults from the extracted structure. Fixed Python rules (<span class="mono">tools/classify.py</span>) then separate live law from spent, transitional, historical, and treaty provisions.</p>
+      <div id="about-bars"></div>
+    </div>
+
+    <div class="split-2">
+      <div class="card">
+        <h3 style="margin-top:0;">What Lean proves, and what the rules do</h3>
+        <ul style="padding-left:18px;font-size:15px;">
+          <li><strong>Proved by Lean's kernel (<span class="mono">decide +kernel</span>):</strong> Every valid reference (87,797), every fault (1,683), and every definition (2,365) sits on an existing, in-force subdivision, and every fault's target is marked repealed in the structure.</li>
+          <li><strong>Checked at elaboration time (<span class="mono">#index_complete</span>):</strong> Every catalogue bucket lists exactly the acts declared in its namespace, so none is left out silently.</li>
+          <li><strong>Measured regex accuracy:</strong> In a held-out random sample of 80 live faults (AI-assisted check against source text, not lawyer-reviewed), the reading was right in <strong>78/80 (97.5%)</strong> and substantively stale in <strong>69/80 (86.3%)</strong>.</li>
+          <li><strong>No language model in the pipeline:</strong> deterministic Python and the Lean 4.35 core library.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="margin-top:0;">Attribution and licence</h3>
+        <p style="font-size:15px;">Independent port of the CC0 Lean 4 kernel and method from <a href="https://github.com/lexifina/lean-romania-law" target="_blank" rel="noopener">lexifina/lean-romania-law</a> and <a href="https://github.com/lexifina/lean-us-law" target="_blank" rel="noopener">lexifina/lean-us-law</a>.</p>
+        <p style="font-size:15px;">EU statutory text from <a href="https://github.com/lexifina/european-union-law" target="_blank" rel="noopener">lexifina/european-union-law</a> (commit <span class="mono">cee7ccdd5d</span>, retrieved 3 November 2026, EUR-Lex / Publications Office of the European Union). Lexifina has not reviewed or endorsed this port.</p>
+        <p style="font-size:15px;">Released under <strong>CC0 1.0 Universal</strong>. Swedish statutes are not protected by copyright (<em>upphovsrättslagen (1960:729) 1 Art. 9 §</em>). Not legal advice.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">CC0 1.0. EU legal texts from EUR-Lex / Publications Office via lexifina/european-union-law (retrieved 3 November 2026). Not legal advice.</div>
+</footer>
+
+<script>
+const REPO = "https://github.com/GustavFredrikson/lean-eu-law";
+const SRC_BASE = "https://github.com/lexifina/european-union-law/tree/773972bb09/";
+const fmt = n => Number(n).toLocaleString("en-US");
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const leanUrl = mod => `${REPO}/blob/main/${mod.replaceAll('.', '/')}.lean`;
+const fmtPar = p => !p || p === "ingress" ? "" : p.startsWith("kap-") ? `${p.slice(4)} Art.` : p.includes(":") ? `${p.split(":")[0]} Art. ${p.split(":")[1]} §` : `${p} §`;
+
+const state = {
+  summary: null,
+  faults: null,
+  fCtx: "live",
+  fKind: "all",
+  fQuery: "",
+  fPage: 0,
+  impact: null,
+  iIdx: null,
+  iChap: "",
+  defs: null,
+  dMode: "multi",
+  dQuery: "",
+  dSelected: null,
+};
+
+// Load summary immediately
+fetch("data/summary.json").then(r => r.json()).then(s => {
+  state.summary = s;
+  document.getElementById("kpi-acts").textContent = fmt(s.acts_in_force);
+  document.getElementById("kpi-refs").textContent = fmt(s.references_proved_ok);
+  document.getElementById("kpi-live").textContent = fmt(s.faults_by_context.live);
+  document.getElementById("kpi-total-faults").textContent = fmt(s.faults);
+  document.getElementById("kpi-defs").textContent = fmt(s.definitions_proved);
+  document.getElementById("kpi-multi-defs").textContent = fmt(s.multi_act_defined_terms);
+  renderAbout();
+});
+
+// Tab switching
+document.querySelectorAll(".tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+    document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+    btn.classList.add("active");
+    const t = btn.dataset.tab;
+    document.getElementById(`tab-${t}`).classList.add("active");
+    if (t === "faults") ensureFaults();
+    if (t === "impact") ensureImpact();
+    if (t === "defs") ensureDefs();
+  });
+});
+
+// ---------------- FAULTS ----------------
+async function ensureFaults() {
+  if (!state.faults) {
+    state.faults = await fetch("data/faults.json").then(r => r.json());
+  }
+  renderFaults();
+}
+
+function renderFaults() {
+  const q = state.fQuery.trim().toLowerCase();
+  const filtered = state.faults.filter(r => {
+    if (state.fCtx !== "all" && r.ctx !== state.fCtx) return false;
+    if (state.fKind !== "all" && r.res !== state.fKind) return false;
+    if (q) {
+      const hay = `${r.sa} ${r.st} ${r.w} ${r.da} ${r.dt} ${r.sp} ${r.dp}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+  const perPage = 40;
+  const pages = Math.max(1, Math.ceil(filtered.length / perPage));
+  if (state.fPage >= pages) state.fPage = pages - 1;
+  const slice = filtered.slice(state.fPage * perPage, (state.fPage + 1) * perPage);
+
+  document.getElementById("f-count").textContent = `Showing ${fmt(filtered.length)} proved fault${filtered.length === 1 ? "" : "s"}`;
+  document.getElementById("f-page-info").textContent = `Page ${state.fPage + 1} of ${pages}`;
+  document.getElementById("f-prev").disabled = state.fPage === 0;
+  document.getElementById("f-next").disabled = state.fPage >= pages - 1;
+
+  const ctxLabels = { live: "live", past_period: "past period", temporary: "temporary", earlier_law: "earlier law", treaty: "treaty" };
+  document.getElementById("f-tbody").innerHTML = slice.map(r => `
+    <tr>
+      <td>
+        <strong><a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.sa)}</a></strong>
+        ${r.sp && r.sp !== "ingress" ? `<span class="mono"> ${esc(fmtPar(r.sp))}</span>` : ""}
+        <div class="subtext">${esc(r.st)}</div>
+      </td>
+      <td><span class="quote">${esc(r.w)}</span></td>
+      <td>
+        <strong>${esc(r.da)}</strong> ${r.dp ? `<span class="mono">${esc(fmtPar(r.dp))}</span>` : ""}
+        <div class="subtext">${esc(r.dt)}</div>
+        <div class="subtext">${r.res === "actInactive" ? "Act repealed" : "§ / chapter repealed"}</div>
+      </td>
+      <td>
+        <span class="tag ${r.ctx === "live" ? "tag-live" : "tag-ctx"}">${esc(ctxLabels[r.ctx] || r.ctx)}</span>
+        <div class="subtext" style="margin-top:5px;">
+          <a class="mono" href="${esc(leanUrl(r.mod))}" target="_blank" rel="noopener">${esc(r.mod)}</a>
+        </div>
+      </td>
+    </tr>
+  `).join("") || `<tr><td colspan="4" style="text-align:center;color:var(--muted);padding:24px;">No matching faults.</td></tr>`;
+}
+
+document.getElementById("f-search").addEventListener("input", e => { state.fQuery = e.target.value; state.fPage = 0; renderFaults(); });
+document.getElementById("f-kind").addEventListener("change", e => { state.fKind = e.target.value; state.fPage = 0; renderFaults(); });
+document.querySelectorAll("#f-ctx-pills .pill").forEach(p => p.addEventListener("click", () => {
+  document.querySelectorAll("#f-ctx-pills .pill").forEach(x => x.classList.remove("active"));
+  p.classList.add("active");
+  state.fCtx = p.dataset.ctx;
+  state.fPage = 0;
+  renderFaults();
+}));
+document.getElementById("f-prev").addEventListener("click", () => { if (state.fPage > 0) { state.fPage--; renderFaults(); } });
+document.getElementById("f-next").addEventListener("click", () => { state.fPage++; renderFaults(); });
+
+// ---------------- BLAST RADIUS ----------------
+async function ensureImpact() {
+  if (!state.impact) {
+    document.getElementById("i-result").innerHTML = `<div class="card">Loading cross-reference graph...</div>`;
+    state.impact = await fetch("data/impact.json").then(r => r.json());
+    selectImpactBySfs("gdpr", "");
+  }
+}
+
+function selectImpactBySfs(sfs, chap = "") {
+  const idx = state.impact.nodes.findIndex(n => n[0] === sfs);
+  if (idx === -1) return;
+  state.iIdx = idx;
+  state.iChap = chap;
+  document.getElementById("i-search").value = `${state.impact.nodes[idx][0]} — ${state.impact.nodes[idx][1]}`;
+  document.getElementById("i-chap").value = chap;
+  document.getElementById("i-ac").style.display = "none";
+  renderImpact();
+}
+
+function renderImpact() {
+  if (state.iIdx === null || !state.impact) return;
+  const node = state.impact.nodes[state.iIdx];
+  const chap = state.iChap.trim().toLowerCase();
+  const rawInc = state.impact.inc[String(state.iIdx)] || [];
+  const inc = chap ? rawInc.filter(r => r[3].includes(chap)) : rawInc;
+  const out = state.impact.out[String(state.iIdx)] || [];
+  const totalIncRefs = inc.reduce((a, r) => a + r[1], 0);
+  const statusTag = node[2] === "inForce" ? `<span class="tag tag-ok">In force</span>` : `<span class="tag tag-live">${esc(node[2])}</span>`;
+
+  document.getElementById("i-result").innerHTML = `
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;">
+        <div>
+          <h3 style="margin:0;">${esc(node[1])} ${statusTag} ${chap ? `<span class="tag tag-gold">${esc(chap)} Art.</span>` : ""}</h3>
+          <div class="subtext">${esc(node[0])} ${node[3] ? `· <a href="${esc(SRC_BASE + node[3])}" target="_blank" rel="noopener">View source text</a>` : ""}</div>
+        </div>
+        <div style="font-weight:500;font-variant-numeric:tabular-nums;">Cited by ${fmt(inc.length)} other acts, in ${fmt(totalIncRefs)} places</div>
+      </div>
+    </div>
+    <div class="split-2">
+      <div class="card">
+        <h3 style="margin:0 0 12px;">Acts that cite it${chap ? ` (${esc(chap)} Art.)` : ""}</h3>
+        ${inc.length ? `<table>
+          <thead><tr><th>Refs</th><th>Citing statute</th><th>Examples (citing → cited)</th></tr></thead>
+          <tbody>
+            ${inc.slice(0, 60).map(r => {
+              const s = state.impact.nodes[r[0]];
+              return `<tr>
+                <td class="mono"><strong>${r[1]}</strong></td>
+                <td><a href="#" class="jump-act" data-idx="${r[0]}"><strong>${esc(s[0])}</strong></a><div class="subtext">${esc(s[1])}</div></td>
+                <td class="mono" style="font-size:12px;color:var(--muted);">${esc(r[2].join(", "))}</td>
+              </tr>`;
+            }).join("")}
+          </tbody>
+        </table>` : `<p class="subtext">No external statutes found citing this target${chap ? ` in ${esc(chap)} Art.` : ""}.</p>`}
+        ${inc.length > 60 ? `<p class="subtext" style="margin-top:10px;">Showing the top 60 of ${inc.length} citing acts.</p>` : ""}
+      </div>
+      <div class="card">
+        <h3 style="margin:0 0 12px;">Acts that ${esc(node[0])} cites</h3>
+        ${out.length ? `<table>
+          <thead><tr><th>Refs</th><th>Cited statute</th></tr></thead>
+          <tbody>
+            ${out.map(r => {
+              const d = state.impact.nodes[r[0]];
+              return `<tr>
+                <td class="mono"><strong>${r[1]}</strong></td>
+                <td><a href="#" class="jump-act" data-idx="${r[0]}"><strong>${esc(d[0])}</strong></a> ${d[2] !== "inForce" ? `<span class="tag tag-live">${esc(d[2])}</span>` : ""}<div class="subtext">${esc(d[1])}</div></td>
+              </tr>`;
+            }).join("")}
+          </tbody>
+        </table>` : `<p class="subtext">No outgoing external citations recorded.</p>`}
+      </div>
+    </div>
+  `;
+  document.querySelectorAll(".jump-act").forEach(a => a.addEventListener("click", e => {
+    e.preventDefault();
+    const idx = Number(a.dataset.idx);
+    selectImpactBySfs(state.impact.nodes[idx][0], "");
+  }));
+}
+
+document.getElementById("i-search").addEventListener("input", e => {
+  if (!state.impact) return;
+  const q = e.target.value.trim().toLowerCase();
+  const list = document.getElementById("i-ac");
+  if (!q) { list.style.display = "none"; return; }
+  const matches = [];
+  for (let i = 0; i < state.impact.nodes.length && matches.length < 15; i++) {
+    const n = state.impact.nodes[i];
+    if (n[0].toLowerCase().includes(q) || n[1].toLowerCase().includes(q)) matches.push([i, n]);
+  }
+  if (!matches.length) { list.style.display = "none"; return; }
+  list.innerHTML = matches.map(([i, n]) => `
+    <div class="ac-item" data-idx="${i}">
+      <strong>${esc(n[0])}</strong> — ${esc(n[1])}
+      ${n[2] !== "inForce" ? `<span class="tag tag-live">${esc(n[2])}</span>` : ""}
+    </div>
+  `).join("");
+  list.style.display = "block";
+  list.querySelectorAll(".ac-item").forEach(el => el.addEventListener("click", () => {
+    const idx = Number(el.dataset.idx);
+    selectImpactBySfs(state.impact.nodes[idx][0], document.getElementById("i-chap").value);
+  }));
+});
+document.getElementById("i-chap").addEventListener("input", e => { state.iChap = e.target.value; renderImpact(); });
+document.querySelectorAll("#i-quick .pill").forEach(p => p.addEventListener("click", () => {
+  if (state.impact) selectImpactBySfs(p.dataset.sfs, p.dataset.chap);
+}));
+
+// ---------------- DEFINITIONS ----------------
+async function ensureDefs() {
+  if (!state.defs) {
+    state.defs = await fetch("data/definitions.json").then(r => r.json());
+    state.dSelected = state.defs[0]?.term || null;
+  }
+  renderDefs();
+}
+
+function renderDefs() {
+  const q = state.dQuery.trim().toLowerCase();
+  const list = state.defs.filter(d => {
+    if (state.dMode === "multi" && d.acts < 2) return false;
+    if (q && !d.term.includes(q)) return false;
+    return true;
+  });
+  document.getElementById("d-list-count").textContent = `${fmt(list.length)} terms`;
+  if (list.length && !list.some(x => x.term === state.dSelected)) {
+    state.dSelected = list[0].term;
+  }
+  document.getElementById("d-term-list").innerHTML = list.slice(0, 250).map(d => `
+    <div class="term-row ${d.term === state.dSelected ? "active" : ""}" data-term="${esc(d.term)}">
+      <span>${esc(d.term)}</span>
+      <span class="tag tag-ctx">${d.acts} act${d.acts === 1 ? "" : "s"}</span>
+    </div>
+  `).join("") || `<div style="padding:16px;color:var(--muted);font-size:14px;">No matching terms.</div>`;
+
+  document.querySelectorAll(".term-row").forEach(el => el.addEventListener("click", () => {
+    state.dSelected = el.dataset.term;
+    renderDefs();
+  }));
+
+  const sel = state.defs.find(d => d.term === state.dSelected);
+  if (!sel) {
+    document.getElementById("d-detail").innerHTML = `<div class="subtext">Select a term to compare its statutory definitions.</div>`;
+    return;
+  }
+  document.getElementById("d-detail").innerHTML = `
+    <h2 style="margin:0 0 4px;">“${esc(sel.term)}”</h2>
+    <div class="subtext" style="margin-bottom:14px;">Defined ${sel.items.length} time${sel.items.length === 1 ? "" : "s"} across ${sel.acts} act${sel.acts === 1 ? "" : "s"} in force</div>
+    ${sel.items.map(x => `
+      <div class="def-card">
+        <div class="def-card-head">
+          <div>
+            <strong><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.sa)}</a></strong>
+            <span class="mono">${esc(fmtPar(x.sp))}</span>
+            <span class="subtext"> · ${esc(x.st)}</span>
+          </div>
+          <div>
+            <span class="tag tag-scope">scope: ${esc(x.sc)}</span>
+            <a class="mono" style="margin-left:6px;font-size:12px;" href="${esc(leanUrl(x.mod))}" target="_blank" rel="noopener">${esc(x.mod)}</a>
+          </div>
+        </div>
+        <div class="def-words">${esc(x.w)}</div>
+      </div>
+    `).join("")}
+  `;
+}
+
+document.getElementById("d-search").addEventListener("input", e => { state.dQuery = e.target.value; renderDefs(); });
+document.querySelectorAll("#d-filter-pills .pill").forEach(p => p.addEventListener("click", () => {
+  document.querySelectorAll("#d-filter-pills .pill").forEach(x => x.classList.remove("active"));
+  p.classList.add("active");
+  state.dMode = p.dataset.mode;
+  renderDefs();
+}));
+
+// ---------------- ABOUT ----------------
+function renderAbout() {
+  const s = state.summary;
+  if (!s) return;
+  const rows = [
+    ["Live law", s.faults_by_context.live, true],
+    ["Past period", s.faults_by_context.past_period, false],
+    ["Temporary / transitional", s.faults_by_context.temporary, false],
+    ["Earlier law named", s.faults_by_context.earlier_law, false],
+    ["Treaty", s.faults_by_context.treaty, false],
+  ];
+  const max = Math.max(...rows.map(r => r[1]));
+  document.getElementById("about-bars").innerHTML = rows.map(([label, n, isLive]) => `
+    <div class="bar-row">
+      <strong>${esc(label)}</strong>
+      <div class="bar-track"><div class="bar-fill ${isLive ? "live" : ""}" style="width:${(n / max * 100).toFixed(1)}%"></div></div>
+      <span class="mono" style="text-align:right;">${fmt(n)}</span>
+    </div>
+  `).join("");
+}
+
+// Initial load
+ensureFaults();
+</script>
+</body>
+</html>
