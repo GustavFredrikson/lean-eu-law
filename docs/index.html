@@ -181,10 +181,7 @@
       <div class="pills" id="f-ctx-pills">
         <button class="pill active" data-ctx="live">Live law</button>
         <button class="pill" data-ctx="all">All contexts</button>
-        <button class="pill" data-ctx="past_period">Past period</button>
-        <button class="pill" data-ctx="temporary">Temporary or transitional</button>
-        <button class="pill" data-ctx="earlier_law">Earlier law named</button>
-        <button class="pill" data-ctx="treaty">Treaty</button>
+        <button class="pill" data-ctx="redirected">Redirected</button>
       </div>
       <div class="meta-bar">
         <span id="f-count">Loading faults...</span>
@@ -346,7 +343,7 @@ async function ensureFaults() {
     // appears more than once when a passage repeats in the source. Keep the first row; data is unchanged.
     const seen = new Set();
     state.faults = all.filter(r => {
-      const k = JSON.stringify([r.sa, r.sp, r.w, r.da]);
+      const k = JSON.stringify([r.sa, r.sp, r.w, r.da, r.dp, r.ctx, r.res]);
       if (seen.has(k)) return false;
       seen.add(k);
       return true;
@@ -379,7 +376,7 @@ function renderFaults() {
   document.getElementById("f-prev").disabled = state.fPage === 0;
   document.getElementById("f-next").disabled = state.fPage >= pages - 1;
 
-  const ctxLabels = { live: "live", past_period: "past period", temporary: "temporary", earlier_law: "earlier law", treaty: "treaty" };
+  const ctxLabels = { live: "live", past_period: "past period", temporary: "temporary", earlier_law: "earlier law", treaty: "treaty", redirected: "redirected" };
   document.getElementById("f-tbody").innerHTML = slice.map(r => `
     <tr>
       <td>
@@ -597,11 +594,8 @@ function renderAbout() {
   const s = state.summary;
   if (!s) return;
   const rows = [
-    ["Live law", s.faults_by_context.live, true],
-    ["Past period", s.faults_by_context.past_period, false],
-    ["Temporary / transitional", s.faults_by_context.temporary, false],
-    ["Earlier law named", s.faults_by_context.earlier_law, false],
-    ["Treaty", s.faults_by_context.treaty, false],
+    ["Live law", s.faults_live, true],
+    ["Redirected (citation points on to a successor act)", s.faults_redirected, false],
   ];
   const max = Math.max(...rows.map(r => r[1]));
   document.getElementById("about-bars").innerHTML = rows.map(([label, n, isLive]) => `
