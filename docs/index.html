@@ -257,7 +257,7 @@
   <section id="tab-about" class="panel">
     <div class="card">
       <h2 style="margin-top:0;">Where the proved faults sit</h2>
-      <p class="subtext" style="margin-bottom:16px;">Lean's kernel proves all <strong>1,683</strong> faults from the extracted structure. Fixed Python rules (<span class="mono">tools/classify.py</span>) then separate live law from spent, transitional, historical, and treaty provisions.</p>
+      <p class="subtext" style="margin-bottom:16px;">Lean's kernel proves all <strong><span class="sum" data-k="faults">—</span></strong> faults from the extracted structure. Fixed Python rules then separate live law from citations redirected to a successor act.</p>
       <div id="about-bars"></div>
     </div>
 
@@ -265,7 +265,7 @@
       <div class="card">
         <h3 style="margin-top:0;">What Lean proves, and what the rules do</h3>
         <ul style="padding-left:18px;font-size:15px;">
-          <li><strong>Proved by Lean's kernel (<span class="mono">decide +kernel</span>):</strong> Every valid reference (87,797), every fault (1,683), and every definition (2,365) sits on an existing, in-force subdivision, and every fault's target is marked repealed in the structure.</li>
+          <li><strong>Proved by Lean's kernel (<span class="mono">decide +kernel</span>):</strong> Every valid reference (<span class="sum" data-k="references_proved_ok">—</span>), every fault (<span class="sum" data-k="faults">—</span>), and every definition (<span class="sum" data-k="definitions">—</span>) sits on an existing, in-force subdivision, and every fault's target is marked repealed in the structure.</li>
           <li><strong>Checked at elaboration time (<span class="mono">#index_complete</span>):</strong> Every catalogue bucket lists exactly the acts declared in its namespace, so none is left out silently.</li>
           <li><strong>Measured regex accuracy:</strong> In a held-out random sample of 80 live faults (AI-assisted check against source text, not lawyer-reviewed), the reading was right in <strong>78/80 (97.5%)</strong> and substantively stale in <strong>69/80 (86.3%)</strong>.</li>
           <li><strong>No language model in the pipeline:</strong> deterministic Python and the Lean 4.35 core library.</li>
@@ -318,6 +318,7 @@ fetch("data/summary.json").then(r => r.json()).then(s => {
   document.getElementById("kpi-total-faults").textContent = fmt(s.faults);
   document.getElementById("kpi-defs").textContent = fmt(s.definitions);
   document.getElementById("kpi-multi-defs").textContent = fmt(s.terms_defined_in_multiple_acts);
+  document.querySelectorAll(".sum").forEach(el => { if (s[el.dataset.k] != null) el.textContent = fmt(s[el.dataset.k]); });
   renderAbout();
 });
 
