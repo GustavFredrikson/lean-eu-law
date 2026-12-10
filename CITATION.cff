@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. Each GitHub release carries a CITATION.cff with its version and release date."
+title: "Lean EU Law"
+abstract: "European Union legislation (EUR-Lex) in Lean 4: structure, cross-references, machine-checked faults, statutory definitions, Rules-as-Code, and 3D citation graph"
+authors:
+  - family-names: Fredrikson
+    given-names: Gustav
+license: CC0-1.0
+repository-code: "https://github.com/GustavFredrikson/lean-eu-law"
+type: software
