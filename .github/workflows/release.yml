@@ -34,7 +34,7 @@ jobs:
         run: |
           set -euo pipefail
           git fetch --tags --force --quiet origin
-          last=$(git tag --sort=-creatordate | head -n1)
+          last=$(git tag --merged "$HEAD_SHA" --sort=-creatordate | head -n1)
           if [ -n "$last" ] && [ "$(git rev-list --count "$last..$HEAD_SHA")" = 0 ]; then
             echo "No changes since $last; skipping."; exit 0
           fi
