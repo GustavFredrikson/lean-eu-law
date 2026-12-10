@@ -5,19 +5,19 @@ agreements from EUR-Lex) as Lean 4 code, so that a proof checker can verify what
 
 The first use is a check that every cross-reference in EU law still points at law in force. Across **47,957** EU acts
 (**44,633** in force, **1,866** repealed by explicit statutory repeal clauses, **1,458** untracked/historical), it
-proves **265,962** valid cross-references and finds **18,581 references to repealed EU acts in acts that are in force**,
-proving each one in Lean 4's kernel. **10,206** of them sit on repealed acts without a detected statutory redirect
-clause, and **8,375** are covered by a redirect clause (such as Directive 95/46/EC, still cited **392** times after
+proves **265,962** valid cross-references and finds **18,452 references to repealed EU acts in acts that are in force**,
+proving each one in Lean 4's kernel. **7,008** of them sit on repealed acts without a detected statutory redirect
+clause, and **11,444** are covered by a redirect clause (such as Directive 95/46/EC, still cited **392** times after
 GDPR repealed it on 25 May 2018, or MiFID I 2004/39/EC, still cited **244** times after MiFID II repealed it on 3
 January 2018). These are reference anomalies, not proven legal contradictions.
 
 A second check audits **11,895** in-force Commission Delegated (Art. 290 TFEU) and Implementing (Art. 291 TFEU) acts
-and finds **237** whose titled parent basic act has been repealed. See [EMPOWERMENT.md](EMPOWERMENT.md).
+and finds **76** whose titled parent basic act has been repealed. See [EMPOWERMENT.md](EMPOWERMENT.md).
 
 Read [REPORT.md](REPORT.md) and [EFFECTS.md](EFFECTS.md) for the findings and methodology, or browse the interactive
 [Web Explorer](https://gustavfredrikson.github.io/lean-eu-law/) (faults, blast radius, and statutory definitions). The
-[3D graph](https://gustavfredrikson.github.io/lean-eu-law/graph/) shows the core citation network of **5,074** EU acts
-and **70,805** kernel-proved references between them, with references to repealed acts in red: search an act, click it
+[3D graph](https://gustavfredrikson.github.io/lean-eu-law/graph/) shows the core citation network of **5,066** EU acts
+and **70,756** kernel-proved references between them, with references to repealed acts in red: search an act, click it
 for what it cites and what cites it, focus its neighbourhood, or find the shortest chain of citations between two acts.
 
 **Status: release v1, 10 December 2026.** Corpus snapshot retrieved 3 November 2026 (`lexifina/european-union-law`
@@ -50,7 +50,7 @@ These are kept strictly apart:
 | Kernel | `EuLaw/Kernel` (handwritten) | Definitions of `Act`, `Art`, `Loc`, `Ref`, `Fault`, `Def`, `Date`, `Lifespan`, `TransitionalRule`, and `#index_complete`, with soundness lemmas |
 | Structure | `EuLaw/S` (generated, 222 buckets) | All 47,957 EU acts in the catalogue (44,633 in force, 1,866 repealed, 1,458 unknown), with 266,315 articles and 1,652,968 subdivisions. Each bucket is verified with `#index_complete` |
 | References | `EuLaw/R` (generated, 665 modules) | 265,962 cross-references (`Article 6(1)(a) of Regulation (EU) 2016/679`, `Article 288 TFEU`, internal `Article N` citations), each proved via `decide +kernel` |
-| Faults | `EuLaw/F` (generated, 186 modules) | 18,581 references to repealed EU acts (`10,206` live, `8,375` redirected), each proved from the structure via `decide +kernel` |
+| Faults | `EuLaw/F` (generated, 185 modules) | 18,452 references to repealed EU acts (`7,008` live, `11,444` redirected), each proved from the structure via `decide +kernel` |
 | Definitions | `EuLaw/D` (generated, 117 modules) | 23,280 statutory definitions covering 12,386 unique terms (3,467 defined across multiple acts), each proved to sit on an in-force subdivision |
 | Rules | `EuLaw/Rules` (handwritten) | End-to-end Rules-as-Code modules: [Regulation (EC) No 261/2004](EuLaw/Rules/AirPassengerRights.lean) (Air Passenger Rights: Art. 4–7 compensation tiers, 50% rerouting reduction, extraordinary circumstances, care thresholds) and [GDPR (EU) 2016/679](EuLaw/Rules/GDPR.lean) (Art. 6, 8, 12, 33, 83: lawful bases, child consent 13–16 band, response deadlines, 72h breach notice, €10M/2% vs €20M/4% fine caps), linked to kernel-verified `Loc` coordinates with 19 machine-checked theorems |
 | Time | `EuLaw/Time` (generated, 48 modules) | Temporal lifespans (`validFrom`, `validUntil`, `repealedBy`) for all 47,957 EU acts, proved date-ordered via `decide +kernel`, plus concrete handover theorems (`gdpr_handover` on 2018-05-25 and `mifid_handover` on 2018-01-03) |
@@ -62,15 +62,15 @@ beyond Lean's standard ones.
 
 | File | Holds |
 |---|---|
-| [`results/faults_live.csv`](results/faults_live.csv) | 10,206 proved faults citing repealed acts without a detected redirect clause |
-| [`results/faults.csv`](results/faults.csv) (and `.jsonl`) | all 18,581 proved faults, with quoted words, CELEX IDs, repeal date, repealing act, `context` (`live` / `redirected`), source URL, and `lean_module` |
+| [`results/faults_live.csv`](results/faults_live.csv) | 7,008 proved faults citing repealed acts without a detected redirect clause |
+| [`results/faults.csv`](results/faults.csv) (and `.jsonl`) | all 18,452 proved faults, with quoted words, CELEX IDs, repeal date, repealing act, `context` (`live` / `redirected`), source URL, and `lean_module` |
 | [`results/by_cited_act.csv`](results/by_cited_act.csv) | repealed EU acts still cited, ranked by number of faults |
 | [`results/by_citing_act.csv`](results/by_citing_act.csv) | in-force EU acts that cite repealed law, ranked by number of faults |
 | [`results/repeals.csv`](results/repeals.csv) | 1,866 whole-act repeal declarations extracted from the statutory text, with effective dates and redirect flags |
 | [`results/definitions.csv`](results/definitions.csv) | 23,280 statutory definitions extracted by fixed rules, with quoted text, scope, and Lean module |
 | [`results/defined_terms.csv`](results/defined_terms.csv) | 12,386 unique defined terms ranked by how many distinct EU acts define them |
 | [`results/definition_conflicts.md`](results/definition_conflicts.md) | 1,525 EU terms defined in 3+ acts with diverging statutory wording |
-| [`results/empowerment.csv`](results/empowerment.csv) | 237 Commission Delegated (Art. 290 TFEU) and Implementing (Art. 291 TFEU) acts whose titled parent basic act has been repealed; write-up in [EMPOWERMENT.md](EMPOWERMENT.md) |
+| [`results/empowerment.csv`](results/empowerment.csv) | 76 Commission Delegated (Art. 290 TFEU) and Implementing (Art. 291 TFEU) acts whose titled parent basic act has been repealed; write-up in [EMPOWERMENT.md](EMPOWERMENT.md) |
 | [`results/temporal_faults.csv`](results/temporal_faults.csv) | live faults enriched with repeal date, repealing act, and years stale |
 | [`results/candidates.jsonl`](results/candidates.jsonl) | unproved `noArt` / `noSub` candidates |
 | [`results/summary.json`](results/summary.json) | all counts |

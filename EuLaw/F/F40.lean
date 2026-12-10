@@ -26,6 +26,7 @@ import EuLaw.S.y2013_1
 import EuLaw.S.y2013_6
 import EuLaw.S.y2014_2
 import EuLaw.S.y2014_3
+import EuLaw.S.y2014_5
 import EuLaw.S.y2014_6
 import EuLaw.S.y2015_4
 import EuLaw.S.y2015_5
@@ -33,7 +34,6 @@ import EuLaw.S.y2015_6
 import EuLaw.S.y2016_4
 import EuLaw.S.y2016_5
 import EuLaw.S.y2016_6
-import EuLaw.S.y2017_6
 import EuLaw.S.y2018_5
 import EuLaw.S.y2018_6
 import EuLaw.S.y2019_3
@@ -47,7 +47,6 @@ namespace EuLaw.F.F40
 open EuLaw
 
 noncomputable def faults : List Fault := [
-  ⟨"e811285f83ee", .refToInactive, ⟨EuLaw.S.y2021_1.cat, 53, "agreement-body-act-2024-0321", some 0, "1", "p-2", some 3⟩, "2. The following is added in point 218 (Commission Implementing Regulation (EU) 2017/962):", .actInactive EuLaw.S.y2017_6.cat 104 "regulation-2017-962", "Article 1 of Decision of the EEA Joint Committee No 193/2021 cites Regulation 2017/962 (regulation-2017-962), which was repealed by regulation-2022-1375 on 2022-08-28."⟩,
   ⟨"2a65d12c75b4", .refToInactive, ⟨EuLaw.S.y2021_1.cat, 54, "agreement-body-act-2024-0322", some 0, "1", "p-3", some 10⟩, "3. The texts of points 1zzzo (Commission Regulation (EC) No 244/2007), 1zzzzzl (Commission Regulation (EC) No 900/2009), 2f...", .actInactive EuLaw.S.y2007_3.cat 109 "regulation-2007-244", "Article 1 of Decision of the EEA Joint Committee No 191/2021 cites Regulation 2007/244 (regulation-2007-244), which was repealed by regulation-2020-2116 on 2021-01-06."⟩,
   ⟨"804ec4cf10c1", .refToInactive, ⟨EuLaw.S.y2021_1.cat, 54, "agreement-body-act-2024-0322", some 0, "1", "p-3", some 10⟩, "...zzo (Commission Regulation (EC) No 244/2007), 1zzzzzl (Commission Regulation (EC) No 900/2009), 2f (Commission Regulation (EU) No 514/2010), 2p (Com...", .actInactive EuLaw.S.y2009_4.cat 65 "regulation-2009-900", "Article 1 of Decision of the EEA Joint Committee No 191/2021 cites Regulation 2009/900 (regulation-2009-900), which was repealed by regulation-2020-2117 on 2021-01-06."⟩,
   ⟨"8092e37fd2a9", .refToInactive, ⟨EuLaw.S.y2021_1.cat, 57, "agreement-body-act-2024-0465", some 0, "1", "p-1/sp-3", some 2⟩, "...e European Parliament and of the Council and repealing Commission Decision 2010/221/EU (OJ L 59, 19.2.2021, p. 1).'", .actInactive EuLaw.S.y2010_1.cat 16 "decision-2010-221", "Article 1 of Decision of the EEA Joint Committee No 229/2021 cites Decision 2010/221 (decision-2010-221), which was repealed by decision-2021-260 on 2021-04-21."⟩,
@@ -146,7 +145,8 @@ noncomputable def faults : List Fault := [
   ⟨"0e9b476a6c9b", .refToInactive, ⟨EuLaw.S.y2024_0.cat, 140, "agreement-body-act-2024-2436", some 0, "1", "p-1", some 0⟩, "The text of point 1eae (Commission Decision 2013/131/EU) of Annex XX to the EEA Agreement is replaced by the f...", .actInactive EuLaw.S.y2013_1.cat 72 "decision-2013-131", "Article 1 of Decision of the EEA Joint Committee No 139/2024 cites Decision 2013/131 (decision-2013-131), which was repealed by decision-2023-2463 on 2023-11-06."⟩,
   ⟨"8a93abeaaf87", .refToInactive, ⟨EuLaw.S.y2024_0.cat, 147, "agreement-body-act-2024-2446", some 0, "1", "p-1", some 0⟩, "The text of point 17d (Council Directive 95/50/EC) of Annex XIII to the EEA Agreement is replaced by the...", .actInactive EuLaw.S.y1995_1.cat 71 "directive-1995-50", "Article 1 of Decision of the EEA Joint Committee No 133/2024 cites Directive 1995/50 (directive-1995-50), which was repealed by directive-2022-1999 on 2026-06-24."⟩,
   ⟨"268880673ff3", .refToInactive, ⟨EuLaw.S.y2024_0.cat, 151, "agreement-body-act-2024-2451", some 0, "1", "p-1/sp-2", some 1⟩, "...and reports at company level, and repealing Commission Implementing Regulation (EU) 2016/1927 (OJ L, 2023/2449, 7.11.2023).'", .actInactive EuLaw.S.y2016_4.cat 211 "regulation-2016-1927", "Article 1 of Decision of the EEA Joint Committee No 141/2024 cites Regulation 2016/1927 (regulation-2016-1927), which was repealed by regulation-2023-2449 on 2024-01-01."⟩,
-  ⟨"7257b19eb047", .refToInactive, ⟨EuLaw.S.y2024_0.cat, 158, "agreement-body-act-2024-2469", some 0, "1", "p-3", some 6⟩, "...The following indent is added in point 72 (Commission Implementing Regulation (EU) No 1119/2012):", .actInactive EuLaw.S.y2012_3.cat 104 "regulation-2012-1119", "Article 1 of Decision of the EEA Joint Committee No 116/2024 cites Regulation 2012/1119 (regulation-2012-1119), which was repealed by regulation-2024-1179 on 2024-05-14."⟩]
+  ⟨"7257b19eb047", .refToInactive, ⟨EuLaw.S.y2024_0.cat, 158, "agreement-body-act-2024-2469", some 0, "1", "p-3", some 6⟩, "...The following indent is added in point 72 (Commission Implementing Regulation (EU) No 1119/2012):", .actInactive EuLaw.S.y2012_3.cat 104 "regulation-2012-1119", "Article 1 of Decision of the EEA Joint Committee No 116/2024 cites Regulation 2012/1119 (regulation-2012-1119), which was repealed by regulation-2024-1179 on 2024-05-14."⟩,
+  ⟨"c5aa7978a741", .refToInactive, ⟨EuLaw.S.y2024_0.cat, 158, "agreement-body-act-2024-2469", some 0, "1", "p-4", some 9⟩, "4. The following is added in point 105 (Commission Implementing Regulation (EU) No 304/2014):", .actInactive EuLaw.S.y2014_5.cat 159 "regulation-2014-304", "Article 1 of Decision of the EEA Joint Committee No 116/2024 cites Regulation 2014/304 (regulation-2014-304), which was repealed by regulation-2024-2441 on 2024-10-07."⟩]
 
 /-- Every fault here sits on a subdivision that exists, and its evidence proves it from the structure. -/
 theorem ok : faults.all Fault.ok = true := by decide +kernel

@@ -40,6 +40,7 @@ import EuLaw.S.y2016_0
 import EuLaw.S.y2016_1
 import EuLaw.S.y2016_3
 import EuLaw.S.y2016_5
+import EuLaw.S.y2016_6
 import EuLaw.S.y2017_0
 import EuLaw.S.y2018_0
 import EuLaw.S.y2022_4
@@ -48,7 +49,6 @@ namespace EuLaw.F.F32
 open EuLaw
 
 noncomputable def faults : List Fault := [
-  ⟨"016b5c5bfbdf", .refToInactive, ⟨EuLaw.S.y2016_0.cat, 131, "agreement-body-act-2017-1891", some 0, "1", "p-1", some 0⟩, "The following indent is added in point 10ba (Commission Regulation (EC) No 1126/2008) of Annex XXII to the EEA Agreement:", .actInactive EuLaw.S.y2008_3.cat 37 "regulation-2008-1126", "Article 1 of Decision 22017D1891 cites Regulation 2008/1126 (regulation-2008-1126), which was repealed by regulation-2023-1803 on 2026-03-08."⟩,
   ⟨"280369da25f8", .refToInactive, ⟨EuLaw.S.y2016_0.cat, 132, "agreement-body-act-2017-1892", some 0, "1", "p-1", some 0⟩, "The following indents are added in point 10ba (Commission Regulation (EC) No 1126/2008) of Annex XXII to the EEA Agreement:", .actInactive EuLaw.S.y2008_3.cat 37 "regulation-2008-1126", "Article 1 of Decision 22017D1892 cites Regulation 2008/1126 (regulation-2008-1126), which was repealed by regulation-2023-1803 on 2026-03-08."⟩,
   ⟨"8f3a11c041ee", .refToInactive, ⟨EuLaw.S.y2016_0.cat, 133, "agreement-body-act-2017-1893", some 0, "1", "p-1", some 0⟩, "The following indent is added in point 10 (Commission Regulation (EC) No 606/2009) of Appendix 1 of Protocol 47 to the EEA Agreement:", .actInactive EuLaw.S.y2009_3.cat 242 "regulation-2009-606", "Article 1 of Decision 22017D1893 cites Regulation 2009/606 (regulation-2009-606), which was repealed by regulation-2019-934 on 2024-12-29."⟩,
   ⟨"a6299d269a05", .refToInactive, ⟨EuLaw.S.y2016_0.cat, 134, "agreement-body-act-2017-1894", some 0, "1", "p-1", some 0⟩, "The following indent is added in point 10 (Commission Regulation (EC) No 606/2009) of Appendix 1 to Protocol 47 to the EEA Agreement:", .actInactive EuLaw.S.y2009_3.cat 242 "regulation-2009-606", "Article 1 of Decision 22017D1894 cites Regulation 2009/606 (regulation-2009-606), which was repealed by regulation-2019-934 on 2024-12-29."⟩,
@@ -147,7 +147,8 @@ noncomputable def faults : List Fault := [
   ⟨"3c9632a37cb9", .refToInactive, ⟨EuLaw.S.y2017_0.cat, 65, "agreement-body-act-2018-0806", some 0, "1", "p-1", some 0⟩, "The following indent is added in point 7 (Regulation (EC) No 91/2003 of the European Parliament and of the Council) of Anne...", .actInactive EuLaw.S.y2003_3.cat 154 "regulation-2003-91", "Article 1 of Decision 22018D0806 cites Regulation 2003/91 (regulation-2003-91), which was repealed by regulation-2018-643 on 2018-05-22."⟩,
   ⟨"49b4eb3976f0", .refToInactive, ⟨EuLaw.S.y2018_0.cat, 30, "agreement-body-act-2018-1022", some 0, "1", "p-1", some 0⟩, "The text of point 5e (Directive 95/46/EC of the European Parliament and of the Council) of Anne...", .actInactive EuLaw.S.y1995_1.cat 69 "directive-1995-46", "Article 1 of Decision 22018D1022 cites Directive 95/46/EC of the European Parliament and of the Council (directive-1995-46), which was repealed by gdpr on 2018-05-25."⟩,
   ⟨"712f00cd3079", .refToInactive, ⟨EuLaw.S.y2016_1.cat, 28, "agreement-body-act-2018-1159", some 0, "1", "pt-3", some 7⟩, "(3) the following is added in points 2c (Commission Regulation (EU) No 333/2010) and 2v (Commission Regulation (EU) No 184/2011):", .actInactive EuLaw.S.y2010_3.cat 104 "regulation-2010-333", "Article 1 of Decision 22018D1159 cites Regulation 2010/333 (regulation-2010-333), which was repealed by regulation-2022-703 on 2022-05-26."⟩,
-  ⟨"988de31d1b2b", .refToInactive, ⟨EuLaw.S.y2016_1.cat, 28, "agreement-body-act-2018-1159", some 0, "1", "pt-3", some 7⟩, "...ts 2c (Commission Regulation (EU) No 333/2010) and 2v (Commission Regulation (EU) No 184/2011):", .actInactive EuLaw.S.y2011_3.cat 232 "regulation-2011-184", "Article 1 of Decision 22018D1159 cites Regulation 2011/184 (regulation-2011-184), which was repealed by regulation-2022-703 on 2022-05-26."⟩]
+  ⟨"988de31d1b2b", .refToInactive, ⟨EuLaw.S.y2016_1.cat, 28, "agreement-body-act-2018-1159", some 0, "1", "pt-3", some 7⟩, "...ts 2c (Commission Regulation (EU) No 333/2010) and 2v (Commission Regulation (EU) No 184/2011):", .actInactive EuLaw.S.y2011_3.cat 232 "regulation-2011-184", "Article 1 of Decision 22018D1159 cites Regulation 2011/184 (regulation-2011-184), which was repealed by regulation-2022-703 on 2022-05-26."⟩,
+  ⟨"e20fb0359893", .refToInactive, ⟨EuLaw.S.y2016_1.cat, 29, "agreement-body-act-2018-1160", some 0, "1", "p-171", some 4⟩, "171. 32016 R 0997: Commission Implementing Regulation (EU) 2016/997 of 21 June 2016 concerning the authorisation of endo-1...", .actInactive EuLaw.S.y2016_6.cat 75 "regulation-2016-997", "Article 1 of Decision 22018D1160 cites Regulation 2016/997 (regulation-2016-997), which was repealed by regulation-2023-1703 on 2024-09-23."⟩]
 
 /-- Every fault here sits on a subdivision that exists, and its evidence proves it from the structure. -/
 theorem ok : faults.all Fault.ok = true := by decide +kernel

@@ -63,8 +63,10 @@ FOLLOWS_OTHER_ACT_RE = re.compile(
 
 # Historical / repeal / amending context around a citation
 HISTORICAL_CTX_RE = re.compile(
-    r"\b(?:is\s+(?:hereby\s+)?repealed|are\s+(?:hereby\s+)?repealed|repealing\s+(?:Directive|Regulation|Decision)|"
+    r"\b(?:is\s+(?:hereby\s+)?repealed|are\s+(?:hereby\s+)?repealed|shall\s+(?:hereby\s+)?be\s+repealed|"
+    r"repealing\s+(?:Directive|Regulation|Decision)|"
     r"repealed\s+with\s+effect\s+from|References\s+to\s+the\s+repealed|"
+    r"shall\s+be\s+construed\s+as\s+(?:a\s+)?references?\s+to|"
     r"prior\s+to\s+its\s+repeal|before\s+its\s+repeal|was\s+repealed|"
     r"is\s+amended\s+as\s+follows|are\s+amended\s+as\s+follows|"
     r"shall\s+be\s+deleted|is\s+deleted|are\s+deleted|"

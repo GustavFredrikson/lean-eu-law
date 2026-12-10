@@ -33,6 +33,7 @@ import EuLaw.S.y2009_3
 import EuLaw.S.y2009_4
 import EuLaw.S.y2010_0
 import EuLaw.S.y2010_3
+import EuLaw.S.y2011_0
 import EuLaw.S.y2013_2
 import EuLaw.S.y2015_3
 import EuLaw.S.y2022_4
@@ -41,7 +42,6 @@ namespace EuLaw.F.F19
 open EuLaw
 
 noncomputable def faults : List Fault := [
-  ⟨"c4a81a8bc154", .refToInactive, ⟨EuLaw.S.y2010_0.cat, 51, "agreement-body-act-2010-0027", some 0, "1", "p-5", some 4⟩, "...No 305/2008 of 2 April 2008 establishing, pursuant to Regulation (EC) No 842/2006 of the European Parliament and of the Council, minimum...", .actInactive EuLaw.S.y2006_3.cat 234 "regulation-2006-842", "Article 1 of Decision 22010D0027 cites Regulation 2006/842 (regulation-2006-842), which was repealed by regulation-2014-517 on 2015-01-01."⟩,
   ⟨"cf161ddb4ba4", .refToInactive, ⟨EuLaw.S.y2010_0.cat, 51, "agreement-body-act-2010-0027", some 0, "1", "p-4", some 3⟩, "...No 304/2008 of 2 April 2008 establishing, pursuant to Regulation (EC) No 842/2006 of the European Parliament and of the Council, minimum...", .actInactive EuLaw.S.y2006_3.cat 234 "regulation-2006-842", "Article 1 of Decision 22010D0027 cites Regulation 2006/842 (regulation-2006-842), which was repealed by regulation-2014-517 on 2015-01-01."⟩,
   ⟨"d205499b645a", .refToInactive, ⟨EuLaw.S.y2010_0.cat, 51, "agreement-body-act-2010-0027", some 0, "1", "p-7", some 6⟩, "9bh. 32008 R 0307: Commission Regulation (EC) No 307/2008 of 2 April 2008 establishing, pursuant to Regulation (...", .actInactive EuLaw.S.y2008_3.cat 152 "regulation-2008-307", "Article 1 of Decision 22010D0027 cites Regulation 2008/307 (regulation-2008-307), which was repealed by regulation-2025-1893 on 2025-10-09."⟩,
   ⟨"d6a8970617e7", .refToInactive, ⟨EuLaw.S.y2010_0.cat, 51, "agreement-body-act-2010-0027", some 1, "2", "p-8", some 7⟩, "...No 308/2008 of 2 April 2008 establishing, pursuant to Regulation (EC) No 842/2006 of the European Parliament and of the Council, the for...", .actInactive EuLaw.S.y2006_3.cat 234 "regulation-2006-842", "Article 2 of Decision 22010D0027 cites Regulation 2006/842 (regulation-2006-842), which was repealed by regulation-2014-517 on 2015-01-01."⟩,
@@ -140,7 +140,8 @@ noncomputable def faults : List Fault := [
   ⟨"907358eb7021", .refToInactive, ⟨EuLaw.S.y2009_0.cat, 178, "agreement-body-act-2010-0328", some 0, "text", "p-1/sp-30", some 34⟩, "...with point 6 of Annexes VIII, IX, XII, XIII and XIV of Directive 95/16/EC, the conformity assessment bodies recognised under thi...", .actInactive EuLaw.S.y2013_2.cat 244 "directive-1995-16", "Decision No 1/2009 cites European Parliament and Council Directive 95/16/EC (directive-1995-16), which was repealed by directive-2014-33 on 2016-04-20."⟩,
   ⟨"d2885ae8c4ea", .refToInactive, ⟨EuLaw.S.y2009_0.cat, 178, "agreement-body-act-2010-0328", some 0, "text", "p-3/sp-7", some 9⟩, "...f the Council of 17 May 2006 on machinery and amending Directive 95/16/EC (OJ L 157, 9.6.2006, p. 24).", .actInactive EuLaw.S.y2013_2.cat 244 "directive-1995-16", "Decision No 1/2009 cites European Parliament and Council Directive 95/16/EC (directive-1995-16), which was repealed by directive-2014-33 on 2016-04-20."⟩,
   ⟨"f86be25c0203", .refToInactive, ⟨EuLaw.S.y2009_0.cat, 178, "agreement-body-act-2010-0328", some 0, "text", "p-101/sp-24", some 28⟩, "...nt and the assessment criteria set out in Annex VII to Directive 95/16/EC.", .actInactive EuLaw.S.y2013_2.cat 244 "directive-1995-16", "Decision No 1/2009 cites European Parliament and Council Directive 95/16/EC (directive-1995-16), which was repealed by directive-2014-33 on 2016-04-20."⟩,
-  ⟨"9636d670d021", .refToInactive, ⟨EuLaw.S.y2010_0.cat, 171, "agreement-body-act-2010-0637", some 0, "text", "p-3/sp-1", some 4⟩, "(Council Regulation (EEC) No 2913/92 () and Commission Regulation (EEC) No 2454/93 (), as a...", .actInactive EuLaw.S.y1992_1.cat 76 "regulation-1992-2913", "Decision No 1/2010 of the Joint Customs Cooperation Committee cites Council Regulation (EEC) No 2913/92 (regulation-1992-2913), which was repealed by union-customs-code on 2013-10-30."⟩]
+  ⟨"9636d670d021", .refToInactive, ⟨EuLaw.S.y2010_0.cat, 171, "agreement-body-act-2010-0637", some 0, "text", "p-3/sp-1", some 4⟩, "(Council Regulation (EEC) No 2913/92 () and Commission Regulation (EEC) No 2454/93 (), as a...", .actInactive EuLaw.S.y1992_1.cat 76 "regulation-1992-2913", "Decision No 1/2010 of the Joint Customs Cooperation Committee cites Council Regulation (EEC) No 2913/92 (regulation-1992-2913), which was repealed by union-customs-code on 2013-10-30."⟩,
+  ⟨"0629e146a0a7", .refToInactive, ⟨EuLaw.S.y2011_0.cat, 26, "agreement-body-act-2011-0001", some 0, "1", "p-13", some 10⟩, "13. 32009 R 0640: Commission Regulation (EC) No 640/2009 of 22 July 2009 implementing Directive 2005/32/EC of t...", .actInactive EuLaw.S.y2009_4.cat 3 "regulation-2009-640", "Article 1 of Decision 22011D0001 cites Regulation 2009/640 (regulation-2009-640), which was repealed by regulation-2019-1781 on 2021-07-01."⟩]
 
 /-- Every fault here sits on a subdivision that exists, and its evidence proves it from the structure. -/
 theorem ok : faults.all Fault.ok = true := by decide +kernel

@@ -4,6 +4,7 @@ import EuLaw.S.y1972
 import EuLaw.S.y1985
 import EuLaw.S.y1991_0
 import EuLaw.S.y1991_1
+import EuLaw.S.y1992_1
 import EuLaw.S.y1995_1
 import EuLaw.S.y1996_1
 import EuLaw.S.y1999_2
@@ -45,7 +46,6 @@ namespace EuLaw.F.F28
 open EuLaw
 
 noncomputable def faults : List Fault := [
-  ⟨"344fb6908d52", .refToInactive, ⟨EuLaw.S.y2014_0.cat, 92, "agreement-body-act-2014-0071", some 0, "1", "p-4/sp-11", some 14⟩, "2zzq. 32013 R 1059: Commission Implementing Regulation (EU) No 1059/2013 of 29 October 2013 concerning the authorisation of a p...", .actInactive EuLaw.S.y2013_3.cat 99 "regulation-2013-1059", "Article 1 of Decision 22014D0071 cites Regulation 2013/1059 (regulation-2013-1059), which was repealed by regulation-2025-314 on 2025-03-10."⟩,
   ⟨"40a6b436e04a", .refToInactive, ⟨EuLaw.S.y2014_0.cat, 92, "agreement-body-act-2014-0071", some 0, "1", "p-2/sp-5", some 5⟩, "32013 R 1061: Commission Implementing Regulation (EU) No 1061/2013 of 29 October 2013 (OJ L 289, 31.10.2013, p. 38),", .actInactive EuLaw.S.y2013_3.cat 101 "regulation-2013-1061", "Article 1 of Decision 22014D0071 cites Regulation 2013/1061 (regulation-2013-1061), which was repealed by regulation-2024-2394 on 2024-09-30."⟩,
   ⟨"4cc76d7dbe4a", .refToInactive, ⟨EuLaw.S.y2014_0.cat, 92, "agreement-body-act-2014-0071", some 0, "1", "p-4/sp-9", some 12⟩, "32013 R 1006: Commission Implementing Regulation (EU) No 1006/2013 of 18 October 2013 concerning the authorisation of L-c...", .actInactive EuLaw.S.y2013_3.cat 68 "regulation-2013-1006", "Article 1 of Decision 22014D0071 cites Regulation 2013/1006 (regulation-2013-1006), which was repealed by regulation-2025-272 on 2025-03-05."⟩,
   ⟨"5f5646287c75", .refToInactive, ⟨EuLaw.S.y2014_0.cat, 92, "agreement-body-act-2014-0071", some 0, "1", "p-4/sp-12", some 15⟩, "2zzr. 32013 R 1061: Commission Implementing Regulation (EU) No 1061/2013 of 29 October 2013 concerning the authorisation of a p...", .actInactive EuLaw.S.y2013_3.cat 101 "regulation-2013-1061", "Article 1 of Decision 22014D0071 cites Regulation 2013/1061 (regulation-2013-1061), which was repealed by regulation-2024-2394 on 2024-09-30."⟩,
@@ -144,7 +144,8 @@ noncomputable def faults : List Fault := [
   ⟨"6cd33aaa695d", .refToInactive, ⟨EuLaw.S.y2014_0.cat, 249, "agreement-body-act-2014-0231", some 1, "2", "p-1", some 0⟩, "The texts of Decision 2014/209/EU in the Icelandic and Norwegian languages, to be publis...", .actInactive EuLaw.S.y2014_1.cat 200 "decision-2014-209", "Article 2 of Decision 22014D0231 cites Decision 2014/209 (decision-2014-209), which was repealed by decision-2016-1945 on 2016-10-17."⟩,
   ⟨"8f353ab2e0e0", .refToInactive, ⟨EuLaw.S.y2014_1.cat, 1, "agreement-body-act-2014-0233", some 0, "1", "p-1/pt-1", some 1⟩, "(1) The following indent is added in point 66he (Commission Regulation (EU) No 185/2010):", .actInactive EuLaw.S.y2010_3.cat 47 "regulation-2010-185", "Article 1 of Decision 22014D0233 cites Regulation 2010/185 (regulation-2010-185), which was repealed by regulation-2015-1998 on 2026-10-01."⟩,
   ⟨"337f7fd2af47", .refToInactive, ⟨EuLaw.S.y2014_1.cat, 11, "agreement-body-act-2014-0243", some 0, "1", "p-1", some 0⟩, "The following indent is added in point 10ba (Commission Regulation (EC) No 1126/2008) of Annex XXII to the EEA Agreement:", .actInactive EuLaw.S.y2008_3.cat 37 "regulation-2008-1126", "Article 1 of Decision 22014D0243 cites Regulation 2008/1126 (regulation-2008-1126), which was repealed by regulation-2023-1803 on 2026-03-08."⟩,
-  ⟨"2282be1f21ae", .refToInactive, ⟨EuLaw.S.y2014_1.cat, 17, "agreement-body-act-2014-0428", some 0, "1", "p-4", some 5⟩, "...rea, and overseas countries and territories covered by Council Decision 2013/755/EU of 25 November 2013 on the association of the overseas...", .actInactive EuLaw.S.y2013_2.cat 144 "decision-2013-755", "Article 1 of Decision No 1/2014 of the ACP-EU Council of Ministers cites Decision 2013/755 (decision-2013-755), which was repealed by decision-2021-1764 on 2021-01-01."⟩]
+  ⟨"2282be1f21ae", .refToInactive, ⟨EuLaw.S.y2014_1.cat, 17, "agreement-body-act-2014-0428", some 0, "1", "p-4", some 5⟩, "...rea, and overseas countries and territories covered by Council Decision 2013/755/EU of 25 November 2013 on the association of the overseas...", .actInactive EuLaw.S.y2013_2.cat 144 "decision-2013-755", "Article 1 of Decision No 1/2014 of the ACP-EU Council of Ministers cites Decision 2013/755 (decision-2013-755), which was repealed by decision-2021-1764 on 2021-01-01."⟩,
+  ⟨"75be53e93f47", .refToInactive, ⟨EuLaw.S.y2014_1.cat, 22, "agreement-body-act-2014-0772", some 0, "1", "p-1/pt-a", some 1⟩, "...mmission Regulation (EEC) No 2454/93 (), together with Council Regulation (EEC) No 2913/92 ();", .actInactive EuLaw.S.y1992_1.cat 76 "regulation-1992-2913", "Article 1 of Decision 22014D0772 cites Council Regulation (EEC) No 2913/92 (regulation-1992-2913), which was repealed by union-customs-code on 2013-10-30."⟩]
 
 /-- Every fault here sits on a subdivision that exists, and its evidence proves it from the structure. -/
 theorem ok : faults.all Fault.ok = true := by decide +kernel

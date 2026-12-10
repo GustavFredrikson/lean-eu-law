@@ -1,14 +1,14 @@
 {
   "in_force_delegated_acts": 1799,
   "in_force_implementing_acts": 10096,
-  "secondary_acts_with_repealed_parent": 237,
+  "secondary_acts_with_repealed_parent": 76,
   "by_act_kind": {
-    "implementing": 213,
-    "delegated": 24
+    "implementing": 54,
+    "delegated": 22
   },
   "by_redirect": {
-    "yes": 37,
-    "no": 200
+    "yes": 48,
+    "no": 28
   },
   "top_repealed_parents": [
     [
@@ -32,44 +32,44 @@
       4
     ],
     [
-      "regulation-2014-399",
-      4
-    ],
-    [
       "directive-1991-477",
       3
     ],
     [
-      "regulation-2012-1119",
+      "regulation-2014-399",
       3
-    ],
-    [
-      "regulation-2015-220",
-      3
-    ],
-    [
-      "regulation-2015-2334",
-      2
-    ],
-    [
-      "regulation-2015-561",
-      2
     ],
     [
       "directive-2010-30",
       2
     ],
     [
-      "regulation-2012-844",
+      "regulation-2020-194",
       2
     ],
     [
-      "regulation-2020-596",
+      "regulation-2012-1119",
       2
     ],
     [
-      "regulation-2020-595",
-      2
+      "directive-2007-23",
+      1
+    ],
+    [
+      "regulation-2015-2334",
+      1
+    ],
+    [
+      "regulation-2008-479",
+      1
+    ],
+    [
+      "regulation-1997-258",
+      1
+    ],
+    [
+      "regulation-2013-1295",
+      1
     ]
   ]
 }

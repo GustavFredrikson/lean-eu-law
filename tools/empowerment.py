@@ -109,6 +109,10 @@ def main():
             continue
 
         for m in PARENT_CLAUSE_RE.finditer(title):
+            # Exclude matches that are actually part of "repealing Implementing Regulation ..."
+            before = title[max(0, m.start() - 35):m.start()]
+            if re.search(r"\brepealing\b", before, re.I):
+                continue
             tup = norm_act_num(m.group("kind"), m.group("a"), m.group("b"))
             if not tup:
                 continue
@@ -117,6 +121,9 @@ def main():
                 continue
             parent = acts[parent_id]
             if parent["status"] != "repealed":
+                continue
+            # Exclude self-repealing secondary acts (where this act is the one that repealed parent_id)
+            if parent.get("repealed_by") == aid:
                 continue
             key = (aid, parent_id)
             if key in seen:

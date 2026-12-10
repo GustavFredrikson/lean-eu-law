@@ -18,11 +18,11 @@ Generated deterministically by [`tools/empowerment.py`](tools/empowerment.py) in
 |---|---:|
 | In-force Commission Delegated acts scanned (Art. 290 TFEU) | **1,799** |
 | In-force Commission Implementing acts scanned (Art. 291 TFEU) | **10,096** |
-| Secondary acts whose titled parent basic act is **repealed** | **237** |
-| — Commission Delegated acts (Art. 290 TFEU) | **24** |
-| — Commission Implementing acts (Art. 291 TFEU) | **213** |
-| — Parent repealed **without** a detected redirect clause | **200** |
-| — Parent repealed **with** a detected redirect clause | **37** |
+| Secondary acts whose titled parent basic act is **repealed** | **76** |
+| — Commission Delegated acts (Art. 290 TFEU) | **22** |
+| — Commission Implementing acts (Art. 291 TFEU) | **54** |
+| — Parent repealed **without** a detected redirect clause | **28** |
+| — Parent repealed **with** a detected redirect clause | **48** |
 
 ## Top Repealed Parent Basic Acts Still Cited by Secondary Acts
 

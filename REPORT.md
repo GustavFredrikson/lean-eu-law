@@ -15,11 +15,11 @@
 | Articles in in-force acts | **266,315** |
 | Subdivisions (paragraphs, points, indents) in in-force acts | **1,652,968** |
 | Cross-references proved valid (`Ref.ok`) | **265,962** |
-| Proved references to repealed EU acts (`Fault.ok`) | **18,581** |
-| — in live provisions without a detected redirect clause (`faults_live.csv`) | **10,206** |
-| — covered by a statutory redirect clause (`context = redirected`) | **8,375** |
+| Proved references to repealed EU acts (`Fault.ok`) | **18,452** |
+| — in live provisions without a detected redirect clause (`faults_live.csv`) | **7,008** |
+| — covered by a statutory redirect clause (`context = redirected`) | **11,444** |
 | Statutory definitions proved on in-force subdivisions (`Def.ok`) | **23,280** (12,386 unique terms; 3,467 multi-act) |
-| Commission Delegated/Implementing acts with a repealed parent basic act | **237** (24 delegated, 213 implementing) |
+| Commission Delegated/Implementing acts with a repealed parent basic act | **76** (22 delegated, 54 implementing) |
 
 ## Most-Cited Repealed EU Acts
 
@@ -53,7 +53,7 @@ Every entry below is proved by Lean's kernel to be repealed in the catalogue whi
 ## Companion Reports
 
 - [EFFECTS.md](EFFECTS.md) — operational effects of live vs. redirected stale references and temporal staleness.
-- [EMPOWERMENT.md](EMPOWERMENT.md) — audit of 237 Commission Delegated (Art. 290 TFEU) and Implementing
+- [EMPOWERMENT.md](EMPOWERMENT.md) — audit of 76 Commission Delegated (Art. 290 TFEU) and Implementing
   (Art. 291 TFEU) acts whose parent basic act has been repealed.
 - [`results/definition_conflicts.md`](results/definition_conflicts.md) — 1,525 EU legal terms defined across 3+ acts
   with diverging statutory wording.

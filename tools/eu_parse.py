@@ -71,7 +71,11 @@ EFFECT_FROM_RE = re.compile(
     re.I,
 )
 REDIRECT_RE = re.compile(
-    r"\b(?:References|Any\s+reference)\s+to\s+the\s+repealed\s+(?:Directive|Regulation|Decision|Acts?)s?\s+shall\s+be\s+construed\s+as\s+(?:a\s+)?references?\s+to\s+this\b",
+    r"\b(?:References|Any\s+reference)\s+to\s+"
+    r"(?:the\s+repealed\s+(?:Directive|Regulation|Decision|Acts?)s?|"
+    r"(?:Council\s+|Commission\s+)?(?:Directive|Regulation|Decision)s?\s+"
+    r"(?:\((?:EU|EC|EEC|Euratom|EU,\s*Euratom)\)\s+)?(?:No\s+)?\d{1,4}/\d{1,5}(?:/(?:EU|EC|EEC|Euratom))?)"
+    r"[^.;]{0,140}\bshall\s+be\s+construed\s+as\s+(?:a\s+)?references?\s+to\b",
     re.I,
 )
 
@@ -334,8 +338,10 @@ def extract_repeals_from_article(act_id, act_in_force_dt, art):
         rep_dt = None
         em = EFFECT_FROM_RE.search(clause)
         if em:
-            rep_dt = (int(em.group(3)), MONTHS[em.group(2).lower()], int(em.group(1)))
-        elif act_in_force_dt:
+            yr_e = int(em.group(3))
+            if 1951 <= yr_e <= 2035:
+                rep_dt = (yr_e, MONTHS[em.group(2).lower()], int(em.group(1)))
+        if rep_dt is None and act_in_force_dt:
             rep_dt = act_in_force_dt
         for am in ACT_REF_RE.finditer(subj_clean):
             # Exclude partial repeals immediately preceding this act ("Article 103 of Regulation (EC) No 1224/2009")
