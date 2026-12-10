@@ -175,16 +175,13 @@
         <select id="f-kind">
           <option value="all">All fault types</option>
           <option value="actInactive">Cited statute repealed</option>
-          <option value="inactive">Cited § or chapter repealed</option>
+          <option value="inactive">Cited article repealed</option>
         </select>
       </div>
       <div class="pills" id="f-ctx-pills">
         <button class="pill active" data-ctx="live">Live law</button>
         <button class="pill" data-ctx="all">All contexts</button>
-        <button class="pill" data-ctx="past_period">Past period</button>
-        <button class="pill" data-ctx="temporary">Temporary or transitional</button>
-        <button class="pill" data-ctx="earlier_law">Earlier law named</button>
-        <button class="pill" data-ctx="treaty">Treaty</button>
+        <button class="pill" data-ctx="redirected">Redirected</button>
       </div>
       <div class="meta-bar">
         <span id="f-count">Loading faults...</span>
@@ -260,7 +257,7 @@
   <section id="tab-about" class="panel">
     <div class="card">
       <h2 style="margin-top:0;">Where the proved faults sit</h2>
-      <p class="subtext" style="margin-bottom:16px;">Lean's kernel proves all <strong>1,683</strong> faults from the extracted structure. Fixed Python rules (<span class="mono">tools/classify.py</span>) then separate live law from spent, transitional, historical, and treaty provisions.</p>
+      <p class="subtext" style="margin-bottom:16px;">Lean's kernel proves all <strong><span class="sum" data-k="faults">—</span></strong> faults from the extracted structure. Fixed Python rules then separate live law from citations redirected to a successor act.</p>
       <div id="about-bars"></div>
     </div>
 
@@ -268,7 +265,7 @@
       <div class="card">
         <h3 style="margin-top:0;">What Lean proves, and what the rules do</h3>
         <ul style="padding-left:18px;font-size:15px;">
-          <li><strong>Proved by Lean's kernel (<span class="mono">decide +kernel</span>):</strong> Every valid reference (87,797), every fault (1,683), and every definition (2,365) sits on an existing, in-force subdivision, and every fault's target is marked repealed in the structure.</li>
+          <li><strong>Proved by Lean's kernel (<span class="mono">decide +kernel</span>):</strong> Every valid reference (<span class="sum" data-k="references_proved_ok">—</span>), every fault (<span class="sum" data-k="faults">—</span>), and every definition (<span class="sum" data-k="definitions">—</span>) sits on an existing, in-force subdivision, and every fault's target is marked repealed in the structure.</li>
           <li><strong>Checked at elaboration time (<span class="mono">#index_complete</span>):</strong> Every catalogue bucket lists exactly the acts declared in its namespace, so none is left out silently.</li>
           <li><strong>Measured regex accuracy:</strong> In a held-out random sample of 80 live faults (AI-assisted check against source text, not lawyer-reviewed), the reading was right in <strong>78/80 (97.5%)</strong> and substantively stale in <strong>69/80 (86.3%)</strong>.</li>
           <li><strong>No language model in the pipeline:</strong> deterministic Python and the Lean 4.35 core library.</li>
@@ -294,7 +291,7 @@ const SRC_BASE = "https://github.com/lexifina/european-union-law/tree/773972bb09
 const fmt = n => Number(n).toLocaleString("en-US");
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const leanUrl = mod => `${REPO}/blob/main/${mod.replaceAll('.', '/')}.lean`;
-const fmtPar = p => !p || p === "ingress" ? "" : p.startsWith("kap-") ? `${p.slice(4)} Art.` : p.includes(":") ? `${p.split(":")[0]} Art. ${p.split(":")[1]} §` : `${p} §`;
+const fmtPar = p => !p || p === "ingress" ? "" : p === "text" || p === "sole" ? p : `Art. ${p}`;
 
 const state = {
   summary: null,
@@ -317,10 +314,11 @@ fetch("data/summary.json").then(r => r.json()).then(s => {
   state.summary = s;
   document.getElementById("kpi-acts").textContent = fmt(s.acts_in_force);
   document.getElementById("kpi-refs").textContent = fmt(s.references_proved_ok);
-  document.getElementById("kpi-live").textContent = fmt(s.faults_by_context.live);
+  document.getElementById("kpi-live").textContent = fmt(s.faults_live);
   document.getElementById("kpi-total-faults").textContent = fmt(s.faults);
-  document.getElementById("kpi-defs").textContent = fmt(s.definitions_proved);
-  document.getElementById("kpi-multi-defs").textContent = fmt(s.multi_act_defined_terms);
+  document.getElementById("kpi-defs").textContent = fmt(s.definitions);
+  document.getElementById("kpi-multi-defs").textContent = fmt(s.terms_defined_in_multiple_acts);
+  document.querySelectorAll(".sum").forEach(el => { if (s[el.dataset.k] != null) el.textContent = fmt(s[el.dataset.k]); });
   renderAbout();
 });
 
@@ -341,7 +339,17 @@ document.querySelectorAll(".tab-btn").forEach(btn => {
 // ---------------- FAULTS ----------------
 async function ensureFaults() {
   if (!state.faults) {
-    state.faults = await fetch("data/faults.json").then(r => r.json());
+    const all = await fetch("data/faults.json").then(r => r.json());
+    // Display-only de-duplication: the same citing provision quoting the same text about the same cited act
+    // appears more than once when a passage repeats in the source. Keep the first row; data is unchanged.
+    const seen = new Set();
+    state.faults = all.filter(r => {
+      const k = JSON.stringify([r.sa, r.sp, r.w, r.da, r.dp, r.ctx, r.res]);
+      if (seen.has(k)) return false;
+      seen.add(k);
+      return true;
+    });
+    state.faultsRaw = all;
   }
   renderFaults();
 }
@@ -362,12 +370,14 @@ function renderFaults() {
   if (state.fPage >= pages) state.fPage = pages - 1;
   const slice = filtered.slice(state.fPage * perPage, (state.fPage + 1) * perPage);
 
-  document.getElementById("f-count").textContent = `Showing ${fmt(filtered.length)} proved fault${filtered.length === 1 ? "" : "s"}`;
+  const rawCount = state.faultsRaw.filter(r => (state.fCtx === "all" || r.ctx === state.fCtx) && (state.fKind === "all" || r.res === state.fKind)).length;
+  const merged = q ? 0 : rawCount - filtered.length;
+  document.getElementById("f-count").textContent = `Showing ${fmt(filtered.length)} proved fault${filtered.length === 1 ? "" : "s"}` + (merged > 0 ? ` (${fmt(merged)} repeated passage${merged === 1 ? "" : "s"} merged)` : "");
   document.getElementById("f-page-info").textContent = `Page ${state.fPage + 1} of ${pages}`;
   document.getElementById("f-prev").disabled = state.fPage === 0;
   document.getElementById("f-next").disabled = state.fPage >= pages - 1;
 
-  const ctxLabels = { live: "live", past_period: "past period", temporary: "temporary", earlier_law: "earlier law", treaty: "treaty" };
+  const ctxLabels = { live: "live", past_period: "past period", temporary: "temporary", earlier_law: "earlier law", treaty: "treaty", redirected: "redirected" };
   document.getElementById("f-tbody").innerHTML = slice.map(r => `
     <tr>
       <td>
@@ -379,7 +389,7 @@ function renderFaults() {
       <td>
         <strong>${esc(r.da)}</strong> ${r.dp ? `<span class="mono">${esc(fmtPar(r.dp))}</span>` : ""}
         <div class="subtext">${esc(r.dt)}</div>
-        <div class="subtext">${r.res === "actInactive" ? "Act repealed" : "§ / chapter repealed"}</div>
+        <div class="subtext">${r.res === "actInactive" ? "Act repealed" : "Article repealed"}</div>
       </td>
       <td>
         <span class="tag ${r.ctx === "live" ? "tag-live" : "tag-ctx"}">${esc(ctxLabels[r.ctx] || r.ctx)}</span>
@@ -585,11 +595,8 @@ function renderAbout() {
   const s = state.summary;
   if (!s) return;
   const rows = [
-    ["Live law", s.faults_by_context.live, true],
-    ["Past period", s.faults_by_context.past_period, false],
-    ["Temporary / transitional", s.faults_by_context.temporary, false],
-    ["Earlier law named", s.faults_by_context.earlier_law, false],
-    ["Treaty", s.faults_by_context.treaty, false],
+    ["Live law", s.faults_live, true],
+    ["Redirected (citation points on to a successor act)", s.faults_redirected, false],
   ];
   const max = Math.max(...rows.map(r => r[1]));
   document.getElementById("about-bars").innerHTML = rows.map(([label, n, isLive]) => `
