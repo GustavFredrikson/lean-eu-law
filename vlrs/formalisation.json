@@ -1,0 +1,35 @@
+{
+  "jurisdiction": "EU",
+  "scope": [
+    "regulations",
+    "directives",
+    "decisions"
+  ],
+  "as_of": "2026-12-11",
+  "as_known_on": "2026-12-11",
+  "sources": [
+    {
+      "name": "lean-eu-law, proved faults",
+      "url": "https://github.com/GustavFredrikson/lean-eu-law",
+      "commit": "b6e8ae52e89fa0f2d51a2c779df9f63ddd77fa6f",
+      "file": "results/faults.jsonl",
+      "sha256": "b32ee31faecc639473ca18765141f9fa8cbcc803b32923ded3d5085feeb44301",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "name": "Cellar, the Publications Office of the European Union, SPARQL endpoint",
+      "register": "cellar",
+      "url": "https://publications.europa.eu/webapi/rdf/sparql",
+      "retrieved": "2026-12-11",
+      "note": "Act metadata only: entry into force, end of validity, in-force flag, repealed by. No text was read to date a row."
+    }
+  ],
+  "levels": [
+    "references"
+  ],
+  "prover": "none (Cellar metadata lookups)",
+  "results": "results/",
+  "licence": {
+    "data": "CC0-1.0"
+  }
+}
