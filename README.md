@@ -89,6 +89,15 @@ python3 tools/as_of.py 2018-05-24 directive-1995-46  # point-in-time validity ch
 GitHub Actions runs `lake build` on every push (failing if `sorry`, `admit`, `native_decide`, or a custom `axiom`
 appears) and deploys `docs/` to GitHub Pages. See [REPRODUCE.md](REPRODUCE.md) for the full steps.
 
+## VLRS
+
+[`vlrs/`](vlrs/README.md) gives each row of `results/faults.jsonl` a dated row of
+[VLRS](https://github.com/checkablelaw/vlrs), a draft standard for dated, checkable references in law. Each row
+adds the day the citing act took effect and the day the cited act ended, read from Cellar's metadata, so a fault
+says whether the reference broke after it was made or was dead from the start. The rows are checkable by schema
+with [Checkable CLI](https://github.com/checkablelaw/checkable-cli): `check law vlrs`. They claim no conformance
+level: they reach Level 1 only once VLRS has an annex for Cellar.
+
 ## Credit
 
 Sister project to [GustavFredrikson/lean-swedish-law](https://github.com/GustavFredrikson/lean-swedish-law), adapted
