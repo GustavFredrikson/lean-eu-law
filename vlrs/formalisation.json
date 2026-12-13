@@ -21,7 +21,7 @@
       "register": "cellar",
       "url": "https://publications.europa.eu/webapi/rdf/sparql",
       "retrieved": "2026-12-11",
-      "note": "Act metadata only: entry into force, end of validity, in-force flag, repealed by. No text was read to date a row."
+      "note": "Act metadata: entry into force, document date, end of validity, in-force flag, repealed by. Rows with basis reading take the target's end from the repealing act's English text, served by Cellar's content negotiation."
     }
   ],
   "levels": [
