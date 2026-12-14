@@ -26,6 +26,22 @@ jobs:
           curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
 
+      # Cache the Lean toolchain and Lake build output (.lake: .olean/.ilean/traces).
+      # Keyed on lean-toolchain + lake-manifest.json; the source hash suffix lets the
+      # cache refresh as proofs change, and restore-keys falls back to the newest
+      # cache for the same toolchain/manifest. Lake re-checks trace hashes, so any
+      # changed module (and its dependents) is still rebuilt and re-verified.
+      # No Mathlib dependency (empty manifest), so no `lake exe cache get` is needed.
+      - name: Cache elan toolchain and Lake build output
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/.elan
+            .lake
+          key: lake-${{ runner.os }}-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-${{ hashFiles('lakefile.toml', 'EuLaw.lean', 'EuLaw/**/*.lean') }}
+          restore-keys: |
+            lake-${{ runner.os }}-${{ hashFiles('lean-toolchain', 'lake-manifest.json') }}-
+
       - name: Build and verify all Lean modules
         run: lake build
 
