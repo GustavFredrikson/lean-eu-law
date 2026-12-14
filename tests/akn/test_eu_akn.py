@@ -88,7 +88,7 @@ class RoundTrip(unittest.TestCase):
         cls.tmp.cleanup()
 
     def test_matches_committed_sample(self):
-        with open(self.path, encoding="utf-8") as a, open(os.path.join(SAMPLE, f"{self.ACT}.akn.xml"), encoding="utf-8") as b:
+        with open(self.path, "rb") as a, open(os.path.join(SAMPLE, f"{self.ACT}.akn.xml"), "rb") as b:
             self.assertEqual(a.read(), b.read(), "fixture export differs from akn/sample; rerun make_fixture.py")
 
     def test_validator_script_passes(self):
@@ -120,35 +120,65 @@ class RoundTrip(unittest.TestCase):
         body = {e for e in got if e.startswith("art_")}
         self.assertEqual(body, want)
 
+    def expected_href(self, dst):
+        """Written out from the input, not from the exporter's helpers."""
+        da, dart, dpath = dst
+        frag = expected_eid(dart, dpath) if dart else ""
+        if da == self.ACT:
+            return f"#{frag}"
+        m = re.match(r"^3(\d{4})([RLD])(\d{4})$", self.acts[da]["celex"])
+        kind = {"R": "regulation", "L": "directive", "D": "decision"}[m.group(2)]
+        base = f"/akn/eu/act/{kind}/{m.group(1)}/{int(m.group(3))}/!main"
+        return f"{base}~{frag}" if frag else base
+
+    def expected_fault(self, r):
+        if r["result"] not in ("actInactive", "inactive") or r["historical"]:
+            return None
+        src, dst = r["src"], r["dst"]
+        hits = [f["id"] for f in self.faults
+                if (f["src_act"], f["src_par"], f["src_path"]) == tuple(src) and f["dst_act"] == dst[0]
+                and (r["result"] == "actInactive" or (f["dst_par"], f["dst_path"]) == (dst[1], dst[2]))]
+        self.assertLessEqual(len(hits), 1, r)
+        return hits[0] if hits else None
+
     def test_refs_round_trip(self):
-        texts = {(self.ACT, a["id"], p): t for a in self.act["arts"] for p, t in a["texts"]}
-        want = sorted((r["src"][1], r["src"][2], texts[tuple(r["src"])][r["range"][0]:r["range"][1]]) for r in self.refs)
+        """Every <ref>, in document order: citing site, text, href, class, fault id and context."""
+        order = {(a["id"], p): i for i, (a, p) in enumerate((a, p) for a in self.act["arts"] for p, _ in a["texts"])}
+        texts = {(a["id"], p): t for a in self.act["arts"] for p, t in a["texts"]}
+        ctx = {f["id"]: f["context"] for f in self.faults}
+        want = []
+        for r in sorted(self.refs, key=lambda r: (order[(r["src"][1], r["src"][2])], r["range"][0])):
+            fid = self.expected_fault(r)
+            if fid:
+                cls = "repealed-target"
+            elif r["result"] in ("actInactive", "inactive"):
+                cls = "repealed-target-not-fault"
+            elif r["result"] != "ok":
+                cls = f"unresolved-{r['result']}"
+            else:
+                cls = None
+            site = (r["src"][1], r["src"][2])
+            want.append((site, texts[site][r["range"][0]:r["range"][1]], self.expected_href(r["dst"]), cls,
+                         fid, ctx.get(fid)))
+        back = {v: k for k, v in SEG.items()}
+        lel = f"{{{eu_akn.LEL_NS}}}"
         got = []
         for ref in self.doc.iter(f"{{{eu_akn.AKN_NS}}}ref"):
             holder = next(p for p in ref.iterancestors() if p.get("eId"))
             art, _, path = holder.get("eId").partition("__")
-            back = {v: k for k, v in SEG.items()}
             path = "/".join(back[s.rsplit("_", 1)[0]] + "-" + s.rsplit("_", 1)[1] for s in path.split("__")) if path else ""
-            got.append((art[4:], path, ref.text))
-        self.assertEqual(sorted(got), want)
+            got.append(((art[4:], path), ref.text, ref.get("href"), ref.get("class"), ref.get(lel + "fault"),
+                        ref.get(lel + "context")))
+        self.assertEqual(got, want)
         self.assertEqual(self.summary["refs_placed"], len(self.refs))
         self.assertEqual(self.summary["refs_in_input"], len(self.refs))
 
-    def test_ref_hrefs(self):
+    def test_internal_hrefs_resolve(self):
         eids = {el.get("eId") for el in self.doc.iter() if el.get("eId")}
         for ref in self.doc.iter(f"{{{eu_akn.AKN_NS}}}ref"):
             h = ref.get("href")
-            if h.startswith("#"):
-                if not (ref.get("class") or "").startswith("unresolved-"):
-                    self.assertIn(h[1:], eids, h)
-            else:
-                self.assertRegex(h, r"^/akn/eu/act/(regulation|directive|decision)/\d{4}/\d+/!main(~[A-Za-z0-9_.-]+)?$")
-        cited = {r["dst"][0] for r in self.refs if r["dst"][0] != self.ACT}
-        hrefs = {ref.get("href") for ref in self.doc.iter(f"{{{eu_akn.AKN_NS}}}ref")}
-        for d in cited:
-            m = re.match(r"^3(\d{4})([RLD])(\d{4})$", self.acts[d]["celex"])
-            uri = f"/akn/eu/act/{eu_akn.DOCTYPE[m.group(2)]}/{m.group(1)}/{int(m.group(3))}/!main"
-            self.assertTrue(any(h.startswith(uri) for h in hrefs), uri)
+            if h.startswith("#") and h != "#" and not (ref.get("class") or "").startswith("unresolved-"):
+                self.assertIn(h[1:], eids, h)
 
     def test_fault_marks(self):
         marked = self.doc.xpath("//a:ref[@class='repealed-target']", namespaces=NS)
@@ -226,7 +256,11 @@ class EdgeCases(unittest.TestCase):
     def test_article_with_empty_subdivision_text(self):
         self.build([act("a", [art("1", [("p-1", ""), ("p-1/pt-a", "(a)")])])])
         d = self.doc()
-        self.assertEqual(d.xpath("string(//a:point[@eId='art_1__para_1__point_a']/a:num)", namespaces=NS), "")
+        pt = d.xpath("//a:point[@eId='art_1__para_1__point_a']", namespaces=NS)
+        self.assertEqual(len(pt), 1)
+        self.assertEqual(pt[0].xpath("a:num", namespaces=NS), [])  # "(a)" without text after it is not split off
+        self.assertEqual(pt[0].xpath("string(a:content/a:p)", namespaces=NS), "(a)")
+        self.assertEqual(d.xpath("string(//a:paragraph[@eId='art_1__para_1']/a:intro/a:p)", namespaces=NS), "")
         self.assert_validator_ok()
 
     def test_act_without_articles_is_rejected(self):
@@ -267,11 +301,12 @@ class EdgeCases(unittest.TestCase):
     # ---- references -------------------------------------------------------------------------------------
     def test_ref_to_missing_act(self):
         text = "See Article 5 of Regulation X and Regulation Y."
-        refs = [ref(("a", "1", "p-1"), ("ghost-act", "5", ""), (4, 32)),
-                ref(("a", "1", "p-1"), ("ghost act/2", "", ""), (37, 47), scope="act")]
+        refs = [ref(("a", "1", "p-1"), ("ghost-act", "5", ""), (4, 29)),
+                ref(("a", "1", "p-1"), ("ghost act/2", "", ""), (34, 46), scope="act")]
         s = self.build([act("a", [art("1", [("p-1", text)])])], refs)
-        hrefs = [r.get("href") for r in self.doc().iter(f"{{{eu_akn.AKN_NS}}}ref")]
-        self.assertEqual(hrefs, ["/akn/eu/act/id/0/ghost-act/!main~art_5", "/akn/eu/act/id/0/ghost-act-2/!main"])
+        rs = [(r.get("href"), r.text) for r in self.doc().iter(f"{{{eu_akn.AKN_NS}}}ref")]
+        self.assertEqual(rs, [("/akn/eu/act/id/0/ghost-act/!main~art_5", "Article 5 of Regulation X"),
+                              ("/akn/eu/act/id/0/ghost-act-2/!main", "Regulation Y")])
         self.assertEqual(s["refs_placed"], 2)
         self.assert_validator_ok()
 
@@ -304,7 +339,7 @@ class EdgeCases(unittest.TestCase):
         refs = [ref(("a", "1", "p-1"), ("a", "1", ""), (0, 10)),
                 ref(("a", "1", "p-1"), ("a", "1", ""), (5, 12)),   # overlaps the first
                 ref(("a", "1", "p-1"), ("a", "1", ""), (10, 99)),  # past end of text
-                ref(("a", "1", "p-1"), ("a", "1", ""), (3, 3))]    # empty range
+                ref(("a", "1", "p-1"), ("a", "1", ""), (12, 12))]  # empty range, after the first ref
         s = self.build([act("a", [art("1", [("p-1", text)])])], refs)
         self.assertEqual(s["refs_placed"], 1)
         self.assertEqual(s["refs_not_placed_overlap_or_range"], 3)

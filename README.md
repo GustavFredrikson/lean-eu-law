@@ -107,13 +107,13 @@ python3 -m unittest discover -s tests/akn -v          # round-trip and edge-case
 - `tools/akn_validate.py` loads the OASIS `akomantoso30.xsd` vendored in [`schemas/akn/`](schemas/akn/) (source
   URLs and SHA-256 in `schemas/akn/SOURCE.md`) with network access off, and validates each file with lxml.
 - It also fails a file with a duplicate eId, or with a local `href="#..."` that points at no eId in the file,
-  unless the `<ref>` is marked `unresolved-noArt` / `unresolved-noSub`.
-- CI job `akn-tests` (about 10 s of tests, no corpus fetch) exports Regulation (EC) No 261/2004 from the fixture in
-  `tests/akn/fixture/`, validates it against the XSD, parses it back and checks the FRBR URI, every eId, the article
-  count, every `<ref>` (text, place, href) and every fault mark against the input. It also checks that the result is
-  byte-identical to `akn/sample/air-passenger-rights.akn.xml`, and runs unit tests for edge cases: empty articles,
-  references to acts missing from the corpus, overlapping or out-of-range references, sentinel dates, XML special
-  characters, and validator rejections.
+  unless the `<ref>` has a class starting with `unresolved-` (a reference the parser could not resolve).
+- CI job `akn-tests` (tests run in a few seconds, no corpus fetch) exports Regulation (EC) No 261/2004 from the
+  fixture in `tests/akn/fixture/`, validates it against the XSD, parses it back and checks the FRBR URI, every eId,
+  the article count, and every `<ref>` in document order (place, text, href, class, fault id) against the input. It
+  also checks that the result is byte-identical to `akn/sample/air-passenger-rights.akn.xml`, and runs unit tests
+  for edge cases: empty articles, references to acts missing from the corpus, overlapping or out-of-range
+  references, sentinel dates, XML special characters, and validator rejections.
 - CI job `akoma-ntoso` fetches the pinned corpus, checks that the committed sample and the test fixture match a
   fresh build, exports all acts, checks that every proved fault is marked and every reference is placed, and
   validates every file.
