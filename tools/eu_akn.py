@@ -95,11 +95,17 @@ def full_eid(art_id, path):
     return f"{a}__{path_eid(path)}" if path else a
 
 
-def first_date(*vals):
-    for v in vals:
-        if v and ISO_RE.match(v):
-            return v
-    return ""
+def good_date(v):
+    """ISO date from the corpus, rejecting sentinels such as 1001-01-01 (EU acts start in 1951)."""
+    return bool(v) and bool(ISO_RE.match(v)) and "1951-01-01" <= v <= "2100-12-31"
+
+
+def first_date(*pairs):
+    """First (date, name) pair whose date is usable."""
+    for v, name in pairs:
+        if good_date(v):
+            return v, name
+    return "", ""
 
 
 class Exporter:
@@ -118,17 +124,28 @@ class Exporter:
                 r = json.loads(line)
                 if r.get("family") != "reference":
                     continue
-                key = (r["src_act"], r["src_par"], r["src_path"], r["dst_act"])
-                self.faults[key] = r
+                self.faults[self.fault_key(r["result"], (r["src_act"], r["src_par"], r["src_path"]),
+                                           (r["dst_act"], r["dst_par"], r["dst_path"]))] = r
+        self.fault_ids_all = {f["id"] for f in self.faults.values()}
+        self.refs_total = Counter()  # citing act -> number of refs in refs.jsonl
         self.refs = defaultdict(list)  # (act, art, path) -> refs
         with open(os.path.join(b, "refs.jsonl"), encoding="utf-8") as f:
             for line in f:
                 r = json.loads(line)
+                self.refs_total[r["src"][0]] += 1
                 self.refs[tuple(r["src"])].append(
                     (r["range"][0], r["range"][1], tuple(r["dst"]), r["result"], r["scope"], r["historical"])
                 )
         self.stats = Counter()
         self.fault_ids_marked = set()
+
+    @staticmethod
+    def fault_key(result, src, dst):
+        """Same de-duplication as tools/gen_lean.py: a whole-act fault is (citing site, cited act); an
+        'inactive' fault also depends on the cited provision."""
+        if result == "inactive":
+            return ("inactive",) + tuple(src) + (dst[0], dst[1] or "", dst[2] or "")
+        return ("actInactive",) + tuple(src) + (dst[0],)
 
     # ---- references ---------------------------------------------------------------
     def href(self, src_act, dst):
@@ -138,7 +155,7 @@ class Exporter:
             return f"#{frag}" if frag else "#"
         a = self.acts.get(da)
         base = work_uri(a) if a else f"/akn/eu/act/id/{safe(da)}"
-        return f"{base}/!main#{frag}" if frag else f"{base}/!main"
+        return f"{base}/!main~{frag}" if frag else f"{base}/!main"
 
     def inline(self, act_id, art_id, path, text, shift):
         """Return escaped text with <ref> elements for the references whose range lies in text."""
@@ -152,7 +169,7 @@ class Exporter:
                 continue
             fault = None
             if result in ("actInactive", "inactive") and not historical:
-                fault = self.faults.get((act_id, art_id, path, dst[0]))
+                fault = self.faults.get(self.fault_key(result, (act_id, art_id, path), dst))
             attrs = f' href={attr(self.href(act_id, dst))}'
             if fault:
                 rep = f"cited act repealed by {fault.get('repealed_by') or '?'}"
@@ -219,23 +236,25 @@ class Exporter:
         if num:
             out.append(f"      <num>{num}</num>")
         texts = art.get("texts") or []
-        # group top-level subdivisions with their children (p-1, p-1/pt-a, ...)
-        groups, order = {}, []
+        # Keep source order. A child joins its parent only when it directly follows the parent or a sibling;
+        # a child whose parent is not the open group (e.g. a quoted "1." restarting the numbering inside an
+        # amending article) is written in place, at article level, with its own unique eId.
+        runs = []  # [top_path, own_text_or_None, [children]]
         for path, text in texts:
-            top = path.split("/", 1)[0]
-            if top not in groups:
-                groups[top] = [None, []]
-                order.append(top)
-            if "/" in path:
-                groups[top][1].append((path, text))
+            top, _, rest = path.partition("/")
+            if not rest:
+                runs.append([path, text, []])
+            elif runs and runs[-1][0] == top:
+                runs[-1][2].append((path, text))
             else:
-                groups[top][0] = text
-        if not order:
-            out.append(f"      <content><p>{esc(art.get('full_text', '') or '')}</p></content>")
-        for top in order:
-            own, kids = groups[top]
-            if own is None:  # children without a recorded parent text (de-duplicated path upstream)
-                own = ""
+                runs.append([path, text, []])
+                self.stats["subdivisions_out_of_parent"] += 1
+        if any(len(r[0].split("/")) > 1 for r in runs):
+            self.stats["articles_with_unnested_paths"] += 1
+        if not runs:
+            marker = "(deleted)" if art.get("status") == "repealed" else ""
+            out.append(f"      <content><p>{marker}</p></content>")
+        for top, own, kids in runs:
             out.extend(self.leaf_or_container(act_id, aid, top, own, kids, "      "))
         out.append(f"    </{tag}>")
         self.stats[f"el_{tag}"] += 1
@@ -245,14 +264,16 @@ class Exporter:
     def document(self, act):
         w = work_uri(act)
         lang = "eng"
-        expr_date = first_date(act.get("latest_version"), act.get("in_force"), act.get("enacted"))
-        work_date = first_date(act.get("enacted"), act.get("in_force"), act.get("latest_version"))
-        work_date_name = "adoption" if act.get("enacted") and ISO_RE.match(act["enacted"]) else "firstKnownDate"
+        work_date, work_date_name = first_date((act.get("enacted"), "adoption"), (act.get("in_force"), "entryIntoForce"),
+                                               (act.get("latest_version"), "latestVersion"))
         if not work_date:
-            work_date, work_date_name = f"{act.get('year') or 1900}-01-01", "yearOnly"
+            work_date, work_date_name = f"{act.get('year') or 1951}-01-01", "yearOnly"
             self.stats["acts_without_iso_date"] += 1
-        if not expr_date:
-            expr_date = work_date
+        expr_date, expr_date_name = first_date((act.get("latest_version"), "latestVersion"),
+                                               (act.get("in_force"), "entryIntoForce"))
+        if not expr_date or expr_date < work_date:
+            expr_date, expr_date_name = work_date, work_date_name
+            self.stats["acts_expression_date_fallback"] += 1
         e = f"{w}/{lang}@{expr_date}"
         m = f"{e}/!main.xml"
         name = doc_name(act)
@@ -277,7 +298,7 @@ class Exporter:
               "      <FRBRExpression>",
               f'        <FRBRthis value="{e}/!main"/>',
               f'        <FRBRuri value="{e}"/>',
-              f'        <FRBRdate date="{expr_date}" name="latestVersion"/>',
+              f'        <FRBRdate date="{expr_date}" name="{expr_date_name}"/>',
               '        <FRBRauthor href="#eu"/>',
               f'        <FRBRlanguage language="{lang}"/>',
               "      </FRBRExpression>",
@@ -297,7 +318,7 @@ class Exporter:
               '    <proprietary source="#lean-eu-law">',
               f"      <lel:status>{esc(act.get('status', ''))}</lel:status>"]
         for k in ("enacted", "in_force", "latest_version"):
-            if act.get(k):
+            if good_date(act.get(k)):
                 L.append(f"      <lel:{k}>{esc(act[k])}</lel:{k}>")
         L += ["      <lel:source>lexifina/european-union-law@cee7ccdd5d</lel:source>",
               "      <lel:note>Generated by tools/eu_akn.py from fixed-rule parsing. Not an official EU text.</lel:note>",
@@ -322,14 +343,16 @@ class Exporter:
                 f.write(self.document(act))
             self.stats["acts_exported"] += 1
         exported = set(ids)
-        expected = {fid for k, f in self.faults.items() if k[0] in exported for fid in [f["id"]]}
+        expected = {f["id"] for k, f in self.faults.items() if k[1] in exported}
         summary = {
             "acts_exported": self.stats["acts_exported"],
+            "refs_in_input": sum(self.refs_total[a] for a in exported),
             "refs_placed": self.stats["refs_placed"],
             "refs_ok": self.stats["refs_ok"],
             "refs_marked_repealed_target": self.stats["refs_marked_repealed_target"],
             "distinct_faults_marked": len(self.fault_ids_marked),
             "faults_in_exported_acts": len(expected),
+            "faults_total": len(self.fault_ids_all),
             "faults_not_marked": sorted(expected - self.fault_ids_marked),
             "refs_repealed_target_not_fault": self.stats["refs_repealed_target_not_fault"],
             "refs_unresolved": {k[5:]: v for k, v in sorted(self.stats.items())
@@ -337,6 +360,9 @@ class Exporter:
             "refs_not_placed_overlap_or_range": self.stats["refs_not_placed_overlap_or_range"],
             "elements": {k[3:]: v for k, v in sorted(self.stats.items()) if k.startswith("el_")},
             "acts_without_iso_date": self.stats["acts_without_iso_date"],
+            "acts_expression_date_fallback": self.stats["acts_expression_date_fallback"],
+            "articles_with_unnested_paths": self.stats["articles_with_unnested_paths"],
+            "subdivisions_out_of_parent": self.stats["subdivisions_out_of_parent"],
         }
         with open(os.path.join(out_dir, "akn_summary.json"), "w", encoding="utf-8") as f:
             json.dump(summary, f, indent=1)

@@ -68,7 +68,17 @@ jobs:
       - name: Export all acts and validate
         run: |
           python3 -I tools/eu_akn.py . build/akn
-          python3 -c "import json,sys; s=json.load(open('build/akn/akn_summary.json')); sys.exit(1 if s['faults_not_marked'] else 0)"
+          python3 - <<'PY'
+          import json, sys
+          s = json.load(open("build/akn/akn_summary.json"))
+          checks = {
+              "every proved fault marked": s["distinct_faults_marked"] == s["faults_total"] and not s["faults_not_marked"],
+              "every extracted reference placed": s["refs_placed"] == s["refs_in_input"],
+          }
+          for name, ok in checks.items():
+              print(("PASS " if ok else "FAIL ") + name)
+          sys.exit(0 if all(checks.values()) else 1)
+          PY
           python3 tools/akn_validate.py build/akn
           tar -czf akn-full.tar.gz -C build akn
 

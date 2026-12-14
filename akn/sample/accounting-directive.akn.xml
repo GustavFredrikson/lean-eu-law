@@ -78,19 +78,19 @@
         <intro><p>The coordination measures prescribed by Articles 19a, 29a, 29d, 30 and 33, point (aa) of the second subparagraph of <ref href="#art_34">Article 34</ref>(1), <ref href="#art_34">Article 34</ref>(2) and (3), and <ref href="#art_51">Article 51</ref> of this Directive shall also apply to the laws, regulations and administrative provisions of the Member States relating to the following undertakings regardless of their legal form, provided that those undertakings are undertakings which, on their balance sheet dates, exceed a net turnover of EUR 450 000 000 and an average number of 1 000 employees during the financial year:</p></intro>
         <point eId="art_1__para_3__point_a">
           <num>(a)</num>
-          <content><p>insurance undertakings within the meaning of <ref href="/akn/eu/act/directive/1991/674/!main#art_2__para_1">Article 2(1) of Council Directive 91/674/EEC</ref>;</p></content>
+          <content><p>insurance undertakings within the meaning of <ref href="/akn/eu/act/directive/1991/674/!main~art_2__para_1">Article 2(1) of Council Directive 91/674/EEC</ref>;</p></content>
         </point>
         <point eId="art_1__para_3__point_b">
           <num>(b)</num>
-          <content><p>credit institutions as defined in point (1) of <ref href="/akn/eu/act/regulation/2013/575/!main#art_4__para_1">Article 4(1) of Regulation (EU) No 575/2013</ref> of the European Parliament and of the Council.</p></content>
+          <content><p>credit institutions as defined in point (1) of <ref href="/akn/eu/act/regulation/2013/575/!main~art_4__para_1">Article 4(1) of Regulation (EU) No 575/2013</ref> of the European Parliament and of the Council.</p></content>
         </point>
         <subparagraph eId="art_1__para_3__subpara_1">
-          <content><p>Member States may choose not to apply the coordination measures referred to in the first subparagraph of this paragraph to the undertakings listed in points (2) to (23) of <ref href="/akn/eu/act/directive/2013/36/!main#art_2__para_5">Article 2(5) of Directive 2013/36/EU</ref> of the European Parliament and of the Council.</p></content>
+          <content><p>Member States may choose not to apply the coordination measures referred to in the first subparagraph of this paragraph to the undertakings listed in points (2) to (23) of <ref href="/akn/eu/act/directive/2013/36/!main~art_2__para_5">Article 2(5) of Directive 2013/36/EU</ref> of the European Parliament and of the Council.</p></content>
         </subparagraph>
       </paragraph>
       <paragraph eId="art_1__para_4">
         <num>4.</num>
-        <content><p>The coordination measures prescribed by Articles 19a, 29a and 29d shall not apply to the European Financial Stability Facility (EFSF) established by the EFSF Framework Agreement or to financial products listed in points (b) and (f) of point (12) of <ref href="/akn/eu/act/regulation/2019/2088/!main#art_2">Article 2 of Regulation (EU) 2019/2088</ref> of the European Parliament and of the Council.</p></content>
+        <content><p>The coordination measures prescribed by Articles 19a, 29a and 29d shall not apply to the European Financial Stability Facility (EFSF) established by the EFSF Framework Agreement or to financial products listed in points (b) and (f) of point (12) of <ref href="/akn/eu/act/regulation/2019/2088/!main~art_2">Article 2 of Regulation (EU) 2019/2088</ref> of the European Parliament and of the Council.</p></content>
       </paragraph>
       <paragraph eId="art_1__para_5">
         <num>5.</num>
@@ -107,15 +107,15 @@
         </point>
         <point eId="art_2__para_1__point_a">
           <num>(a)</num>
-          <content><p>governed by the law of a Member State and whose transferable securities are admitted to trading on a regulated market of any Member State within the meaning of point (14) of <ref class="repealed-target" href="/akn/eu/act/directive/2004/39/!main#art_4__para_1" title="cited act repealed by mifid-ii on 2018-01-03" lel:fault="9d23605a5eca" lel:context="redirected">Article 4(1) of Directive 2004/39/EC</ref> of the European Parliament and of the Council of 21 April 2004 on markets in financial instruments;</p></content>
+          <content><p>governed by the law of a Member State and whose transferable securities are admitted to trading on a regulated market of any Member State within the meaning of point (14) of <ref class="repealed-target" href="/akn/eu/act/directive/2004/39/!main~art_4__para_1" title="cited act repealed by mifid-ii on 2018-01-03" lel:fault="9d23605a5eca" lel:context="redirected">Article 4(1) of Directive 2004/39/EC</ref> of the European Parliament and of the Council of 21 April 2004 on markets in financial instruments;</p></content>
         </point>
         <point eId="art_2__para_1__point_b">
           <num>(b)</num>
-          <content><p>credit institutions as defined in point (1) of <ref href="/akn/eu/act/directive/2006/48/!main#art_4">Article 4 of Directive 2006/48/EC</ref> of the European Parliament and of the Council of 14 June 2006 relating to the taking up and pursuit of the business of credit institutions, other than those referred to in Article 2 of that Directive;</p></content>
+          <content><p>credit institutions as defined in point (1) of <ref href="/akn/eu/act/directive/2006/48/!main~art_4">Article 4 of Directive 2006/48/EC</ref> of the European Parliament and of the Council of 14 June 2006 relating to the taking up and pursuit of the business of credit institutions, other than those referred to in Article 2 of that Directive;</p></content>
         </point>
         <point eId="art_2__para_1__point_c">
           <num>(c)</num>
-          <content><p>insurance undertakings within the meaning of <ref href="/akn/eu/act/directive/1991/674/!main#art_2__para_1">Article 2(1) of Council Directive 91/674/EEC</ref> of 19 December 1991 on the annual accounts of insurance undertakings; or</p></content>
+          <content><p>insurance undertakings within the meaning of <ref href="/akn/eu/act/directive/1991/674/!main~art_2__para_1">Article 2(1) of Council Directive 91/674/EEC</ref> of 19 December 1991 on the annual accounts of insurance undertakings; or</p></content>
         </point>
         <point eId="art_2__para_1__point_d">
           <num>(d)</num>
@@ -135,7 +135,7 @@
         </point>
         <point eId="art_2__para_1__point_5">
           <num>(5)</num>
-          <content><p>'net turnover' means the amounts derived from the sale of products and the provision of services after deducting sales rebates and value added tax and other taxes directly linked to turnover; however, for insurance undertakings referred to in point (a) of the first subparagraph of <ref href="#art_1">Article 1</ref>(3) of this Directive, 'net turnover' shall be defined in accordance with <ref href="#art_35">Article 35</ref> and point 2 of <ref href="/akn/eu/act/directive/1991/674/!main#art_66">Article 66 of Council Directive 91/674/EEC</ref>; for credit institutions referred to in point (b) of the first subparagraph of <ref href="#art_1">Article 1</ref>(3) of this Directive, 'net turnover' shall be defined in accordance with point (c) of <ref href="/akn/eu/act/directive/1986/635/!main#art_43__para_2">Article 43(2) of Council Directive 86/635/EEC</ref>; and for undertakings falling under the scope of <ref href="#art_40a">Article 40a</ref>(1) of this Directive, 'net turnover' means the revenue as defined by or within the meaning of the financial reporting framework on the basis of which the financial statements of the undertaking are prepared;</p></content>
+          <content><p>'net turnover' means the amounts derived from the sale of products and the provision of services after deducting sales rebates and value added tax and other taxes directly linked to turnover; however, for insurance undertakings referred to in point (a) of the first subparagraph of <ref href="#art_1">Article 1</ref>(3) of this Directive, 'net turnover' shall be defined in accordance with <ref href="#art_35">Article 35</ref> and point 2 of <ref href="/akn/eu/act/directive/1991/674/!main~art_66">Article 66 of Council Directive 91/674/EEC</ref>; for credit institutions referred to in point (b) of the first subparagraph of <ref href="#art_1">Article 1</ref>(3) of this Directive, 'net turnover' shall be defined in accordance with point (c) of <ref href="/akn/eu/act/directive/1986/635/!main~art_43__para_2">Article 43(2) of Council Directive 86/635/EEC</ref>; and for undertakings falling under the scope of <ref href="#art_40a">Article 40a</ref>(1) of this Directive, 'net turnover' means the revenue as defined by or within the meaning of the financial reporting framework on the basis of which the financial statements of the undertaking are prepared;</p></content>
         </point>
         <point eId="art_2__para_1__point_6">
           <num>(6)</num>
@@ -183,7 +183,7 @@
         </point>
         <point eId="art_2__para_1__point_17">
           <num>(17)</num>
-          <content><p>'sustainability matters' means environmental, social and human rights, and governance factors, including sustainability factors defined in point (24) of <ref href="/akn/eu/act/regulation/2019/2088/!main#art_2">Article 2 of Regulation (EU) 2019/2088</ref>;</p></content>
+          <content><p>'sustainability matters' means environmental, social and human rights, and governance factors, including sustainability factors defined in point (24) of <ref href="/akn/eu/act/regulation/2019/2088/!main~art_2">Article 2 of Regulation (EU) 2019/2088</ref>;</p></content>
         </point>
         <point eId="art_2__para_1__point_18">
           <num>(18)</num>
@@ -1168,7 +1168,7 @@
       </paragraph>
       <paragraph eId="art_19a__para_9">
         <num>9.</num>
-        <intro><p>Provided that the conditions set out in the second subparagraph of this paragraph are met, an undertaking which is a subsidiary undertaking shall be exempted from the obligations set out in paragraphs 1 to 4 of this Article ('the exempted subsidiary undertaking') if such undertaking and its subsidiary undertakings are included in the consolidated management report of a parent undertaking, drawn up in accordance with Articles 29 and 29a. An undertaking which is a subsidiary undertaking of a parent undertaking that is established in a third country shall also be exempted from the obligations set out in paragraphs 1 to 4 of this Article where such undertaking and its subsidiary undertakings are included in the consolidated sustainability reporting of that parent undertaking that is established in a third country and where that consolidated sustainability reporting is carried out in accordance with the sustainability reporting standards adopted pursuant to <ref href="#art_29b">Article 29b</ref> or in a manner equivalent to those sustainability reporting standards, as determined in accordance with an implementing act on the equivalence of sustainability reporting standards adopted pursuant to the third subparagraph of <ref href="/akn/eu/act/directive/2004/109/!main#art_23__para_4">Article 23(4) of Directive 2004/109/EC</ref> of the European Parliament and of the Council.</p></intro>
+        <intro><p>Provided that the conditions set out in the second subparagraph of this paragraph are met, an undertaking which is a subsidiary undertaking shall be exempted from the obligations set out in paragraphs 1 to 4 of this Article ('the exempted subsidiary undertaking') if such undertaking and its subsidiary undertakings are included in the consolidated management report of a parent undertaking, drawn up in accordance with Articles 29 and 29a. An undertaking which is a subsidiary undertaking of a parent undertaking that is established in a third country shall also be exempted from the obligations set out in paragraphs 1 to 4 of this Article where such undertaking and its subsidiary undertakings are included in the consolidated sustainability reporting of that parent undertaking that is established in a third country and where that consolidated sustainability reporting is carried out in accordance with the sustainability reporting standards adopted pursuant to <ref href="#art_29b">Article 29b</ref> or in a manner equivalent to those sustainability reporting standards, as determined in accordance with an implementing act on the equivalence of sustainability reporting standards adopted pursuant to the third subparagraph of <ref href="/akn/eu/act/directive/2004/109/!main~art_23__para_4">Article 23(4) of Directive 2004/109/EC</ref> of the European Parliament and of the Council.</p></intro>
         <subparagraph eId="art_19a__para_9__subpara_10">
           <content><p>The exemption in the first subparagraph shall be subject to the following conditions:</p></content>
         </subparagraph>
@@ -1178,7 +1178,7 @@
         </point>
         <point eId="art_19a__para_9__point_i">
           <num>(i)</num>
-          <content><p>the name and registered office of the parent undertaking that reports information at group level in accordance with this Article or in a manner equivalent to the sustainability reporting standards adopted pursuant to <ref href="#art_29b">Article 29b</ref> of this Directive, as determined in accordance with an implementing act on the equivalence of sustainability reporting standards adopted pursuant to the third subparagraph of <ref href="/akn/eu/act/directive/2004/109/!main#art_23__para_4">Article 23(4) of Directive 2004/109/EC</ref>;</p></content>
+          <content><p>the name and registered office of the parent undertaking that reports information at group level in accordance with this Article or in a manner equivalent to the sustainability reporting standards adopted pursuant to <ref href="#art_29b">Article 29b</ref> of this Directive, as determined in accordance with an implementing act on the equivalence of sustainability reporting standards adopted pursuant to the third subparagraph of <ref href="/akn/eu/act/directive/2004/109/!main~art_23__para_4">Article 23(4) of Directive 2004/109/EC</ref>;</p></content>
         </point>
         <point eId="art_19a__para_9__point_ii">
           <num>(ii)</num>
@@ -1194,7 +1194,7 @@
         </point>
         <point eId="art_19a__para_9__point_c">
           <num>(c)</num>
-          <content><p>if the parent undertaking is established in a third country, the disclosures laid down in <ref href="/akn/eu/act/regulation/2020/852/!main#art_8">Article 8 of Regulation (EU) 2020/852</ref> of the European Parliament and of the Council, covering the activities carried out by the exempted subsidiary undertaking established in the Union and its subsidiary undertakings, are included in the management report of the exempted subsidiary undertaking, or in the consolidated sustainability reporting carried out by the parent undertaking established in a third country.</p></content>
+          <content><p>if the parent undertaking is established in a third country, the disclosures laid down in <ref href="/akn/eu/act/regulation/2020/852/!main~art_8">Article 8 of Regulation (EU) 2020/852</ref> of the European Parliament and of the Council, covering the activities carried out by the exempted subsidiary undertaking established in the Union and its subsidiary undertakings, are included in the management report of the exempted subsidiary undertaking, or in the consolidated sustainability reporting carried out by the parent undertaking established in a third country.</p></content>
         </point>
         <subparagraph eId="art_19a__para_9__subpara_11">
           <content><p>The Member State by whose national law the exempted subsidiary undertaking is governed may require that the consolidated management report or, where applicable, the consolidated sustainability report, of the parent undertaking is published in a language that that Member State accepts, and that any necessary translation into such language is provided. Any translation that has not been certified shall include a statement to that effect.</p></content>
@@ -1203,10 +1203,10 @@
           <content><p>Undertakings which are exempted from preparing a management report in accordance with <ref href="#art_37">Article 37</ref> shall not be obliged to provide the information referred to in points (a)(i) to (iii) of the second subparagraph of this paragraph, provided that such undertakings publish the consolidated management report in accordance with <ref href="#art_37">Article 37</ref>.</p></content>
         </subparagraph>
         <subparagraph eId="art_19a__para_9__subpara_13">
-          <content><p>For the purposes of the first subparagraph of this paragraph, and where <ref href="/akn/eu/act/regulation/2013/575/!main#art_10">Article 10 of Regulation (EU) No 575/2013</ref> applies, credit institutions referred to in point (b) of the first subparagraph of <ref href="#art_1">Article 1</ref>(3) of this Directive that are permanently affiliated to a central body which supervises them under the conditions laid down in <ref href="/akn/eu/act/regulation/2013/575/!main#art_10">Article 10 of Regulation (EU) No 575/2013</ref> shall be treated as subsidiary undertakings of that central body.</p></content>
+          <content><p>For the purposes of the first subparagraph of this paragraph, and where <ref href="/akn/eu/act/regulation/2013/575/!main~art_10">Article 10 of Regulation (EU) No 575/2013</ref> applies, credit institutions referred to in point (b) of the first subparagraph of <ref href="#art_1">Article 1</ref>(3) of this Directive that are permanently affiliated to a central body which supervises them under the conditions laid down in <ref href="/akn/eu/act/regulation/2013/575/!main~art_10">Article 10 of Regulation (EU) No 575/2013</ref> shall be treated as subsidiary undertakings of that central body.</p></content>
         </subparagraph>
         <subparagraph eId="art_19a__para_9__subpara_14">
-          <content><p>For the purposes of the first subparagraph of this paragraph, insurance undertakings referred to in point (a) of the first subparagraph of <ref href="#art_1">Article 1</ref>(3) of this Directive that are part of a group, on the basis of financial relationships as referred to in point (c)(ii) of <ref href="/akn/eu/act/directive/2009/138/!main#art_212__para_1">Article 212(1) of Directive 2009/138/EC</ref>, and which are subject to group supervision in accordance with points (a) to (c) of <ref class="unresolved-noArt" href="#art_213">Article 213</ref>(2) of that Directive shall be treated as subsidiary undertakings of the parent undertaking of that group.</p></content>
+          <content><p>For the purposes of the first subparagraph of this paragraph, insurance undertakings referred to in point (a) of the first subparagraph of <ref href="#art_1">Article 1</ref>(3) of this Directive that are part of a group, on the basis of financial relationships as referred to in point (c)(ii) of <ref href="/akn/eu/act/directive/2009/138/!main~art_212__para_1">Article 212(1) of Directive 2009/138/EC</ref>, and which are subject to group supervision in accordance with points (a) to (c) of <ref class="unresolved-noArt" href="#art_213">Article 213</ref>(2) of that Directive shall be treated as subsidiary undertakings of the parent undertaking of that group.</p></content>
         </subparagraph>
       </paragraph>
       <paragraph eId="art_19a__para_10">
@@ -1304,7 +1304,7 @@
         </point>
         <point eId="art_20__para_1__point_d">
           <num>(d)</num>
-          <content><p>the information required by points (c), (d), (f), (h) and (i) of <ref href="/akn/eu/act/directive/2004/25/!main#art_10__para_1">Article 10(1) of Directive 2004/25/EC</ref> of the European Parliament and of the Council of 21 April 2004 on takeover bids, where the undertaking is subject to that Directive;</p></content>
+          <content><p>the information required by points (c), (d), (f), (h) and (i) of <ref href="/akn/eu/act/directive/2004/25/!main~art_10__para_1">Article 10(1) of Directive 2004/25/EC</ref> of the European Parliament and of the Council of 21 April 2004 on takeover bids, where the undertaking is subject to that Directive;</p></content>
         </point>
         <point eId="art_20__para_1__point_e">
           <num>(e)</num>
@@ -1343,7 +1343,7 @@
       </paragraph>
       <paragraph eId="art_20__para_4">
         <num>4.</num>
-        <content><p>Member States may exempt undertakings referred to in paragraph 1 which have only issued securities other than shares admitted to trading on a regulated market within the meaning of point (14) of <ref class="repealed-target" href="/akn/eu/act/directive/2004/39/!main#art_4__para_1" title="cited act repealed by mifid-ii on 2018-01-03" lel:fault="9107195b68ee" lel:context="redirected">Article 4(1) of Directive 2004/39/EC</ref> from the application of points (a), (b), (e), (f) and (g) of paragraph 1 of this Article, unless such undertakings have issued shares which are traded in a multilateral trading facility within the meaning of point (15) of <ref class="repealed-target" href="/akn/eu/act/directive/2004/39/!main#art_4__para_1" title="cited act repealed by mifid-ii on 2018-01-03" lel:fault="9107195b68ee" lel:context="redirected">Article 4(1) of Directive 2004/39/EC</ref>.</p></content>
+        <content><p>Member States may exempt undertakings referred to in paragraph 1 which have only issued securities other than shares admitted to trading on a regulated market within the meaning of point (14) of <ref class="repealed-target" href="/akn/eu/act/directive/2004/39/!main~art_4__para_1" title="cited act repealed by mifid-ii on 2018-01-03" lel:fault="9107195b68ee" lel:context="redirected">Article 4(1) of Directive 2004/39/EC</ref> from the application of points (a), (b), (e), (f) and (g) of paragraph 1 of this Article, unless such undertakings have issued shares which are traded in a multilateral trading facility within the meaning of point (15) of <ref class="repealed-target" href="/akn/eu/act/directive/2004/39/!main~art_4__para_1" title="cited act repealed by mifid-ii on 2018-01-03" lel:fault="9107195b68ee" lel:context="redirected">Article 4(1) of Directive 2004/39/EC</ref>.</p></content>
       </paragraph>
       <paragraph eId="art_20__para_5">
         <num>5.</num>
@@ -2055,7 +2055,7 @@
       </paragraph>
       <paragraph eId="art_29a__para_8">
         <num>8.</num>
-        <intro><p>Provided that the conditions set out in the second subparagraph of this paragraph are met, a parent undertaking which is a subsidiary undertaking shall be exempted from the obligations set out in paragraphs 1 to 5 of this Article (the 'exempted parent undertaking') if such parent undertaking and its subsidiary undertakings are included in the consolidated management report of another undertaking, drawn up in accordance with <ref href="#art_29">Article 29</ref> and this Article. A parent undertaking which is a subsidiary undertaking of a parent undertaking that is established in a third country shall also be exempted from the obligations set out in paragraphs 1 to 5 of this Article where such parent undertaking and its subsidiary undertakings are included in the consolidated sustainability reporting of that parent undertaking that is established in a third country and where that consolidated sustainability reporting is carried out in accordance with the sustainability reporting standards adopted pursuant to <ref href="#art_29b">Article 29b</ref> or in a manner equivalent to those sustainability reporting standards, as determined in accordance with an implementing act on the equivalence of sustainability reporting standards adopted pursuant to the third subparagraph of <ref href="/akn/eu/act/directive/2004/109/!main#art_23__para_4">Article 23(4) of Directive 2004/109/EC</ref>.</p></intro>
+        <intro><p>Provided that the conditions set out in the second subparagraph of this paragraph are met, a parent undertaking which is a subsidiary undertaking shall be exempted from the obligations set out in paragraphs 1 to 5 of this Article (the 'exempted parent undertaking') if such parent undertaking and its subsidiary undertakings are included in the consolidated management report of another undertaking, drawn up in accordance with <ref href="#art_29">Article 29</ref> and this Article. A parent undertaking which is a subsidiary undertaking of a parent undertaking that is established in a third country shall also be exempted from the obligations set out in paragraphs 1 to 5 of this Article where such parent undertaking and its subsidiary undertakings are included in the consolidated sustainability reporting of that parent undertaking that is established in a third country and where that consolidated sustainability reporting is carried out in accordance with the sustainability reporting standards adopted pursuant to <ref href="#art_29b">Article 29b</ref> or in a manner equivalent to those sustainability reporting standards, as determined in accordance with an implementing act on the equivalence of sustainability reporting standards adopted pursuant to the third subparagraph of <ref href="/akn/eu/act/directive/2004/109/!main~art_23__para_4">Article 23(4) of Directive 2004/109/EC</ref>.</p></intro>
         <subparagraph eId="art_29a__para_8__subpara_13">
           <content><p>The exemption in the first subparagraph shall be subject to the following conditions:</p></content>
         </subparagraph>
@@ -2065,7 +2065,7 @@
         </point>
         <point eId="art_29a__para_8__point_i">
           <num>(i)</num>
-          <content><p>the name and registered office of the parent undertaking that reports information at group level in accordance with this Article, or in a manner equivalent to the sustainability reporting standards adopted pursuant to <ref href="#art_29b">Article 29b</ref> of this Directive, as determined in accordance with an implementing act on the equivalence of sustainability reporting standards adopted pursuant to the third subparagraph of <ref href="/akn/eu/act/directive/2004/109/!main#art_23__para_4">Article 23(4) of Directive 2004/109/EC</ref>;</p></content>
+          <content><p>the name and registered office of the parent undertaking that reports information at group level in accordance with this Article, or in a manner equivalent to the sustainability reporting standards adopted pursuant to <ref href="#art_29b">Article 29b</ref> of this Directive, as determined in accordance with an implementing act on the equivalence of sustainability reporting standards adopted pursuant to the third subparagraph of <ref href="/akn/eu/act/directive/2004/109/!main~art_23__para_4">Article 23(4) of Directive 2004/109/EC</ref>;</p></content>
         </point>
         <point eId="art_29a__para_8__point_ii">
           <num>(ii)</num>
@@ -2081,7 +2081,7 @@
         </point>
         <point eId="art_29a__para_8__point_c">
           <num>(c)</num>
-          <content><p>if the parent undertaking is established in a third country, the disclosures laid down in <ref href="/akn/eu/act/regulation/2020/852/!main#art_8">Article 8 of Regulation (EU) 2020/852</ref>, covering the activities carried out by the subsidiary undertaking established in the Union and exempted from sustainability reporting on the basis of <ref href="#art_19a">Article 19a</ref>(9) of this Directive, shall be included in the management report of the exempted parent undertaking, or in the consolidated sustainability reporting carried out by the parent undertaking established in a third country.</p></content>
+          <content><p>if the parent undertaking is established in a third country, the disclosures laid down in <ref href="/akn/eu/act/regulation/2020/852/!main~art_8">Article 8 of Regulation (EU) 2020/852</ref>, covering the activities carried out by the subsidiary undertaking established in the Union and exempted from sustainability reporting on the basis of <ref href="#art_19a">Article 19a</ref>(9) of this Directive, shall be included in the management report of the exempted parent undertaking, or in the consolidated sustainability reporting carried out by the parent undertaking established in a third country.</p></content>
         </point>
         <subparagraph eId="art_29a__para_8__subpara_14">
           <content><p>The Member State by whose national law the exempted parent undertaking is governed may require that the consolidated management report or, where applicable, the consolidated sustainability report of the parent undertaking is published in a language that that Member State accepts, and that any necessary translation into such language is provided. Any translation that has not been certified shall include a statement to that effect.</p></content>
@@ -2090,10 +2090,10 @@
           <content><p>Parent undertakings which are exempted from preparing a management report pursuant to <ref href="#art_37">Article 37</ref> shall not be obliged to provide the information referred to in points (a)(i) to (a)(iii) of the second subparagraph of this paragraph, provided that such undertakings publish the consolidated management report in accordance with <ref href="#art_37">Article 37</ref>.</p></content>
         </subparagraph>
         <subparagraph eId="art_29a__para_8__subpara_16">
-          <content><p>For the purposes of the first subparagraph of this paragraph, and where <ref href="/akn/eu/act/regulation/2013/575/!main#art_10">Article 10 of Regulation (EU) No 575/2013</ref> applies, credit institutions referred to in point (b) of the first subparagraph of <ref href="#art_1">Article 1</ref>(3) of this Directive that are permanently affiliated to a central body which supervises them under the conditions laid down in <ref href="/akn/eu/act/regulation/2013/575/!main#art_10">Article 10 of Regulation (EU) No 575/2013</ref> shall be treated as subsidiary undertakings of that central body.</p></content>
+          <content><p>For the purposes of the first subparagraph of this paragraph, and where <ref href="/akn/eu/act/regulation/2013/575/!main~art_10">Article 10 of Regulation (EU) No 575/2013</ref> applies, credit institutions referred to in point (b) of the first subparagraph of <ref href="#art_1">Article 1</ref>(3) of this Directive that are permanently affiliated to a central body which supervises them under the conditions laid down in <ref href="/akn/eu/act/regulation/2013/575/!main~art_10">Article 10 of Regulation (EU) No 575/2013</ref> shall be treated as subsidiary undertakings of that central body.</p></content>
         </subparagraph>
         <subparagraph eId="art_29a__para_8__subpara_17">
-          <content><p>For the purposes of the first subparagraph of this paragraph, insurance undertakings referred to in point (a) of the first subparagraph of <ref href="#art_1">Article 1</ref>(3) of this Directive that are part of a group, on the basis of financial relationships referred to in point (c)(ii) of <ref href="/akn/eu/act/directive/2009/138/!main#art_212__para_1">Article 212(1) of Directive 2009/138/EC</ref>, and which are subject to group supervision in accordance with points (a) to (c) of <ref class="unresolved-noArt" href="#art_213">Article 213</ref>(2) of that Directive shall be treated as subsidiary undertakings of the parent undertaking of that group.</p></content>
+          <content><p>For the purposes of the first subparagraph of this paragraph, insurance undertakings referred to in point (a) of the first subparagraph of <ref href="#art_1">Article 1</ref>(3) of this Directive that are part of a group, on the basis of financial relationships referred to in point (c)(ii) of <ref href="/akn/eu/act/directive/2009/138/!main~art_212__para_1">Article 212(1) of Directive 2009/138/EC</ref>, and which are subject to group supervision in accordance with points (a) to (c) of <ref class="unresolved-noArt" href="#art_213">Article 213</ref>(2) of that Directive shall be treated as subsidiary undertakings of the parent undertaking of that group.</p></content>
         </subparagraph>
       </paragraph>
       <paragraph eId="art_29a__para_9">
@@ -2116,7 +2116,7 @@
           <content><p>The Commission shall, at least every three years after their date of application, review the delegated acts adopted pursuant to this Article, taking into consideration the technical advice of the European Financial Reporting Advisory Group (EFRAG), and, where necessary, it shall amend such delegated acts to take into account relevant developments, including developments with regard to international standards.</p></content>
         </subparagraph>
         <subparagraph eId="art_29b__para_1__subpara_4">
-          <content><p>The Commission shall, at least once a year, consult the European Parliament, and consult jointly the Member State Expert Group on Sustainable Finance, referred to in <ref href="/akn/eu/act/regulation/2020/852/!main#art_24">Article 24 of Regulation (EU) 2020/852</ref>, and the Accounting Regulatory Committee, referred to in <ref href="/akn/eu/act/regulation/2002/1606/!main#art_6">Article 6 of Regulation (EC) No 1606/2002</ref>, on EFRAG's work programme as regards the development of sustainability reporting standards.</p></content>
+          <content><p>The Commission shall, at least once a year, consult the European Parliament, and consult jointly the Member State Expert Group on Sustainable Finance, referred to in <ref href="/akn/eu/act/regulation/2020/852/!main~art_24">Article 24 of Regulation (EU) 2020/852</ref>, and the Accounting Regulatory Committee, referred to in <ref href="/akn/eu/act/regulation/2002/1606/!main~art_6">Article 6 of Regulation (EC) No 1606/2002</ref>, on EFRAG's work programme as regards the development of sustainability reporting standards.</p></content>
         </subparagraph>
       </paragraph>
       <paragraph eId="art_29b__para_2">
@@ -2194,7 +2194,7 @@
         </point>
         <point eId="art_29b__para_5__point_e">
           <num>(e)</num>
-          <content><p>the disclosures specified in the implementing acts adopted pursuant to <ref href="/akn/eu/act/regulation/2013/575/!main#art_434a">Article 434a of Regulation (EU) No 575/2013</ref>;</p></content>
+          <content><p>the disclosures specified in the implementing acts adopted pursuant to <ref href="/akn/eu/act/regulation/2013/575/!main~art_434a">Article 434a of Regulation (EU) No 575/2013</ref>;</p></content>
         </point>
         <point eId="art_29b__para_5__point_f">
           <num>(f)</num>
@@ -2241,11 +2241,11 @@
       <num>Article 29d</num>
       <paragraph eId="art_29d__para_1">
         <num>1.</num>
-        <content><p>Undertakings subject to the requirements of <ref href="#art_19a">Article 19a</ref> of this Directive shall prepare their management report in the electronic reporting format specified in Article 3 of Commission <ref href="/akn/eu/act/regulation/2019/815/!main">Delegated Regulation (EU) 2019/815</ref> and shall mark up their sustainability reporting, including the disclosures provided for in <ref href="/akn/eu/act/regulation/2020/852/!main#art_8">Article 8 of Regulation (EU) 2020/852</ref>, in accordance with the electronic reporting format specified in that Delegated Regulation. Until such rules on the marking-up are adopted by way of that Delegated Regulation, undertakings shall not be required to mark up their sustainability reporting.</p></content>
+        <content><p>Undertakings subject to the requirements of <ref href="#art_19a">Article 19a</ref> of this Directive shall prepare their management report in the electronic reporting format specified in Article 3 of Commission <ref href="/akn/eu/act/regulation/2019/815/!main">Delegated Regulation (EU) 2019/815</ref> and shall mark up their sustainability reporting, including the disclosures provided for in <ref href="/akn/eu/act/regulation/2020/852/!main~art_8">Article 8 of Regulation (EU) 2020/852</ref>, in accordance with the electronic reporting format specified in that Delegated Regulation. Until such rules on the marking-up are adopted by way of that Delegated Regulation, undertakings shall not be required to mark up their sustainability reporting.</p></content>
       </paragraph>
       <paragraph eId="art_29d__para_2">
         <num>2.</num>
-        <content><p>Parent undertakings subject to the requirements of <ref href="#art_29a">Article 29a</ref> shall prepare their consolidated management report in the electronic reporting format specified in <ref href="/akn/eu/act/regulation/2019/815/!main#art_3">Article 3 of Delegated Regulation (EU) 2019/815</ref> and shall mark up their sustainability reporting, including the disclosures provided for in <ref href="/akn/eu/act/regulation/2020/852/!main#art_8">Article 8 of Regulation (EU) 2020/852</ref>, in accordance with the electronic reporting format specified in that Delegated Regulation. Until such rules on the marking-up are adopted by way of that Delegated Regulation, parent undertakings shall not be required to mark up their sustainability reporting.</p></content>
+        <content><p>Parent undertakings subject to the requirements of <ref href="#art_29a">Article 29a</ref> shall prepare their consolidated management report in the electronic reporting format specified in <ref href="/akn/eu/act/regulation/2019/815/!main~art_3">Article 3 of Delegated Regulation (EU) 2019/815</ref> and shall mark up their sustainability reporting, including the disclosures provided for in <ref href="/akn/eu/act/regulation/2020/852/!main~art_8">Article 8 of Regulation (EU) 2020/852</ref>, in accordance with the electronic reporting format specified in that Delegated Regulation. Until such rules on the marking-up are adopted by way of that Delegated Regulation, parent undertakings shall not be required to mark up their sustainability reporting.</p></content>
       </paragraph>
     </article>
     <article eId="art_29e">
@@ -2393,7 +2393,7 @@
       <num>Article 33a</num>
       <paragraph eId="art_33a__para_1">
         <num>1.</num>
-        <intro><p>From 10 January 2028, Member States shall ensure that, when making public the management report, consolidated management report, including for both reports the information required in <ref href="/akn/eu/act/regulation/2020/852/!main#art_8">Article 8 of Regulation (EU) 2020/852</ref>, as well as the annual financial statements, consolidated financial statements, audit report, assurance report, sustainability reports concerning third-country undertakings and related assurance opinion, the statement referred to in <ref href="#art_40a">Article 40a</ref>(2), fourth subparagraph, of this Directive, the report on payments to governments, and the consolidated report on payments to governments referred to in <ref href="#art_30">Article 30</ref>, <ref href="#art_40d">Article 40d</ref> and <ref href="#art_45">Article 45</ref> of this Directive, the undertakings referred to in Articles 19a, 29a and40a of this Directive submit those statements and reports at the same time to the collection body referred to in paragraph 4 of this Article for the purpose of making them accessible on the European single access point (ESAP) established under <ref href="/akn/eu/act/regulation/2023/2859/!main">Regulation (EU) 2023/2859</ref> of the European Parliament and of the Council.</p></intro>
+        <intro><p>From 10 January 2028, Member States shall ensure that, when making public the management report, consolidated management report, including for both reports the information required in <ref href="/akn/eu/act/regulation/2020/852/!main~art_8">Article 8 of Regulation (EU) 2020/852</ref>, as well as the annual financial statements, consolidated financial statements, audit report, assurance report, sustainability reports concerning third-country undertakings and related assurance opinion, the statement referred to in <ref href="#art_40a">Article 40a</ref>(2), fourth subparagraph, of this Directive, the report on payments to governments, and the consolidated report on payments to governments referred to in <ref href="#art_30">Article 30</ref>, <ref href="#art_40d">Article 40d</ref> and <ref href="#art_45">Article 45</ref> of this Directive, the undertakings referred to in Articles 19a, 29a and40a of this Directive submit those statements and reports at the same time to the collection body referred to in paragraph 4 of this Article for the purpose of making them accessible on the European single access point (ESAP) established under <ref href="/akn/eu/act/regulation/2023/2859/!main">Regulation (EU) 2023/2859</ref> of the European Parliament and of the Council.</p></intro>
         <subparagraph eId="art_33a__para_1__subpara_1">
           <content><p>Member States shall ensure that the information complies with the following requirements:</p></content>
         </subparagraph>
@@ -2432,7 +2432,7 @@
       </paragraph>
       <paragraph eId="art_33a__para_2">
         <num>2.</num>
-        <content><p>Where an undertaking has submitted the information referred to in paragraph 1 of this Article to an Officially Appointed Mechanism pursuant to <ref href="/akn/eu/act/directive/2004/109/!main#art_23a">Article 23a of Directive 2004/109/EC</ref> in order to make that information accessible on ESAP, that undertaking shall be deemed to have fulfilled its obligations under paragraph 1 of this Article, provided that this information complies with all requirements on metadata set out in paragraph 1 of this Article.</p></content>
+        <content><p>Where an undertaking has submitted the information referred to in paragraph 1 of this Article to an Officially Appointed Mechanism pursuant to <ref href="/akn/eu/act/directive/2004/109/!main~art_23a">Article 23a of Directive 2004/109/EC</ref> in order to make that information accessible on ESAP, that undertaking shall be deemed to have fulfilled its obligations under paragraph 1 of this Article, provided that this information complies with all requirements on metadata set out in paragraph 1 of this Article.</p></content>
       </paragraph>
       <paragraph eId="art_33a__para_3">
         <num>3.</num>
@@ -2507,7 +2507,7 @@
         </point>
         <point eId="art_34__para_1__point_aa">
           <num>(aa)</num>
-          <content><p>where applicable, express an opinion based on a limited assurance engagement as regards the compliance of the sustainability reporting with the requirements of this Directive, including the compliance of the sustainability reporting with the sustainability reporting standards adopted pursuant to <ref href="#art_29b">Article 29b</ref>, the process carried out by the undertaking to identify the information reported pursuant to those sustainability reporting standards, and the compliance with the requirement to mark up sustainability reporting in accordance with <ref href="#art_29d">Article 29d</ref>, and as regards the compliance with the reporting requirements provided for in <ref href="/akn/eu/act/regulation/2020/852/!main#art_8">Article 8 of Regulation (EU) 2020/852</ref>;</p></content>
+          <content><p>where applicable, express an opinion based on a limited assurance engagement as regards the compliance of the sustainability reporting with the requirements of this Directive, including the compliance of the sustainability reporting with the sustainability reporting standards adopted pursuant to <ref href="#art_29b">Article 29b</ref>, the process carried out by the undertaking to identify the information reported pursuant to those sustainability reporting standards, and the compliance with the requirement to mark up sustainability reporting in accordance with <ref href="#art_29d">Article 29d</ref>, and as regards the compliance with the reporting requirements provided for in <ref href="/akn/eu/act/regulation/2020/852/!main~art_8">Article 8 of Regulation (EU) 2020/852</ref>;</p></content>
         </point>
         <point eId="art_34__para_1__point_b">
           <num>(b)</num>
@@ -2562,7 +2562,7 @@
           <content><p>reporting irregularities.</p></content>
         </point>
         <subparagraph eId="art_34__para_4__subpara_2">
-          <content><p>Member States shall ensure that, where an independent assurance services provider expresses the opinion referred to in point (aa) of the second subparagraph of paragraph 1 of this Article, that opinion is prepared in accordance with Articles 26a, 27a and 28a of <ref href="/akn/eu/act/directive/2006/43/!main">Directive 2006/43/EC</ref> and that, where applicable, the audit committee, or a dedicated committee, reviews and monitors the independence of the independent assurance services provider in accordance with point (e) of <ref href="/akn/eu/act/directive/2006/43/!main#art_39__para_6">Article 39(6) of Directive 2006/43/EC</ref>.</p></content>
+          <content><p>Member States shall ensure that, where an independent assurance services provider expresses the opinion referred to in point (aa) of the second subparagraph of paragraph 1 of this Article, that opinion is prepared in accordance with Articles 26a, 27a and 28a of <ref href="/akn/eu/act/directive/2006/43/!main">Directive 2006/43/EC</ref> and that, where applicable, the audit committee, or a dedicated committee, reviews and monitors the independence of the independent assurance services provider in accordance with point (e) of <ref href="/akn/eu/act/directive/2006/43/!main~art_39__para_6">Article 39(6) of Directive 2006/43/EC</ref>.</p></content>
         </subparagraph>
         <subparagraph eId="art_34__para_4__subpara_3">
           <content><p>Member States shall ensure that independent assurance services providers accredited before 1 January 2024 for the assurance of sustainability reporting, in accordance with <ref href="/akn/eu/act/regulation/2008/765/!main">Regulation (EC) No 765/2008</ref>, are not subject to the training and examination requirements referred to in point (a) of the first subparagraph of this paragraph.</p></content>
@@ -2603,38 +2603,7 @@
     <article eId="art_35">
       <num>Article 35</num>
       <paragraph eId="art_35__para_1">
-        <intro><p><ref href="/akn/eu/act/directive/2006/43/!main#art_28">Article 28 of Directive 2006/43/EC</ref> is replaced by the following:</p></intro>
-        <point eId="art_35__para_1__point_a">
-          <num>(a)</num>
-          <content><p>an introduction which shall, as a minimum, identify the financial statements that are the subject of the statutory audit, together with the financial reporting framework that has been applied in their preparation;</p></content>
-        </point>
-        <point eId="art_35__para_1__point_b">
-          <num>(b)</num>
-          <content><p>a description of the scope of the statutory audit which shall, as a minimum, identify the auditing standards in accordance with which the statutory audit was conducted;</p></content>
-        </point>
-        <point eId="art_35__para_1__point_c">
-          <num>(c)</num>
-          <content><p>an audit opinion, which shall be either unqualified, qualified or an adverse opinion and shall state clearly the opinion of the statutory auditor as to:</p></content>
-        </point>
-        <point eId="art_35__para_1__point_i">
-          <num>(i)</num>
-          <content><p>whether the annual financial statements give a true and fair view in accordance with the relevant financial reporting framework, and,</p></content>
-        </point>
-        <point eId="art_35__para_1__point_ii">
-          <num>(ii)</num>
-          <content><p>where appropriate, whether the annual financial statements comply with statutory requirements.</p></content>
-        </point>
-        <subparagraph eId="art_35__para_1__subpara_4">
-          <content><p>If the statutory auditor is unable to express an audit opinion, the report shall contain a disclaimer of opinion;</p></content>
-        </subparagraph>
-        <point eId="art_35__para_1__point_d">
-          <num>(d)</num>
-          <content><p>a reference to any matters to which the statutory auditor draws attention by way of emphasis without qualifying the audit opinion;</p></content>
-        </point>
-        <point eId="art_35__para_1__point_e">
-          <num>(e)</num>
-          <content><p>the opinion and statement referred to in the second subparagraph of <ref href="#art_34__para_1">Article 34(1) of Directive 2013/34/EU</ref> of the European Parliament and of the Council of 26 June 2013 on the annual financial statements, consolidated financial statements and related reports of certain types of undertakings, amending <ref href="/akn/eu/act/directive/2006/43/!main">Directive 2006/43/EC</ref> of the European Parliament and of the Council and repealing Council Directives 78/660/EEC and 83/349/EEC.</p></content>
-        </point>
+        <content><p><ref href="/akn/eu/act/directive/2006/43/!main~art_28">Article 28 of Directive 2006/43/EC</ref> is replaced by the following:</p></content>
       </paragraph>
       <paragraph eId="art_35__para_2">
         <content><p>'<ref href="#art_28">Article 28</ref></p></content>
@@ -2642,6 +2611,37 @@
       <paragraph eId="art_35__para_3">
         <content><p>Audit reporting</p></content>
       </paragraph>
+      <point eId="art_35__para_1__point_a">
+        <num>(a)</num>
+        <content><p>an introduction which shall, as a minimum, identify the financial statements that are the subject of the statutory audit, together with the financial reporting framework that has been applied in their preparation;</p></content>
+      </point>
+      <point eId="art_35__para_1__point_b">
+        <num>(b)</num>
+        <content><p>a description of the scope of the statutory audit which shall, as a minimum, identify the auditing standards in accordance with which the statutory audit was conducted;</p></content>
+      </point>
+      <point eId="art_35__para_1__point_c">
+        <num>(c)</num>
+        <content><p>an audit opinion, which shall be either unqualified, qualified or an adverse opinion and shall state clearly the opinion of the statutory auditor as to:</p></content>
+      </point>
+      <point eId="art_35__para_1__point_i">
+        <num>(i)</num>
+        <content><p>whether the annual financial statements give a true and fair view in accordance with the relevant financial reporting framework, and,</p></content>
+      </point>
+      <point eId="art_35__para_1__point_ii">
+        <num>(ii)</num>
+        <content><p>where appropriate, whether the annual financial statements comply with statutory requirements.</p></content>
+      </point>
+      <subparagraph eId="art_35__para_1__subpara_4">
+        <content><p>If the statutory auditor is unable to express an audit opinion, the report shall contain a disclaimer of opinion;</p></content>
+      </subparagraph>
+      <point eId="art_35__para_1__point_d">
+        <num>(d)</num>
+        <content><p>a reference to any matters to which the statutory auditor draws attention by way of emphasis without qualifying the audit opinion;</p></content>
+      </point>
+      <point eId="art_35__para_1__point_e">
+        <num>(e)</num>
+        <content><p>the opinion and statement referred to in the second subparagraph of <ref href="#art_34__para_1">Article 34(1) of Directive 2013/34/EU</ref> of the European Parliament and of the Council of 26 June 2013 on the annual financial statements, consolidated financial statements and related reports of certain types of undertakings, amending <ref href="/akn/eu/act/directive/2006/43/!main">Directive 2006/43/EC</ref> of the European Parliament and of the Council and repealing Council Directives 78/660/EEC and 83/349/EEC.</p></content>
+      </point>
     </article>
     <article eId="art_36">
       <num>Article 36</num>
@@ -2853,7 +2853,7 @@
         <num>2.</num>
         <intro><p>Member States shall require that the sustainability report communicated by the subsidiary undertaking or branch as referred to in paragraph 1 is drawn up in accordance with the standards adopted pursuant to <ref href="#art_40b">Article 40b</ref>.</p></intro>
         <subparagraph eId="art_40a__para_2__subpara_7">
-          <content><p>By way of derogation from the first subparagraph of this paragraph, the sustainability report referred to in paragraph 1 of this Article may be drawn up in accordance with the sustainability reporting standards adopted pursuant to <ref href="#art_29b">Article 29b</ref> or in a manner equivalent to those sustainability reporting standards, as determined in accordance with an implementing act on the equivalence of sustainability reporting standards adopted pursuant to the third subparagraph of <ref href="/akn/eu/act/directive/2004/109/!main#art_23__para_4">Article 23(4) of Directive 2004/109/EC</ref>.</p></content>
+          <content><p>By way of derogation from the first subparagraph of this paragraph, the sustainability report referred to in paragraph 1 of this Article may be drawn up in accordance with the sustainability reporting standards adopted pursuant to <ref href="#art_29b">Article 29b</ref> or in a manner equivalent to those sustainability reporting standards, as determined in accordance with an implementing act on the equivalence of sustainability reporting standards adopted pursuant to the third subparagraph of <ref href="/akn/eu/act/directive/2004/109/!main~art_23__para_4">Article 23(4) of Directive 2004/109/EC</ref>.</p></content>
         </subparagraph>
         <subparagraph eId="art_40a__para_2__subpara_8">
           <content><p>Where the information required to draw up the sustainability report referred to in the first subparagraph of this paragraph is not available, the subsidiary undertaking or branch referred to in paragraph 1 shall request the third-country undertaking to provide them with all information necessary to enable them to meet their obligations.</p></content>
@@ -2900,7 +2900,7 @@
       </paragraph>
       <paragraph eId="art_40d__para_2">
         <num>2.</num>
-        <content><p>Where the sustainability report together with the assurance opinion and, where applicable, with the statement published in accordance with paragraph 1 of this Article, are not made accessible, free of charge, to the public on the website of the register referred to in <ref href="/akn/eu/act/directive/2017/1132/!main#art_16">Article 16 of Directive (EU) 2017/1132</ref>, Member States shall ensure that the sustainability report together with the assurance opinion and, where applicable, with the statement published by the undertakings in accordance with paragraph 1 of this Article, are made accessible to the public in at least one of the official languages of the Union, free of charge, no later than 12 months after the balance sheet date of the financial year for which the report is drawn up, on the website of the subsidiary undertaking or the branch as referred to in <ref href="#art_40a">Article 40a</ref>(1) of this Directive.</p></content>
+        <content><p>Where the sustainability report together with the assurance opinion and, where applicable, with the statement published in accordance with paragraph 1 of this Article, are not made accessible, free of charge, to the public on the website of the register referred to in <ref href="/akn/eu/act/directive/2017/1132/!main~art_16">Article 16 of Directive (EU) 2017/1132</ref>, Member States shall ensure that the sustainability report together with the assurance opinion and, where applicable, with the statement published by the undertakings in accordance with paragraph 1 of this Article, are made accessible to the public in at least one of the official languages of the Union, free of charge, no later than 12 months after the balance sheet date of the financial year for which the report is drawn up, on the website of the subsidiary undertaking or the branch as referred to in <ref href="#art_40a">Article 40a</ref>(1) of this Directive.</p></content>
       </paragraph>
     </article>
     <article eId="art_40">
@@ -3208,7 +3208,7 @@
       </paragraph>
       <paragraph eId="art_48b__para_3">
         <num>3.</num>
-        <content><p>Member States shall provide that the rule set out in paragraph 1 of this Article does not apply to standalone undertakings and ultimate parent undertakings where such undertakings or their affiliated undertakings disclose a report, in accordance with <ref href="/akn/eu/act/directive/2013/36/!main#art_89">Article 89 of Directive 2013/36/EU</ref> of the European Parliament and of the Council, that encompasses information on all of their activities and, in the case of ultimate parent undertakings, on all the activities of all the affiliated undertakings included in the consolidated financial statements.</p></content>
+        <content><p>Member States shall provide that the rule set out in paragraph 1 of this Article does not apply to standalone undertakings and ultimate parent undertakings where such undertakings or their affiliated undertakings disclose a report, in accordance with <ref href="/akn/eu/act/directive/2013/36/!main~art_89">Article 89 of Directive 2013/36/EU</ref> of the European Parliament and of the Council, that encompasses information on all of their activities and, in the case of ultimate parent undertakings, on all the activities of all the affiliated undertakings included in the consolidated financial statements.</p></content>
       </paragraph>
       <paragraph eId="art_48b__para_4">
         <num>4.</num>
@@ -3405,7 +3405,7 @@
       <num>Article 48d</num>
       <paragraph eId="art_48d__para_1">
         <num>1.</num>
-        <content><p>The report on income tax information and the statement mentioned in <ref href="#art_48b">Article 48b</ref> of this Directive shall be published within 12 months of the balance sheet date of the financial year for which the report is drawn up as provided for by each Member State in accordance with Articles 14 to 28 of <ref href="/akn/eu/act/directive/2017/1132/!main">Directive (EU) 2017/1132</ref> of the European Parliament and of the Council and, where relevant, in accordance with <ref href="/akn/eu/act/directive/2017/1132/!main#art_36">Article 36 of Directive (EU) 2017/1132</ref>.</p></content>
+        <content><p>The report on income tax information and the statement mentioned in <ref href="#art_48b">Article 48b</ref> of this Directive shall be published within 12 months of the balance sheet date of the financial year for which the report is drawn up as provided for by each Member State in accordance with Articles 14 to 28 of <ref href="/akn/eu/act/directive/2017/1132/!main">Directive (EU) 2017/1132</ref> of the European Parliament and of the Council and, where relevant, in accordance with <ref href="/akn/eu/act/directive/2017/1132/!main~art_36">Article 36 of Directive (EU) 2017/1132</ref>.</p></content>
       </paragraph>
       <paragraph eId="art_48d__para_2">
         <num>2.</num>
@@ -3425,7 +3425,7 @@
       </paragraph>
       <paragraph eId="art_48d__para_3">
         <num>3.</num>
-        <content><p>Member States may exempt undertakings from applying the rules set out in paragraph 2 of this Article where the report on income tax information published in accordance with paragraph 1 of this Article is simultaneously made accessible to the public in an electronic reporting format which is machine-readable, on the website of the register referred to in <ref href="/akn/eu/act/directive/2017/1132/!main#art_16">Article 16 of Directive (EU) 2017/1132</ref>, and free of charge to any third party located within the Union. The website of the undertakings and branches, as referred to in paragraph 2 of this Article, shall contain information on that exemption and a reference to the website of the relevant register.</p></content>
+        <content><p>Member States may exempt undertakings from applying the rules set out in paragraph 2 of this Article where the report on income tax information published in accordance with paragraph 1 of this Article is simultaneously made accessible to the public in an electronic reporting format which is machine-readable, on the website of the register referred to in <ref href="/akn/eu/act/directive/2017/1132/!main~art_16">Article 16 of Directive (EU) 2017/1132</ref>, and free of charge to any third party located within the Union. The website of the undertakings and branches, as referred to in paragraph 2 of this Article, shall contain information on that exemption and a reference to the website of the relevant register.</p></content>
       </paragraph>
       <paragraph eId="art_48d__para_4">
         <num>4.</num>
@@ -3440,7 +3440,7 @@
       </paragraph>
       <paragraph eId="art_48e__para_2">
         <num>2.</num>
-        <content><p>Member States shall provide that the members of the administrative, management and supervisory bodies of the subsidiary undertakings referred to in <ref href="#art_48b">Article 48b</ref>(4) of this Directive and the person or persons designated to carry out the disclosure formalities provided for in <ref href="/akn/eu/act/directive/2017/1132/!main#art_41">Article 41 of Directive (EU) 2017/1132</ref> for the branches referred to in <ref href="#art_48b">Article 48b</ref>(5) of this Directive, acting within the competences assigned to them by national law, have collective responsibility for ensuring, to the best of their knowledge and ability, that the report on income tax information is drawn up in a manner that is consistent with or in accordance with, as relevant, Articles 48b and 48c, and that it is published and made accessible in accordance with <ref href="#art_48d">Article 48d</ref>.</p></content>
+        <content><p>Member States shall provide that the members of the administrative, management and supervisory bodies of the subsidiary undertakings referred to in <ref href="#art_48b">Article 48b</ref>(4) of this Directive and the person or persons designated to carry out the disclosure formalities provided for in <ref href="/akn/eu/act/directive/2017/1132/!main~art_41">Article 41 of Directive (EU) 2017/1132</ref> for the branches referred to in <ref href="#art_48b">Article 48b</ref>(5) of this Directive, acting within the competences assigned to them by national law, have collective responsibility for ensuring, to the best of their knowledge and ability, that the report on income tax information is drawn up in a manner that is consistent with or in accordance with, as relevant, Articles 48b and 48c, and that it is published and made accessible in accordance with <ref href="#art_48d">Article 48d</ref>.</p></content>
       </paragraph>
     </article>
     <article eId="art_48f">
@@ -3470,7 +3470,7 @@
         <num>1.</num>
         <intro><p>Until 6 January 2030, Member States shall permit a Union subsidiary undertaking which is subject to <ref href="#art_19a">Article 19a</ref> or 29a and whose parent undertaking is not governed by the law of a Member State to prepare consolidated sustainability reporting, in accordance with the requirements of <ref href="#art_29a">Article 29a</ref>, that includes all Union subsidiary undertakings of such parent undertaking that are subject to <ref href="#art_19a">Article 19a</ref> or 29a.</p></intro>
         <subparagraph eId="art_48i__para_1__subpara_1">
-          <content><p>Until 6 January 2030, Member States shall permit the consolidated sustainability reporting referred to in the first subparagraph of this paragraph to include the disclosures laid down in <ref href="/akn/eu/act/regulation/2020/852/!main#art_8">Article 8 of Regulation (EU) 2020/852</ref>, covering the activities carried out by all Union subsidiary undertakings of the parent undertaking referred to in the first subparagraph of this paragraph that are subject to <ref href="#art_19a">Article 19a</ref> or 29a of this Directive.</p></content>
+          <content><p>Until 6 January 2030, Member States shall permit the consolidated sustainability reporting referred to in the first subparagraph of this paragraph to include the disclosures laid down in <ref href="/akn/eu/act/regulation/2020/852/!main~art_8">Article 8 of Regulation (EU) 2020/852</ref>, covering the activities carried out by all Union subsidiary undertakings of the parent undertaking referred to in the first subparagraph of this paragraph that are subject to <ref href="#art_19a">Article 19a</ref> or 29a of this Directive.</p></content>
         </subparagraph>
       </paragraph>
       <paragraph eId="art_48i__para_2">
@@ -3552,13 +3552,13 @@
           <content><p>The accompanying documents for the EFRAG technical advice shall be submitted together with that technical advice.</p></content>
         </subparagraph>
         <subparagraph eId="art_49__para_3b__subpara_3">
-          <content><p>The Commission shall consult jointly the Member State Expert Group on Sustainable Finance, referred to in <ref href="/akn/eu/act/regulation/2020/852/!main#art_24">Article 24 of Regulation (EU) 2020/852</ref>, and the Accounting Regulatory Committee, referred to in <ref href="/akn/eu/act/regulation/2002/1606/!main#art_6">Article 6 of Regulation (EC) No 1606/2002</ref>, on the draft delegated acts prior to their adoption as referred to in <ref href="#art_29b">Article 29b</ref> of this Directive.</p></content>
+          <content><p>The Commission shall consult jointly the Member State Expert Group on Sustainable Finance, referred to in <ref href="/akn/eu/act/regulation/2020/852/!main~art_24">Article 24 of Regulation (EU) 2020/852</ref>, and the Accounting Regulatory Committee, referred to in <ref href="/akn/eu/act/regulation/2002/1606/!main~art_6">Article 6 of Regulation (EC) No 1606/2002</ref>, on the draft delegated acts prior to their adoption as referred to in <ref href="#art_29b">Article 29b</ref> of this Directive.</p></content>
         </subparagraph>
         <subparagraph eId="art_49__para_3b__subpara_4">
           <content><p>The Commission shall request the opinion of the European Securities and Markets Authority (ESMA), the European Banking Authority (EBA) and the European Insurance and Occupational Pensions Authority (EIOPA) on the technical advice provided by EFRAG, in particular with regard to its consistency with <ref href="/akn/eu/act/regulation/2019/2088/!main">Regulation (EU) 2019/2088</ref> and the delegated acts adopted pursuant to that Regulation. ESMA, EBA and EIOPA shall provide their opinions within two months of the date of receipt of the request from the Commission.</p></content>
         </subparagraph>
         <subparagraph eId="art_49__para_3b__subpara_5">
-          <content><p>The Commission shall also consult the European Environment Agency, the European Union Agency for Fundamental Rights, the European Central Bank, the Committee of European Auditing Oversight Bodies and the Platform on Sustainable Finance established pursuant to <ref href="/akn/eu/act/regulation/2020/852/!main#art_20">Article 20 of Regulation (EU) 2020/852</ref> on the technical advice provided by EFRAG prior to the adoption of delegated acts referred to in <ref href="#art_29b">Article 29b</ref> of this Directive. If any of those bodies decide to submit an opinion, they shall do so within two months of the date of being consulted by the Commission.</p></content>
+          <content><p>The Commission shall also consult the European Environment Agency, the European Union Agency for Fundamental Rights, the European Central Bank, the Committee of European Auditing Oversight Bodies and the Platform on Sustainable Finance established pursuant to <ref href="/akn/eu/act/regulation/2020/852/!main~art_20">Article 20 of Regulation (EU) 2020/852</ref> on the technical advice provided by EFRAG prior to the adoption of delegated acts referred to in <ref href="#art_29b">Article 29b</ref> of this Directive. If any of those bodies decide to submit an opinion, they shall do so within two months of the date of being consulted by the Commission.</p></content>
         </subparagraph>
       </paragraph>
       <paragraph eId="art_49__para_4">
@@ -3578,7 +3578,7 @@
       </paragraph>
       <paragraph eId="art_50__para_2">
         <num>2.</num>
-        <content><p>Where reference is made to this paragraph, <ref href="/akn/eu/act/regulation/2011/182/!main#art_5">Article 5 of Regulation (EU) No 182/2011</ref> shall apply.</p></content>
+        <content><p>Where reference is made to this paragraph, <ref href="/akn/eu/act/regulation/2011/182/!main~art_5">Article 5 of Regulation (EU) No 182/2011</ref> shall apply.</p></content>
       </paragraph>
     </article>
     <article eId="art_51">

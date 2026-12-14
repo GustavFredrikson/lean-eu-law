@@ -207,18 +207,18 @@
         </point>
         <point eId="art_2__para_1__point_n">
           <num>(n)</num>
-          <content><p>transmission system operators as defined in <ref class="repealed-target" href="/akn/eu/act/directive/2009/72/!main#art_2__para_4" title="cited act repealed by electricity-directive on 2021-01-01" lel:fault="5e24dc8a864c" lel:context="redirected">Article 2(4) of Directive 2009/72/EC</ref> or <ref class="repealed-target" href="/akn/eu/act/directive/2009/73/!main#art_2__para_4" title="cited act repealed by directive-2024-1788 on 2024-08-04" lel:fault="16082d76fb3c" lel:context="redirected">Article 2(4) of Directive 2009/73/EC</ref> when carrying out their tasks under those Directives, under <ref class="repealed-target" href="/akn/eu/act/regulation/2009/714/!main" title="cited act repealed by regulation-2019-943 on 2024-07-16" lel:fault="282f155c225d" lel:context="redirected">Regulation (EC) No 714/2009</ref>, under <ref class="repealed-target" href="/akn/eu/act/regulation/2009/715/!main" title="cited act repealed by regulation-2024-1789 on 2024-08-04" lel:fault="6792afd3bd42" lel:context="live">Regulation (EC) No 715/2009</ref> or under network codes or guidelines adopted pursuant to those Regulations, any persons acting as service providers on their behalf to carry out their task under those legislative acts or under network codes or guidelines adopted pursuant to those Regulations, and any operator or administrator of an energy balancing mechanism, pipeline network or system to keep in balance the supplies and uses of energy when carrying out such tasks.</p></content>
+          <content><p>transmission system operators as defined in <ref class="repealed-target" href="/akn/eu/act/directive/2009/72/!main~art_2__para_4" title="cited act repealed by electricity-directive on 2021-01-01" lel:fault="5e24dc8a864c" lel:context="redirected">Article 2(4) of Directive 2009/72/EC</ref> or <ref class="repealed-target" href="/akn/eu/act/directive/2009/73/!main~art_2__para_4" title="cited act repealed by directive-2024-1788 on 2024-08-04" lel:fault="16082d76fb3c" lel:context="redirected">Article 2(4) of Directive 2009/73/EC</ref> when carrying out their tasks under those Directives, under <ref class="repealed-target" href="/akn/eu/act/regulation/2009/714/!main" title="cited act repealed by regulation-2019-943 on 2024-07-16" lel:fault="282f155c225d" lel:context="redirected">Regulation (EC) No 714/2009</ref>, under <ref class="repealed-target" href="/akn/eu/act/regulation/2009/715/!main" title="cited act repealed by regulation-2024-1789 on 2024-08-04" lel:fault="6792afd3bd42" lel:context="live">Regulation (EC) No 715/2009</ref> or under network codes or guidelines adopted pursuant to those Regulations, any persons acting as service providers on their behalf to carry out their task under those legislative acts or under network codes or guidelines adopted pursuant to those Regulations, and any operator or administrator of an energy balancing mechanism, pipeline network or system to keep in balance the supplies and uses of energy when carrying out such tasks.</p></content>
         </point>
         <subparagraph eId="art_2__para_1__subpara_3">
           <content><p>That exemption shall apply to persons engaged in the activities set out in this point only where they perform investment activities or provide investment services relating to commodity derivatives in order to carry out those activities. That exemption shall not apply with regard to the operation of a secondary market, including a platform for secondary trading in financial transmission rights;</p></content>
         </subparagraph>
         <point eId="art_2__para_1__point_o">
           <num>(o)</num>
-          <content><p>CSDs except as provided for in <ref href="/akn/eu/act/regulation/2014/909/!main#art_73">Article 73 of Regulation (EU) No 909/2014</ref> of the European Parliament and of the Council;</p></content>
+          <content><p>CSDs except as provided for in <ref href="/akn/eu/act/regulation/2014/909/!main~art_73">Article 73 of Regulation (EU) No 909/2014</ref> of the European Parliament and of the Council;</p></content>
         </point>
         <point eId="art_2__para_1__point_p">
           <num>(p)</num>
-          <content><p>crowdfunding service providers as defined in point (e) of <ref href="/akn/eu/act/regulation/2020/1503/!main#art_2__para_1">Article 2(1) of Regulation (EU) 2020/1503</ref> of the European Parliament and of the Council.</p></content>
+          <content><p>crowdfunding service providers as defined in point (e) of <ref href="/akn/eu/act/regulation/2020/1503/!main~art_2__para_1">Article 2(1) of Regulation (EU) 2020/1503</ref> of the European Parliament and of the Council.</p></content>
         </point>
       </paragraph>
       <paragraph eId="art_2__para_2">
@@ -294,11 +294,11 @@
         </point>
         <point eId="art_3__para_1__point_d">
           <num>(d)</num>
-          <content><p>provide investment services exclusively in commodities, emission allowances and/or derivatives thereof for the sole purpose of hedging the commercial risks of their clients, where those clients are exclusively local electricity undertakings as defined in <ref class="repealed-target" href="/akn/eu/act/directive/2009/72/!main#art_2__para_35" title="cited act repealed by electricity-directive on 2021-01-01" lel:fault="e2b7d61b8ca3" lel:context="redirected">Article 2(35) of Directive 2009/72/EC</ref> and/or natural gas undertakings as defined in <ref class="repealed-target" href="/akn/eu/act/directive/2009/73/!main#art_2__para_1" title="cited act repealed by directive-2024-1788 on 2024-08-04" lel:fault="b7ce50034aaa" lel:context="redirected">Article 2(1) of Directive 2009/73/EC</ref>, and provided that those clients jointly hold 100 % of the capital or of the voting rights of those persons, exercise joint control and are exempt under point (j) of <ref href="#art_2">Article 2</ref>(1) of this Directive if they carry out those investment services themselves; or</p></content>
+          <content><p>provide investment services exclusively in commodities, emission allowances and/or derivatives thereof for the sole purpose of hedging the commercial risks of their clients, where those clients are exclusively local electricity undertakings as defined in <ref class="repealed-target" href="/akn/eu/act/directive/2009/72/!main~art_2__para_35" title="cited act repealed by electricity-directive on 2021-01-01" lel:fault="e2b7d61b8ca3" lel:context="redirected">Article 2(35) of Directive 2009/72/EC</ref> and/or natural gas undertakings as defined in <ref class="repealed-target" href="/akn/eu/act/directive/2009/73/!main~art_2__para_1" title="cited act repealed by directive-2024-1788 on 2024-08-04" lel:fault="b7ce50034aaa" lel:context="redirected">Article 2(1) of Directive 2009/73/EC</ref>, and provided that those clients jointly hold 100 % of the capital or of the voting rights of those persons, exercise joint control and are exempt under point (j) of <ref href="#art_2">Article 2</ref>(1) of this Directive if they carry out those investment services themselves; or</p></content>
         </point>
         <point eId="art_3__para_1__point_e">
           <num>(e)</num>
-          <content><p>provide investment services exclusively in emission allowances and/or derivatives thereof for the sole purpose of hedging the commercial risks of their clients, where those clients are exclusively operators as defined in point (f) of <ref href="/akn/eu/act/directive/2003/87/!main#art_3">Article 3 of Directive 2003/87/EC</ref>, and provided that those clients jointly hold 100 % of the capital or voting rights of those persons, exercise joint control and are exempt under point (j) of <ref href="#art_2">Article 2</ref>(1) of this Directive if they carry out those investment services themselves.</p></content>
+          <content><p>provide investment services exclusively in emission allowances and/or derivatives thereof for the sole purpose of hedging the commercial risks of their clients, where those clients are exclusively operators as defined in point (f) of <ref href="/akn/eu/act/directive/2003/87/!main~art_3">Article 3 of Directive 2003/87/EC</ref>, and provided that those clients jointly hold 100 % of the capital or voting rights of those persons, exercise joint control and are exempt under point (j) of <ref href="#art_2">Article 2</ref>(1) of this Directive if they carry out those investment services themselves.</p></content>
         </point>
       </paragraph>
       <paragraph eId="art_3__para_2">
@@ -476,11 +476,11 @@
         </point>
         <point eId="art_4__para_1__point_27">
           <num>(27)</num>
-          <content><p>'credit institution' means a credit institution as defined in point (1) of <ref href="/akn/eu/act/regulation/2013/575/!main#art_4__para_1">Article 4(1) of Regulation (EU) No 575/2013</ref>;</p></content>
+          <content><p>'credit institution' means a credit institution as defined in point (1) of <ref href="/akn/eu/act/regulation/2013/575/!main~art_4__para_1">Article 4(1) of Regulation (EU) No 575/2013</ref>;</p></content>
         </point>
         <point eId="art_4__para_1__point_28">
           <num>(28)</num>
-          <content><p>'UCITS management company' means a management company as defined in point (b) of <ref href="/akn/eu/act/directive/2009/65/!main#art_2__para_1">Article 2(1) of Directive 2009/65/EC</ref> of the European Parliament and of the Council;</p></content>
+          <content><p>'UCITS management company' means a management company as defined in point (b) of <ref href="/akn/eu/act/directive/2009/65/!main~art_2__para_1">Article 2(1) of Directive 2009/65/EC</ref> of the European Parliament and of the Council;</p></content>
         </point>
         <point eId="art_4__para_1__point_29">
           <num>(29)</num>
@@ -504,7 +504,7 @@
         </point>
         <point eId="art_4__para_1__point_34">
           <num>(34)</num>
-          <content><p>'group' means a group as defined in <ref class="unresolved-noSub" href="/akn/eu/act/directive/2013/34/!main#art_2__para_11">Article 2(11) of Directive 2013/34/EU</ref>;</p></content>
+          <content><p>'group' means a group as defined in <ref class="unresolved-noSub" href="/akn/eu/act/directive/2013/34/!main~art_2__para_11">Article 2(11) of Directive 2013/34/EU</ref>;</p></content>
         </point>
         <point eId="art_4__para_1__point_35">
           <num>(35)</num>
@@ -512,14 +512,14 @@
         </point>
         <point eId="art_4__para_1__point_36">
           <num>(36)</num>
-          <content><p>'management body' means the body or bodies of an investment firm, a market operator, or a data reporting services provider as defined in point (36a) of <ref href="/akn/eu/act/regulation/2014/600/!main#art_2__para_1">Article 2(1) of Regulation (EU) No 600/2014</ref>, which are appointed in accordance with national law, which are empowered to set the entity's strategy, objectives and overall direction, and which oversee and monitor management decision-making and include persons who effectively direct the business of the entity.</p></content>
+          <content><p>'management body' means the body or bodies of an investment firm, a market operator, or a data reporting services provider as defined in point (36a) of <ref href="/akn/eu/act/regulation/2014/600/!main~art_2__para_1">Article 2(1) of Regulation (EU) No 600/2014</ref>, which are appointed in accordance with national law, which are empowered to set the entity's strategy, objectives and overall direction, and which oversee and monitor management decision-making and include persons who effectively direct the business of the entity.</p></content>
         </point>
         <subparagraph eId="art_4__para_1__subpara_4">
           <content><p>Where this Directive refers to the management body and, pursuant to national law, the managerial and supervisory functions of the management body are assigned to different bodies or different members within one body, the Member State shall identify the bodies or members of the management body responsible in accordance with its national law, unless otherwise specified by this Directive;</p></content>
         </subparagraph>
         <point eId="art_4__para_1__point_37">
           <num>(37)</num>
-          <content><p>'senior management' means natural persons who exercise executive functions within an investment firm, a market operator, or a data reporting services provider as defined in point (36a) of <ref href="/akn/eu/act/regulation/2014/600/!main#art_2__para_1">Article 2(1) of Regulation (EU) No 600/2014</ref>, and who are responsible and accountable to the management body for the day-to-day management of the entity, including for the implementation of the policies concerning the distribution of services and products to clients by the firm and its personnel;</p></content>
+          <content><p>'senior management' means natural persons who exercise executive functions within an investment firm, a market operator, or a data reporting services provider as defined in point (36a) of <ref href="/akn/eu/act/regulation/2014/600/!main~art_2__para_1">Article 2(1) of Regulation (EU) No 600/2014</ref>, and who are responsible and accountable to the management body for the day-to-day management of the entity, including for the implementation of the policies concerning the distribution of services and products to clients by the firm and its personnel;</p></content>
         </point>
         <point eId="art_4__para_1__point_38">
           <num>(38)</num>
@@ -543,7 +543,7 @@
         </point>
         <point eId="art_4__para_1__point_43">
           <num>(43)</num>
-          <content><p>'structured deposit' means a deposit as defined in point (3) of <ref href="/akn/eu/act/directive/2014/49/!main#art_2__para_1">Article 2(1) of Directive 2014/49/EU</ref> of the European Parliament and of the Council, which is fully repayable at maturity on terms under which interest or a premium will be paid or is at risk, according to a formula involving factors such as:</p></content>
+          <content><p>'structured deposit' means a deposit as defined in point (3) of <ref href="/akn/eu/act/directive/2014/49/!main~art_2__para_1">Article 2(1) of Directive 2014/49/EU</ref> of the European Parliament and of the Council, which is fully repayable at maturity on terms under which interest or a premium will be paid or is at risk, according to a formula involving factors such as:</p></content>
         </point>
         <point eId="art_4__para_1__point_44">
           <num>(44)</num>
@@ -563,23 +563,23 @@
         </point>
         <point eId="art_4__para_1__point_47">
           <num>(47)</num>
-          <content><p>'certificates' means certificates as defined in <ref href="/akn/eu/act/regulation/2014/600/!main#art_2__para_1__point_27">Article 2(1)(27) of Regulation (EU) No 600/2014</ref>;</p></content>
+          <content><p>'certificates' means certificates as defined in <ref href="/akn/eu/act/regulation/2014/600/!main~art_2__para_1__point_27">Article 2(1)(27) of Regulation (EU) No 600/2014</ref>;</p></content>
         </point>
         <point eId="art_4__para_1__point_48">
           <num>(48)</num>
-          <content><p>'structured finance products' means structured finance products as defined in <ref href="/akn/eu/act/regulation/2014/600/!main#art_2__para_1__point_28">Article 2(1)(28) of Regulation (EU) No 600/2014</ref>;</p></content>
+          <content><p>'structured finance products' means structured finance products as defined in <ref href="/akn/eu/act/regulation/2014/600/!main~art_2__para_1__point_28">Article 2(1)(28) of Regulation (EU) No 600/2014</ref>;</p></content>
         </point>
         <point eId="art_4__para_1__point_49">
           <num>(49)</num>
-          <content><p>'derivatives' means derivatives as defined in <ref href="/akn/eu/act/regulation/2014/600/!main#art_2__para_1__point_29">Article 2(1)(29) of Regulation (EU) No 600/2014</ref>;</p></content>
+          <content><p>'derivatives' means derivatives as defined in <ref href="/akn/eu/act/regulation/2014/600/!main~art_2__para_1__point_29">Article 2(1)(29) of Regulation (EU) No 600/2014</ref>;</p></content>
         </point>
         <point eId="art_4__para_1__point_50">
           <num>(50)</num>
-          <content><p>'commodity derivatives' means commodity derivatives as defined in <ref href="/akn/eu/act/regulation/2014/600/!main#art_2__para_1__point_30">Article 2(1)(30) of Regulation (EU) No 600/2014</ref>;</p></content>
+          <content><p>'commodity derivatives' means commodity derivatives as defined in <ref href="/akn/eu/act/regulation/2014/600/!main~art_2__para_1__point_30">Article 2(1)(30) of Regulation (EU) No 600/2014</ref>;</p></content>
         </point>
         <point eId="art_4__para_1__point_51">
           <num>(51)</num>
-          <content><p>'CCP' means a CCP as defined in <ref href="/akn/eu/act/regulation/2012/648/!main#art_2__para_1">Article 2(1) of Regulation (EU) No 648/2012</ref>;</p></content>
+          <content><p>'CCP' means a CCP as defined in <ref href="/akn/eu/act/regulation/2012/648/!main~art_2__para_1">Article 2(1) of Regulation (EU) No 648/2012</ref>;</p></content>
         </point>
         <point eId="art_4__para_1__point_55">
           <num>(55)</num>
@@ -607,7 +607,7 @@
         </point>
         <point eId="art_4__para_1__point_58">
           <num>(58)</num>
-          <content><p>'wholesale energy product' means wholesale energy products as defined in point (4) of <ref href="/akn/eu/act/regulation/2011/1227/!main#art_2">Article 2 of Regulation (EU) No 1227/2011</ref>;</p></content>
+          <content><p>'wholesale energy product' means wholesale energy products as defined in point (4) of <ref href="/akn/eu/act/regulation/2011/1227/!main~art_2">Article 2 of Regulation (EU) No 1227/2011</ref>;</p></content>
         </point>
         <point eId="art_4__para_1__point_59">
           <num>(59)</num>
@@ -643,7 +643,7 @@
         </point>
         <point eId="art_4__para_1__point_64">
           <num>(64)</num>
-          <content><p>'central securities depository' or 'CSD' means a central securities depository as defined in point (1) of <ref href="/akn/eu/act/regulation/2014/909/!main#art_2__para_1">Article 2(1) of Regulation (EU) No 909/2014</ref>;</p></content>
+          <content><p>'central securities depository' or 'CSD' means a central securities depository as defined in point (1) of <ref href="/akn/eu/act/regulation/2014/909/!main~art_2__para_1">Article 2(1) of Regulation (EU) No 909/2014</ref>;</p></content>
         </point>
         <point eId="art_4__para_1__point_65">
           <num>(65)</num>
@@ -746,7 +746,7 @@
           <content><p>ESMA shall submit those draft implementing technical standards to the Commission by 3 January 2016.</p></content>
         </subparagraph>
         <subparagraph eId="art_7__para_5__subpara_4">
-          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main#art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main~art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
       </paragraph>
     </article>
@@ -783,23 +783,23 @@
       <num>Article 9</num>
       <paragraph eId="art_9__para_1">
         <num>1.</num>
-        <intro><p>Competent authorities granting the authorisation in accordance with <ref href="#art_5">Article 5</ref> shall ensure that investment firms and their management bodies comply with <ref href="#art_88">Article 88</ref> and <ref href="/akn/eu/act/directive/2013/36/!main#art_91">Article 91 of Directive 2013/36/EU</ref>.</p></intro>
+        <intro><p>Competent authorities granting the authorisation in accordance with <ref href="#art_5">Article 5</ref> shall ensure that investment firms and their management bodies comply with <ref href="#art_88">Article 88</ref> and <ref href="/akn/eu/act/directive/2013/36/!main~art_91">Article 91 of Directive 2013/36/EU</ref>.</p></intro>
         <subparagraph eId="art_9__para_1__subpara_1">
-          <content><p>ESMA and EBA shall adopt, jointly, guidelines on the elements listed in <ref href="/akn/eu/act/directive/2013/36/!main#art_91__para_12">Article 91(12) of Directive 2013/36/EU</ref>.</p></content>
+          <content><p>ESMA and EBA shall adopt, jointly, guidelines on the elements listed in <ref href="/akn/eu/act/directive/2013/36/!main~art_91__para_12">Article 91(12) of Directive 2013/36/EU</ref>.</p></content>
         </subparagraph>
       </paragraph>
       <paragraph eId="art_9__para_2">
         <num>2.</num>
-        <intro><p>When granting the authorisation in accordance with <ref href="#art_5">Article 5</ref>, competent authorities may authorise members of the management body to hold one additional non-executive directorship than allowed in accordance with <ref href="/akn/eu/act/directive/2013/36/!main#art_91__para_3">Article 91(3) of Directive 2013/36/EU</ref>. Competent authorities shall regularly inform ESMA of such authorisations.</p></intro>
+        <intro><p>When granting the authorisation in accordance with <ref href="#art_5">Article 5</ref>, competent authorities may authorise members of the management body to hold one additional non-executive directorship than allowed in accordance with <ref href="/akn/eu/act/directive/2013/36/!main~art_91__para_3">Article 91(3) of Directive 2013/36/EU</ref>. Competent authorities shall regularly inform ESMA of such authorisations.</p></intro>
         <subparagraph eId="art_9__para_2__subpara_2">
-          <content><p>EBA and ESMA shall coordinate the collection of information provided for under the first subparagraph of this paragraph and under <ref href="/akn/eu/act/directive/2013/36/!main#art_91__para_6">Article 91(6) of Directive 2013/36/EU</ref> in relation to investment firms.</p></content>
+          <content><p>EBA and ESMA shall coordinate the collection of information provided for under the first subparagraph of this paragraph and under <ref href="/akn/eu/act/directive/2013/36/!main~art_91__para_6">Article 91(6) of Directive 2013/36/EU</ref> in relation to investment firms.</p></content>
         </subparagraph>
       </paragraph>
       <paragraph eId="art_9__para_3">
         <num>3.</num>
         <intro><p>Member States shall ensure that the management body of an investment firm defines, oversees and is accountable for the implementation of the governance arrangements that ensure effective and prudent management of the investment firm including the segregation of duties in the investment firm and the prevention of conflicts of interest, and in a manner that promotes the integrity of the market and the interest of clients.</p></intro>
         <subparagraph eId="art_9__para_3__subpara_3">
-          <content><p>Without prejudice to the requirements established in <ref href="/akn/eu/act/directive/2013/36/!main#art_88__para_1">Article 88(1) of Directive 2013/36/EU</ref>, those arrangements shall also ensure that the management body define, approve and oversee:</p></content>
+          <content><p>Without prejudice to the requirements established in <ref href="/akn/eu/act/directive/2013/36/!main~art_88__para_1">Article 88(1) of Directive 2013/36/EU</ref>, those arrangements shall also ensure that the management body define, approve and oversee:</p></content>
         </subparagraph>
         <point eId="art_9__para_3__point_a">
           <num>(a)</num>
@@ -877,7 +877,7 @@
           <content><p>Member States shall require any natural or legal person who has taken a decision to dispose, directly or indirectly, of a qualifying holding in an investment firm first to notify in writing the competent authorities, indicating the size of the intended holding. Such a person shall likewise notify the competent authorities if he has taken a decision to reduce his qualifying holding so that the proportion of the voting rights or of the capital held would fall below 20 %, 30 % or 50 % or so that the investment firm would cease to be his subsidiary.</p></content>
         </subparagraph>
         <subparagraph eId="art_11__para_1__subpara_2">
-          <content><p>Member States need not apply the 30 % threshold where, in accordance with point (a) of <ref href="/akn/eu/act/directive/2004/109/!main#art_9__para_3">Article 9(3) of Directive 2004/109/EC</ref>, they apply a threshold of one-third.</p></content>
+          <content><p>Member States need not apply the 30 % threshold where, in accordance with point (a) of <ref href="/akn/eu/act/directive/2004/109/!main~art_9__para_3">Article 9(3) of Directive 2004/109/EC</ref>, they apply a threshold of one-third.</p></content>
         </subparagraph>
         <subparagraph eId="art_11__para_1__subpara_3">
           <content><p>In determining whether the criteria for a qualifying holding referred to in <ref href="#art_10">Article 10</ref> and in this Article are fulfilled, Member States shall not take into account voting rights or shares which investment firms or credit institutions may hold as a result of providing the underwriting of financial instruments and/or placing of financial instruments on a firm commitment basis included under point 6 of Section A of Annex I, provided that those rights are, on the one hand, not exercised or otherwise used to intervene in the management of the issuer and, on the other, disposed of within one year of acquisition.</p></content>
@@ -978,7 +978,7 @@
           <content><p>ESMA shall submit those draft implementing technical standards to the Commission by 1 January 2014.</p></content>
         </subparagraph>
         <subparagraph eId="art_12__para_9__subpara_7">
-          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main#art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main~art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
       </paragraph>
     </article>
@@ -1005,7 +1005,7 @@
         </point>
         <point eId="art_13__para_1__point_e">
           <num>(e)</num>
-          <content><p>whether there are reasonable grounds to suspect that, in connection with the proposed acquisition, money laundering or terrorist financing within the meaning of <ref href="/akn/eu/act/directive/2005/60/!main#art_1">Article 1 of Directive 2005/60/EC</ref> is being or has been committed or attempted, or that the proposed acquisition could increase the risk thereof.</p></content>
+          <content><p>whether there are reasonable grounds to suspect that, in connection with the proposed acquisition, money laundering or terrorist financing within the meaning of <ref href="/akn/eu/act/directive/2005/60/!main~art_1">Article 1 of Directive 2005/60/EC</ref> is being or has been committed or attempted, or that the proposed acquisition could increase the risk thereof.</p></content>
         </point>
         <subparagraph eId="art_13__para_1__subpara_1">
           <content><p>The Commission shall be empowered to adopt delegated acts in accordance with <ref href="#art_89">Article 89</ref> which adjust the criteria set out in the first subparagraph of this paragraph.</p></content>
@@ -1040,7 +1040,7 @@
     <article eId="art_15">
       <num>Article 15</num>
       <paragraph eId="art_15__para_1">
-        <content><p>Member States shall ensure that the competent authorities do not grant authorisation unless the investment firm has sufficient initial capital in accordance with the requirements of <ref href="/akn/eu/act/directive/2019/2034/!main#art_9">Article 9 of Directive (EU) 2019/2034</ref> of the European Parliament and of the Council, having regard to the nature of the investment service or activity in question.</p></content>
+        <content><p>Member States shall ensure that the competent authorities do not grant authorisation unless the investment firm has sufficient initial capital in accordance with the requirements of <ref href="/akn/eu/act/directive/2019/2034/!main~art_9">Article 9 of Directive (EU) 2019/2034</ref> of the European Parliament and of the Council, having regard to the nature of the investment service or activity in question.</p></content>
       </paragraph>
     </article>
     <article eId="art_16a">
@@ -1083,7 +1083,7 @@
       </paragraph>
       <paragraph eId="art_16__para_4">
         <num>4.</num>
-        <content><p>An investment firm shall take reasonable steps to ensure continuity and regularity in the performance of investment services and activities. To that end, the investment firm shall employ appropriate and proportionate systems, including information and communication technology ('ICT') systems that are set up and managed in accordance with <ref href="/akn/eu/act/regulation/2022/2554/!main#art_7">Article 7 of Regulation (EU) 2022/2554</ref> of the European Parliament and of the Council, as well as appropriate and proportionate resources and procedures.</p></content>
+        <content><p>An investment firm shall take reasonable steps to ensure continuity and regularity in the performance of investment services and activities. To that end, the investment firm shall employ appropriate and proportionate systems, including information and communication technology ('ICT') systems that are set up and managed in accordance with <ref href="/akn/eu/act/regulation/2022/2554/!main~art_7">Article 7 of Regulation (EU) 2022/2554</ref> of the European Parliament and of the Council, as well as appropriate and proportionate resources and procedures.</p></content>
       </paragraph>
       <paragraph eId="art_16__para_5">
         <num>5.</num>
@@ -1152,7 +1152,7 @@
           <content><p>The Commission shall within two months of the notification referred to in the third subparagraph provide its opinion on the proportionality of and justification for the additional requirements.</p></content>
         </subparagraph>
         <subparagraph eId="art_16__para_11__subpara_20">
-          <content><p>Member States may retain additional requirements provided that they were notified to the Commission in accordance with <ref href="/akn/eu/act/directive/2006/73/!main#art_4">Article 4 of Directive 2006/73/EC</ref> before 2 July 2014 and that the conditions laid down in that Article are met.</p></content>
+          <content><p>Member States may retain additional requirements provided that they were notified to the Commission in accordance with <ref href="/akn/eu/act/directive/2006/73/!main~art_4">Article 4 of Directive 2006/73/EC</ref> before 2 July 2014 and that the conditions laid down in that Article are met.</p></content>
         </subparagraph>
         <subparagraph eId="art_16__para_11__subpara_21">
           <content><p>The Commission shall communicate to Member States and make public on its website the additional requirements imposed in accordance with this paragraph.</p></content>
@@ -1172,7 +1172,7 @@
           <content><p>Such a firm shall also have in place effective systems and risk controls to ensure the trading systems cannot be used for any purpose that is contrary to <ref href="/akn/eu/act/regulation/2014/596/!main">Regulation (EU) No 596/2014</ref> or to the rules of a trading venue to which it is connected.</p></content>
         </subparagraph>
         <subparagraph eId="art_17__para_1__subpara_2">
-          <content><p>The investment firm shall have in place effective business continuity arrangements to deal with any failure of its trading systems, including ICT business continuity policy and plans and ICT response and recovery plans established in accordance with <ref href="/akn/eu/act/regulation/2022/2554/!main#art_11">Article 11 of Regulation (EU) 2022/2554</ref>, and shall ensure its systems are fully tested and properly monitored to ensure that they meet the general requirements laid down in this paragraph and any specific requirements laid down in Chapters II and IV of <ref href="/akn/eu/act/regulation/2022/2554/!main">Regulation (EU) 2022/2554</ref>.</p></content>
+          <content><p>The investment firm shall have in place effective business continuity arrangements to deal with any failure of its trading systems, including ICT business continuity policy and plans and ICT response and recovery plans established in accordance with <ref href="/akn/eu/act/regulation/2022/2554/!main~art_11">Article 11 of Regulation (EU) 2022/2554</ref>, and shall ensure its systems are fully tested and properly monitored to ensure that they meet the general requirements laid down in this paragraph and any specific requirements laid down in Chapters II and IV of <ref href="/akn/eu/act/regulation/2022/2554/!main">Regulation (EU) 2022/2554</ref>.</p></content>
         </subparagraph>
       </paragraph>
       <paragraph eId="art_17__para_2">
@@ -1313,7 +1313,7 @@
           <content><p>ESMA shall submit those draft implementing technical standards to the Commission by 3 January 2016.</p></content>
         </subparagraph>
         <subparagraph eId="art_18__para_11__subpara_3">
-          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main#art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main~art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
       </paragraph>
     </article>
@@ -1362,7 +1362,7 @@
         <num>2.</num>
         <intro><p>Member States shall permit an investment firm or market operator operating an OTF to engage in matched principal trading in bonds, structured finance products, emission allowances and certain derivatives only where the client has consented to the process.</p></intro>
         <subparagraph eId="art_20__para_2__subpara_1">
-          <content><p>An investment firm or market operator operating an OTF shall not use matched principal trading to execute client orders in an OTF in derivatives pertaining to a class of derivatives that has been declared subject to the clearing obligation in accordance with <ref href="/akn/eu/act/regulation/2012/648/!main#art_5">Article 5 of Regulation (EU) No 648/2012</ref>.</p></content>
+          <content><p>An investment firm or market operator operating an OTF shall not use matched principal trading to execute client orders in an OTF in derivatives pertaining to a class of derivatives that has been declared subject to the clearing obligation in accordance with <ref href="/akn/eu/act/regulation/2012/648/!main~art_5">Article 5 of Regulation (EU) No 648/2012</ref>.</p></content>
         </subparagraph>
         <subparagraph eId="art_20__para_2__subpara_2">
           <content><p>An investment firm or market operator operating an OTF shall establish arrangements ensuring compliance with the definition of matched principal trading in point (38) of <ref href="#art_4">Article 4</ref>(1).</p></content>
@@ -1433,7 +1433,7 @@
         <content><p>Member States shall ensure that the competent authorities monitor the activities of investment firms so as to assess compliance with the operating conditions provided for in this Directive. Member States shall ensure that the appropriate measures are in place to enable the competent authorities to obtain the information needed to assess the compliance of investment firms with those obligations.</p></content>
       </paragraph>
       <paragraph eId="art_22__para_2">
-        <content><p>Member States shall ensure that competent authorities, where they are in charge of authorising and supervising the activities of an approved publication arrangement (APA), as defined in point (34) of <ref href="/akn/eu/act/regulation/2014/600/!main#art_2__para_1">Article 2(1) of Regulation (EU) No 600/2014</ref> with a derogation in accordance with <ref href="#art_2">Article 2</ref>(3) of that Regulation, or an approved reporting mechanism (ARM), as defined in point (36) of <ref href="#art_2">Article 2</ref>(1) of that Regulation with a derogation in accordance with <ref href="#art_2">Article 2</ref>(3) of that Regulation, monitor the activities of that APA or ARM so as to assess compliance with the operating conditions provided for in that Regulation. Member States shall ensure that the appropriate measures are in place to enable the competent authorities to obtain the information needed to assess the compliance of APAs and ARMs with those obligations.</p></content>
+        <content><p>Member States shall ensure that competent authorities, where they are in charge of authorising and supervising the activities of an approved publication arrangement (APA), as defined in point (34) of <ref href="/akn/eu/act/regulation/2014/600/!main~art_2__para_1">Article 2(1) of Regulation (EU) No 600/2014</ref> with a derogation in accordance with <ref href="#art_2">Article 2</ref>(3) of that Regulation, or an approved reporting mechanism (ARM), as defined in point (36) of <ref href="#art_2">Article 2</ref>(1) of that Regulation with a derogation in accordance with <ref href="#art_2">Article 2</ref>(3) of that Regulation, monitor the activities of that APA or ARM so as to assess compliance with the operating conditions provided for in that Regulation. Member States shall ensure that the appropriate measures are in place to enable the competent authorities to obtain the information needed to assess the compliance of APAs and ARMs with those obligations.</p></content>
       </paragraph>
     </article>
     <article eId="art_23">
@@ -1500,7 +1500,7 @@
         <num>3c.</num>
         <intro><p>ESMA shall develop draft regulatory technical standards to establish an EU code of conduct for issuer-sponsored research. That code of conduct shall set out standards of independence and objectivity, and specify procedures and measures for the effective identification, prevention and disclosure of conflicts of interest.</p></intro>
         <subparagraph eId="art_24__para_3c__subpara_2">
-          <content><p>In developing the regulatory technical standards on the EU code of conduct for issuer-sponsored research, ESMA shall take into account the content and parameters of codes of conduct for issuer-sponsored research which have been established at national level prior to the date of application of the regulatory technical standards, especially where such codes have been widely endorsed and adhered to. ESMA shall also, where applicable, take into account the relevant obligations and standards on investment recommendations set out in <ref href="/akn/eu/act/regulation/2014/596/!main#art_20">Article 20 of Regulation (EU) No 596/2014</ref>.</p></content>
+          <content><p>In developing the regulatory technical standards on the EU code of conduct for issuer-sponsored research, ESMA shall take into account the content and parameters of codes of conduct for issuer-sponsored research which have been established at national level prior to the date of application of the regulatory technical standards, especially where such codes have been widely endorsed and adhered to. ESMA shall also, where applicable, take into account the relevant obligations and standards on investment recommendations set out in <ref href="/akn/eu/act/regulation/2014/596/!main~art_20">Article 20 of Regulation (EU) No 596/2014</ref>.</p></content>
         </subparagraph>
         <subparagraph eId="art_24__para_3c__subpara_3">
           <content><p>ESMA shall submit those draft regulatory technical standards to the Commission by 5 December 2025.</p></content>
@@ -1702,7 +1702,7 @@
           <content><p>The Commission shall communicate to Member States and make public on its website the additional requirements imposed in accordance with this paragraph.</p></content>
         </subparagraph>
         <subparagraph eId="art_24__para_12__subpara_28">
-          <content><p>Member States may retain additional requirements that were notified to the Commission in accordance with <ref href="/akn/eu/act/directive/2006/73/!main#art_4">Article 4 of Directive 2006/73/EC</ref> before 2 July 2014 provided that the conditions laid down in that Article are met.</p></content>
+          <content><p>Member States may retain additional requirements that were notified to the Commission in accordance with <ref href="/akn/eu/act/directive/2006/73/!main~art_4">Article 4 of Directive 2006/73/EC</ref> before 2 July 2014 provided that the conditions laid down in that Article are met.</p></content>
         </subparagraph>
       </paragraph>
       <paragraph eId="art_24__para_13">
@@ -1792,7 +1792,7 @@
         </point>
         <point eId="art_25__para_4__point_iv">
           <num>(iv)</num>
-          <content><p>shares or units in UCITS, excluding structured UCITS as referred to in the second subparagraph of <ref href="/akn/eu/act/regulation/2010/583/!main#art_36__para_1">Article 36(1) of Regulation (EU) No 583/2010</ref>;</p></content>
+          <content><p>shares or units in UCITS, excluding structured UCITS as referred to in the second subparagraph of <ref href="/akn/eu/act/regulation/2010/583/!main~art_36__para_1">Article 36(1) of Regulation (EU) No 583/2010</ref>;</p></content>
         </point>
         <point eId="art_25__para_4__point_v">
           <num>(v)</num>
@@ -1993,7 +1993,7 @@
       </paragraph>
       <paragraph eId="art_28__para_2">
         <num>2.</num>
-        <content><p>Member States shall require that, in the case of a client limit order in respect of shares admitted to trading on a regulated market or traded on a trading venue which are not immediately executed under prevailing market conditions, investment firms are, unless the client expressly instructs otherwise, to take measures to facilitate the earliest possible execution of that order by making public immediately that client limit order in a manner which is easily accessible to other market participants. Member States may decide that investment firms comply with that obligation by transmitting the client limit order to a trading venue. Member States shall provide that the competent authorities may waive the obligation to make public a limit order that is large in scale compared with normal market size as determined under <ref href="/akn/eu/act/regulation/2014/600/!main#art_4">Article 4 of Regulation (EU) No 600/2014</ref>.</p></content>
+        <content><p>Member States shall require that, in the case of a client limit order in respect of shares admitted to trading on a regulated market or traded on a trading venue which are not immediately executed under prevailing market conditions, investment firms are, unless the client expressly instructs otherwise, to take measures to facilitate the earliest possible execution of that order by making public immediately that client limit order in a manner which is easily accessible to other market participants. Member States may decide that investment firms comply with that obligation by transmitting the client limit order to a trading venue. Member States shall provide that the competent authorities may waive the obligation to make public a limit order that is large in scale compared with normal market size as determined under <ref href="/akn/eu/act/regulation/2014/600/!main~art_4">Article 4 of Regulation (EU) No 600/2014</ref>.</p></content>
       </paragraph>
       <paragraph eId="art_28__para_3">
         <num>3.</num>
@@ -2121,7 +2121,7 @@
         <num>1.</num>
         <intro><p>Member States shall require that investment firms and market operators operating an MTF or OTF establish and maintain effective arrangements and procedures, relevant to the MTF or OTF, for the regular monitoring of the compliance by its members or participants or users with its rules. Investment firms and market operators operating an MTF or an OTF shall monitor the orders sent, including cancellations and the transactions undertaken by their members or participants or users under their systems, in order to identify infringements of those rules, disorderly trading conditions, conduct that may indicate behaviour that is prohibited under <ref href="/akn/eu/act/regulation/2014/596/!main">Regulation (EU) No 596/2014</ref> or system disruptions in relation to a financial instrument and shall deploy the resource necessary to ensure that such monitoring is effective.</p></intro>
         <subparagraph eId="art_31__para_1__subpara_1">
-          <content><p>Member States shall require that investment firms and market operators operating an MTF or an OTF have arrangements in place to ensure that they meet data quality standards pursuant to <ref href="/akn/eu/act/regulation/2014/600/!main#art_22b">Article 22b of Regulation (EU) No 600/2014</ref>.</p></content>
+          <content><p>Member States shall require that investment firms and market operators operating an MTF or an OTF have arrangements in place to ensure that they meet data quality standards pursuant to <ref href="/akn/eu/act/regulation/2014/600/!main~art_22b">Article 22b of Regulation (EU) No 600/2014</ref>.</p></content>
         </subparagraph>
       </paragraph>
       <paragraph eId="art_31__para_2">
@@ -2187,7 +2187,7 @@
           <content><p>ESMA shall submit those draft implementing technical standards to the Commission by 3 January 2016.</p></content>
         </subparagraph>
         <subparagraph eId="art_32__para_3__subpara_11">
-          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main#art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main~art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
       </paragraph>
       <paragraph eId="art_32__para_4">
@@ -2226,7 +2226,7 @@
         </point>
         <point eId="art_33__para_3__point_e">
           <num>(e)</num>
-          <content><p>issuers on the market as defined in point (21) of <ref href="/akn/eu/act/regulation/2014/596/!main#art_3__para_1">Article 3(1) of Regulation (EU) No 596/2014</ref>, persons discharging managerial responsibilities as defined in point (25) of <ref href="/akn/eu/act/regulation/2014/596/!main#art_3__para_1">Article 3(1) of Regulation (EU) No 596/2014</ref> and persons closely associated with them as defined in point (26) of <ref href="/akn/eu/act/regulation/2014/596/!main#art_3__para_1">Article 3(1) of Regulation (EU) No 596/2014</ref> comply with relevant requirements applicable to them under <ref href="/akn/eu/act/regulation/2014/596/!main">Regulation (EU) No 596/2014</ref>;</p></content>
+          <content><p>issuers on the market as defined in point (21) of <ref href="/akn/eu/act/regulation/2014/596/!main~art_3__para_1">Article 3(1) of Regulation (EU) No 596/2014</ref>, persons discharging managerial responsibilities as defined in point (25) of <ref href="/akn/eu/act/regulation/2014/596/!main~art_3__para_1">Article 3(1) of Regulation (EU) No 596/2014</ref> and persons closely associated with them as defined in point (26) of <ref href="/akn/eu/act/regulation/2014/596/!main~art_3__para_1">Article 3(1) of Regulation (EU) No 596/2014</ref> comply with relevant requirements applicable to them under <ref href="/akn/eu/act/regulation/2014/596/!main">Regulation (EU) No 596/2014</ref>;</p></content>
         </point>
         <point eId="art_33__para_3__point_f">
           <num>(f)</num>
@@ -2307,7 +2307,7 @@
           <content><p>a programme of operations stating in particular the investment services and/or activities as well as ancillary services which it intends to provide in the territory of that Member State and whether it intends to do so through the use of tied agents, established in its home Member State. Where an investment firm intends to use tied agents, the investment firm shall communicate to the competent authority of its home Member State the identity of those tied agents.</p></content>
         </point>
         <subparagraph eId="art_34__para_2__subpara_2">
-          <content><p>Where an investment firm intends to use tied agents established in its home Member State, in the territory of the Member States in which it intends to provide services the competent authority of the home Member State of the investment firm shall, within one month from receipt of all the information, communicate to the competent authority of the host Member State designated as contact point in accordance with <ref href="#art_79">Article 79</ref>(1) the identity of the tied agents that the investment firm intends to use to provide investment services and activities in that Member State. The host Member State shall publish such information. ESMA may request access to that information in accordance with the procedure and under the conditions set out in <ref href="/akn/eu/act/regulation/2010/1095/!main#art_35">Article 35 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>Where an investment firm intends to use tied agents established in its home Member State, in the territory of the Member States in which it intends to provide services the competent authority of the home Member State of the investment firm shall, within one month from receipt of all the information, communicate to the competent authority of the host Member State designated as contact point in accordance with <ref href="#art_79">Article 79</ref>(1) the identity of the tied agents that the investment firm intends to use to provide investment services and activities in that Member State. The host Member State shall publish such information. ESMA may request access to that information in accordance with the procedure and under the conditions set out in <ref href="/akn/eu/act/regulation/2010/1095/!main~art_35">Article 35 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
       </paragraph>
       <paragraph eId="art_34__para_3">
@@ -2353,7 +2353,7 @@
           <content><p>ESMA shall submit those draft implementing technical standards to the Commission by 31 December 2016.</p></content>
         </subparagraph>
         <subparagraph eId="art_34__para_9__subpara_8">
-          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main#art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main~art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
       </paragraph>
     </article>
@@ -2458,7 +2458,7 @@
           <content><p>ESMA shall submit those draft implementing technical standards to the Commission by 3 January 2016.</p></content>
         </subparagraph>
         <subparagraph eId="art_35__para_12__subpara_10">
-          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main#art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main~art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
       </paragraph>
     </article>
@@ -2678,7 +2678,7 @@
           <content><p>ESMA shall submit those draft implementing technical standards to the Commission by 26 September 2020.</p></content>
         </subparagraph>
         <subparagraph eId="art_41__para_6__subpara_6">
-          <content><p>Power is conferred on the Commission to supplement this Directive by adopting the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main#art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>Power is conferred on the Commission to supplement this Directive by adopting the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main~art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
       </paragraph>
     </article>
@@ -2962,7 +2962,7 @@
         </point>
         <point eId="art_47__para_1__point_g">
           <num>(g)</num>
-          <content><p>to have arrangements in place to ensure that it meets data quality standards pursuant to <ref href="/akn/eu/act/regulation/2014/600/!main#art_22b">Article 22b of Regulation (EU) No 600/2014</ref>;</p></content>
+          <content><p>to have arrangements in place to ensure that it meets data quality standards pursuant to <ref href="/akn/eu/act/regulation/2014/600/!main~art_22b">Article 22b of Regulation (EU) No 600/2014</ref>;</p></content>
         </point>
         <point eId="art_47__para_1__point_h">
           <num>(h)</num>
@@ -2978,7 +2978,7 @@
       <num>Article 48</num>
       <paragraph eId="art_48__para_1">
         <num>1.</num>
-        <content><p>Member States shall require a regulated market to establish and maintain its operational resilience in accordance with the requirements laid down in Chapter II of <ref href="/akn/eu/act/regulation/2022/2554/!main">Regulation (EU) 2022/2554</ref> to ensure its trading systems are resilient, have sufficient capacity to deal with peak order and message volumes, are able to ensure orderly trading under conditions of severe market stress, are fully tested to ensure such conditions are met and are subject to effective business continuity arrangements, including ICT business continuity policy and plans and ICT response and recovery plans established in accordance with <ref href="/akn/eu/act/regulation/2022/2554/!main#art_11">Article 11 of Regulation (EU) 2022/2554</ref>, to ensure continuity of its services if there is any failure of its trading systems.</p></content>
+        <content><p>Member States shall require a regulated market to establish and maintain its operational resilience in accordance with the requirements laid down in Chapter II of <ref href="/akn/eu/act/regulation/2022/2554/!main">Regulation (EU) 2022/2554</ref> to ensure its trading systems are resilient, have sufficient capacity to deal with peak order and message volumes, are able to ensure orderly trading under conditions of severe market stress, are fully tested to ensure such conditions are met and are subject to effective business continuity arrangements, including ICT business continuity policy and plans and ICT response and recovery plans established in accordance with <ref href="/akn/eu/act/regulation/2022/2554/!main~art_11">Article 11 of Regulation (EU) 2022/2554</ref>, to ensure continuity of its services if there is any failure of its trading systems.</p></content>
       </paragraph>
       <paragraph eId="art_48__para_2">
         <num>2.</num>
@@ -3287,7 +3287,7 @@
           <content><p>ESMA shall submit those draft implementing technical standards to the Commission by 3 January 2016.</p></content>
         </subparagraph>
         <subparagraph eId="art_52__para_3__subpara_11">
-          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main#art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main~art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
       </paragraph>
       <paragraph eId="art_52__para_4">
@@ -3357,7 +3357,7 @@
         <num>6.</num>
         <intro><p>Member States shall, without further legal or administrative requirements, allow regulated markets from other Member States to provide appropriate arrangements on their territory so as to facilitate access to and trading on those markets by remote members or participants established in their territory.</p></intro>
         <subparagraph eId="art_53__para_6__subpara_1">
-          <content><p>The regulated market shall communicate to the competent authority of its home Member State the Member State in which it intends to provide such arrangements. The competent authority of the home Member State shall communicate that information to the Member State in which the regulated market intends to provide such arrangements within 1 month. ESMA may request access to that information in accordance with the procedure and under the conditions set out in <ref href="/akn/eu/act/regulation/2010/1095/!main#art_35">Article 35 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>The regulated market shall communicate to the competent authority of its home Member State the Member State in which it intends to provide such arrangements. The competent authority of the home Member State shall communicate that information to the Member State in which the regulated market intends to provide such arrangements within 1 month. ESMA may request access to that information in accordance with the procedure and under the conditions set out in <ref href="/akn/eu/act/regulation/2010/1095/!main~art_35">Article 35 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
         <subparagraph eId="art_53__para_6__subpara_2">
           <content><p>The competent authority of the home Member State of the regulated market shall, on the request of the competent authority of the host Member State and, without undue delay, communicate the identity of the members or participants of the regulated market established in that Member State.</p></content>
@@ -3504,14 +3504,14 @@
         <num>5.</num>
         <intro><p>Competent authorities shall notify ESMA of the exact position limits they intend to set in accordance with the methodology for calculation established by ESMA under paragraph 3. Within two months following receipt of the notification, ESMA shall issue an opinion to the competent authority concerned assessing the compatibility of position limits with the objectives of paragraph 1 and with the methodology for calculation established by ESMA under paragraph 3. ESMA shall publish the opinion on its website. The competent authority concerned shall modify the position limits in accordance with ESMA's opinion, or provide ESMA with justification why the change is considered to be unnecessary. Where a competent authority imposes limits contrary to an ESMA opinion, it shall immediately publish on its website a notice fully explaining its reasons for doing so.</p></intro>
         <subparagraph eId="art_57__para_5__subpara_12">
-          <content><p>Where ESMA determines that a position limit is not in line with the methodology for calculation in paragraph 3, it shall take action in accordance with its powers under <ref href="/akn/eu/act/regulation/2010/1095/!main#art_17">Article 17 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>Where ESMA determines that a position limit is not in line with the methodology for calculation in paragraph 3, it shall take action in accordance with its powers under <ref href="/akn/eu/act/regulation/2010/1095/!main~art_17">Article 17 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
       </paragraph>
       <paragraph eId="art_57__para_6">
         <num>6.</num>
         <intro><p>Where agricultural commodity derivatives based on the same underlying and sharing the same characteristics are traded in significant volumes on trading venues in more than one jurisdiction, or where critical or significant commodity derivatives based on the same underlying and sharing the same characteristics are traded on trading venues in more than one jurisdiction, the competent authority of the trading venue where the largest volume of trading takes place ('central competent authority') shall set the single position limit to be applied on all trading in those derivatives. The central competent authority shall consult the competent authorities of other trading venues on which those agricultural commodity derivatives are traded in significant volumes or on which those critical or significant commodity derivatives are traded, on the single position limit to be applied and any revisions to that single position limit.</p></intro>
         <subparagraph eId="art_57__para_6__subpara_13">
-          <content><p>Competent authorities that do not agree with the setting of the single position limit by the central competent authority shall state in writing the full and detailed reasons why they consider that the requirements laid down in paragraph 1 have not been met. ESMA shall settle any dispute arising from a disagreement between competent authorities in accordance with its powers under <ref href="/akn/eu/act/regulation/2010/1095/!main#art_19">Article 19 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>Competent authorities that do not agree with the setting of the single position limit by the central competent authority shall state in writing the full and detailed reasons why they consider that the requirements laid down in paragraph 1 have not been met. ESMA shall settle any dispute arising from a disagreement between competent authorities in accordance with its powers under <ref href="/akn/eu/act/regulation/2010/1095/!main~art_19">Article 19 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
         <subparagraph eId="art_57__para_6__subpara_14">
           <content><p>The competent authorities of the trading venues where agricultural commodity derivatives that are based on the same underlying and that share the same characteristics are traded in significant volumes or critical or significant commodity derivatives that are based on the same underlying and that share the same characteristics are traded, and the competent authorities of position holders in those derivatives, shall put in place cooperation arrangements, which shall include the exchange of relevant data, in order to enable the monitoring and enforcement of the single position limit.</p></content>
@@ -3659,7 +3659,7 @@
       </paragraph>
       <paragraph eId="art_58__para_2">
         <num>2.</num>
-        <content><p>Member States shall ensure that investment firms trading in commodity derivatives or in derivatives of emission allowances outside a trading venue provide, on at least a daily basis, the central competent authority referred to in <ref href="#art_57">Article 57</ref>(6) or - where there is no central competent authority - the competent authority of the trading venue where the commodity derivatives or the derivatives of emission allowances are traded, with a complete breakdown of their positions taken in economically equivalent OTC contracts as well as of those of their clients and the clients of those clients until the end client is reached, in accordance with <ref href="/akn/eu/act/regulation/2014/600/!main#art_26">Article 26 of Regulation (EU) No 600/2014</ref> and, where applicable, of <ref href="/akn/eu/act/regulation/2011/1227/!main#art_8">Article 8 of Regulation (EU) No 1227/2011</ref>.</p></content>
+        <content><p>Member States shall ensure that investment firms trading in commodity derivatives or in derivatives of emission allowances outside a trading venue provide, on at least a daily basis, the central competent authority referred to in <ref href="#art_57">Article 57</ref>(6) or - where there is no central competent authority - the competent authority of the trading venue where the commodity derivatives or the derivatives of emission allowances are traded, with a complete breakdown of their positions taken in economically equivalent OTC contracts as well as of those of their clients and the clients of those clients until the end client is reached, in accordance with <ref href="/akn/eu/act/regulation/2014/600/!main~art_26">Article 26 of Regulation (EU) No 600/2014</ref> and, where applicable, of <ref href="/akn/eu/act/regulation/2011/1227/!main~art_8">Article 8 of Regulation (EU) No 1227/2011</ref>.</p></content>
       </paragraph>
       <paragraph eId="art_58__para_3">
         <num>3.</num>
@@ -3702,7 +3702,7 @@
           <content><p>ESMA shall submit those draft implementing technical standards to the Commission by 3 January 2016.</p></content>
         </subparagraph>
         <subparagraph eId="art_58__para_5__subpara_7">
-          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main#art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main~art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
         <subparagraph eId="art_58__para_5__subpara_8">
           <content><p>In the case of derivatives of emission allowances, the reporting shall not prejudice the compliance obligations under <ref href="/akn/eu/act/directive/2003/87/!main">Directive 2003/87/EC</ref>.</p></content>
@@ -3719,7 +3719,7 @@
           <content><p>ESMA shall submit those draft implementing technical standards to the Commission by 3 January 2016.</p></content>
         </subparagraph>
         <subparagraph eId="art_58__para_7__subpara_10">
-          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main#art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main~art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
       </paragraph>
     </article>
@@ -4094,7 +4094,7 @@
         </point>
         <point eId="art_70__para_4__point_b">
           <num>(b)</num>
-          <content><p>the third sentence of <ref href="/akn/eu/act/regulation/2014/600/!main#art_7__para_1">Article 7(1) of Regulation (EU) No 600/2014</ref> or <ref href="#art_11">Article 11</ref>(1) of that Regulation, and, where an APA or ARM has a derogation in accordance with <ref href="#art_2">Article 2</ref>(3) of that Regulation, Article 27b of that Regulation.</p></content>
+          <content><p>the third sentence of <ref href="/akn/eu/act/regulation/2014/600/!main~art_7__para_1">Article 7(1) of Regulation (EU) No 600/2014</ref> or <ref href="#art_11">Article 11</ref>(1) of that Regulation, and, where an APA or ARM has a derogation in accordance with <ref href="#art_2">Article 2</ref>(3) of that Regulation, Article 27b of that Regulation.</p></content>
         </point>
       </paragraph>
       <paragraph eId="art_70__para_5">
@@ -4114,7 +4114,7 @@
         </point>
         <point eId="art_70__para_6__point_c">
           <num>(c)</num>
-          <content><p>in the case of an investment firm, a market operator authorised to operate an MTF or OTF, or a regulated market, withdrawal or suspension of the authorisation of the institution in accordance with Articles 8 and 43 of this Directive and, where an APA or ARM has a derogation in accordance with <ref href="/akn/eu/act/regulation/2014/600/!main#art_2__para_3">Article 2(3) of Regulation (EU) No 600/2014</ref>, withdrawal or suspension of the authorisation in accordance with Article 27e of that Regulation;</p></content>
+          <content><p>in the case of an investment firm, a market operator authorised to operate an MTF or OTF, or a regulated market, withdrawal or suspension of the authorisation of the institution in accordance with Articles 8 and 43 of this Directive and, where an APA or ARM has a derogation in accordance with <ref href="/akn/eu/act/regulation/2014/600/!main~art_2__para_3">Article 2(3) of Regulation (EU) No 600/2014</ref>, withdrawal or suspension of the authorisation in accordance with Article 27e of that Regulation;</p></content>
         </point>
         <point eId="art_70__para_6__point_d">
           <num>(d)</num>
@@ -4207,7 +4207,7 @@
           <content><p>ESMA shall submit those draft implementing technical standards to the Commission by 3 January 2016.</p></content>
         </subparagraph>
         <subparagraph eId="art_71__para_7__subpara_6">
-          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main#art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main~art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
       </paragraph>
     </article>
@@ -4363,7 +4363,7 @@
       <num>Article 77</num>
       <paragraph eId="art_77__para_1">
         <num>1.</num>
-        <intro><p>Member States shall provide, at least, that any person authorised within the meaning of <ref href="/akn/eu/act/directive/2006/43/!main">Directive 2006/43/EC</ref> of the European Parliament and of the Council, performing in an investment firm, in a regulated market, or in an APA or ARM authorised in accordance with <ref href="/akn/eu/act/regulation/2014/600/!main">Regulation (EU) No 600/2014</ref> which has a derogation in accordance with <ref href="#art_2">Article 2</ref>(3) of that Regulation, the task described in <ref href="/akn/eu/act/directive/2013/34/!main#art_34">Article 34 of Directive 2013/34/EU</ref> or <ref href="/akn/eu/act/directive/2009/65/!main#art_73">Article 73 of Directive 2009/65/EC</ref> or any other task prescribed by law, shall have a duty to report promptly to the competent authorities any fact or decision concerning that undertaking of which that person has become aware while carrying out that task and which is liable to:</p></intro>
+        <intro><p>Member States shall provide, at least, that any person authorised within the meaning of <ref href="/akn/eu/act/directive/2006/43/!main">Directive 2006/43/EC</ref> of the European Parliament and of the Council, performing in an investment firm, in a regulated market, or in an APA or ARM authorised in accordance with <ref href="/akn/eu/act/regulation/2014/600/!main">Regulation (EU) No 600/2014</ref> which has a derogation in accordance with <ref href="#art_2">Article 2</ref>(3) of that Regulation, the task described in <ref href="/akn/eu/act/directive/2013/34/!main~art_34">Article 34 of Directive 2013/34/EU</ref> or <ref href="/akn/eu/act/directive/2009/65/!main~art_73">Article 73 of Directive 2009/65/EC</ref> or any other task prescribed by law, shall have a duty to report promptly to the competent authorities any fact or decision concerning that undertaking of which that person has become aware while carrying out that task and which is liable to:</p></intro>
         <point eId="art_77__para_1__point_a">
           <num>(a)</num>
           <content><p>constitute a material infringement of the laws, regulations or administrative provisions which lay down the conditions governing authorisation or which specifically govern pursuit of the activities of investment firms;</p></content>
@@ -4467,7 +4467,7 @@
           <content><p>ESMA shall submit those draft implementing technical standards to the Commission by 3 January 2016.</p></content>
         </subparagraph>
         <subparagraph eId="art_79__para_9__subpara_11">
-          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main#art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main~art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
       </paragraph>
     </article>
@@ -4494,7 +4494,7 @@
       </paragraph>
       <paragraph eId="art_80__para_2">
         <num>2.</num>
-        <content><p>With the objective of converging supervisory practices, ESMA may participate in the activities of the colleges of supervisors, including on-site verifications or investigations, carried out jointly by two or more competent authorities in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main#art_21">Article 21 of Regulation (EU) No 1095/2010</ref>.</p></content>
+        <content><p>With the objective of converging supervisory practices, ESMA may participate in the activities of the colleges of supervisors, including on-site verifications or investigations, carried out jointly by two or more competent authorities in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main~art_21">Article 21 of Regulation (EU) No 1095/2010</ref>.</p></content>
       </paragraph>
       <paragraph eId="art_80__para_3">
         <num>3.</num>
@@ -4513,7 +4513,7 @@
           <content><p>ESMA shall submit those draft implementing technical standards to the Commission by 3 January 2016.</p></content>
         </subparagraph>
         <subparagraph eId="art_80__para_4__subpara_5">
-          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main#art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main~art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
       </paragraph>
     </article>
@@ -4565,7 +4565,7 @@
           <content><p>ESMA shall submit those draft implementing technical standards to the Commission by 3 January 2016.</p></content>
         </subparagraph>
         <subparagraph eId="art_81__para_4__subpara_3">
-          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main#art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main~art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
       </paragraph>
       <paragraph eId="art_81__para_5">
@@ -4589,7 +4589,7 @@
       </paragraph>
       <paragraph eId="art_82__para_2">
         <num>2.</num>
-        <content><p>In the situations referred to in paragraph 1, ESMA may act in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main#art_19">Article 19 of Regulation (EU) No 1095/2010</ref>, without prejudice to the possibilities for refusing to act on a request for information provided for in <ref href="#art_83">Article 83</ref> of this Directive and to the possibility of ESMA acting in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main#art_17">Article 17 of Regulation (EU) No 1095/2010</ref>.</p></content>
+        <content><p>In the situations referred to in paragraph 1, ESMA may act in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main~art_19">Article 19 of Regulation (EU) No 1095/2010</ref>, without prejudice to the possibilities for refusing to act on a request for information provided for in <ref href="#art_83">Article 83</ref> of this Directive and to the possibility of ESMA acting in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main~art_17">Article 17 of Regulation (EU) No 1095/2010</ref>.</p></content>
       </paragraph>
     </article>
     <article eId="art_83">
@@ -4654,7 +4654,7 @@
           <content><p>ESMA shall submit those draft implementing technical standards to the Commission by 3 January 2016.</p></content>
         </subparagraph>
         <subparagraph eId="art_84__para_4__subpara_2">
-          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main#art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main~art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
       </paragraph>
     </article>
@@ -4683,7 +4683,7 @@
         </point>
         <point eId="art_86__para_1__point_b">
           <num>(b)</num>
-          <content><p>the competent authority of the host Member State may refer the matter to ESMA, which may act in accordance with the powers conferred on it under <ref href="/akn/eu/act/regulation/2010/1095/!main#art_19">Article 19 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>the competent authority of the host Member State may refer the matter to ESMA, which may act in accordance with the powers conferred on it under <ref href="/akn/eu/act/regulation/2010/1095/!main~art_19">Article 19 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </point>
       </paragraph>
       <paragraph eId="art_86__para_2">
@@ -4696,7 +4696,7 @@
           <content><p>Where, despite the measures taken by the host Member State, the investment firm persists in infringing the legal or regulatory provisions referred to in the first subparagraph in force in the host Member State, the competent authority of the host Member State shall, after informing the competent authority of the home Member State, take all the appropriate measures needed in order to protect investors and the proper functioning of the markets. The Commission and ESMA shall be informed of such measures without undue delay.</p></content>
         </subparagraph>
         <subparagraph eId="art_86__para_2__subpara_4">
-          <content><p>In addition, the competent authority of the host Member State may refer the matter to ESMA, which may act in accordance with the powers conferred on it under <ref href="/akn/eu/act/regulation/2010/1095/!main#art_19">Article 19 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>In addition, the competent authority of the host Member State may refer the matter to ESMA, which may act in accordance with the powers conferred on it under <ref href="/akn/eu/act/regulation/2010/1095/!main~art_19">Article 19 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
       </paragraph>
       <paragraph eId="art_86__para_3">
@@ -4706,7 +4706,7 @@
           <content><p>Where, despite the measures taken by the competent authority of the home Member State or because such measures prove inadequate, that regulated market or the MTF or OTF persists in acting in a manner that is clearly prejudicial to the interests of host Member State investors or the orderly functioning of markets, the competent authority of the host Member State shall, after informing the competent authority of the home Member State, take all the appropriate measures needed in order to protect investors and the proper functioning of the markets, which shall include the possibility of preventing that regulated market or the MTF or OTF from making their arrangements available to remote members or participants established in the host Member State. The Commission and ESMA shall be informed of such measures without undue delay.</p></content>
         </subparagraph>
         <subparagraph eId="art_86__para_3__subpara_6">
-          <content><p>In addition, the competent authority of the host Member State may refer the matter to ESMA, which may act in accordance with the powers conferred on it under <ref href="/akn/eu/act/regulation/2010/1095/!main#art_19">Article 19 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>In addition, the competent authority of the host Member State may refer the matter to ESMA, which may act in accordance with the powers conferred on it under <ref href="/akn/eu/act/regulation/2010/1095/!main~art_19">Article 19 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
       </paragraph>
       <paragraph eId="art_86__para_4">
@@ -4877,7 +4877,7 @@
           <content><p>ESMA shall submit those draft implementing technical standards to the Commission.</p></content>
         </subparagraph>
         <subparagraph eId="art_87a__para_7__subpara_8">
-          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph of this paragraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main#art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
+          <content><p>Power is conferred on the Commission to adopt the implementing technical standards referred to in the first subparagraph of this paragraph in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main~art_15">Article 15 of Regulation (EU) No 1095/2010</ref>.</p></content>
         </subparagraph>
       </paragraph>
       <paragraph eId="art_87a__para_8">
@@ -4900,12 +4900,12 @@
       <num>Article 88</num>
       <paragraph eId="art_88__para_1">
         <num>1.</num>
-        <intro><p>Member States and in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main#art_33">Article 33 of Regulation (EU) No 1095/2010</ref>, ESMA, may conclude cooperation agreements providing for the exchange of information with the competent authorities of third countries only if the information disclosed is subject to guarantees of professional secrecy at least equivalent to those required under <ref href="#art_76">Article 76</ref>. Such exchange of information must be intended for the performance of the tasks of those competent authorities.</p></intro>
+        <intro><p>Member States and in accordance with <ref href="/akn/eu/act/regulation/2010/1095/!main~art_33">Article 33 of Regulation (EU) No 1095/2010</ref>, ESMA, may conclude cooperation agreements providing for the exchange of information with the competent authorities of third countries only if the information disclosed is subject to guarantees of professional secrecy at least equivalent to those required under <ref href="#art_76">Article 76</ref>. Such exchange of information must be intended for the performance of the tasks of those competent authorities.</p></intro>
         <subparagraph eId="art_88__para_1__subpara_1">
           <content><p>Transfer of personal data to a third country by a Member State shall be in accordance with Chapter IV of <ref class="repealed-target" href="/akn/eu/act/directive/1995/46/!main" title="cited act repealed by gdpr on 2018-05-25" lel:fault="243965a8fc87" lel:context="redirected">Directive 95/46/EC</ref>.</p></content>
         </subparagraph>
         <subparagraph eId="art_88__para_1__subpara_2">
-          <content><p>Transfers of personal data to a third country by ESMA shall be in accordance with <ref class="repealed-target" href="/akn/eu/act/regulation/2001/45/!main#art_9" title="cited act repealed by eui-data-protection-regulation on 2018-12-11" lel:fault="423122e64300" lel:context="redirected">Article 9 of Regulation (EU) No 45/2001</ref>.</p></content>
+          <content><p>Transfers of personal data to a third country by ESMA shall be in accordance with <ref class="repealed-target" href="/akn/eu/act/regulation/2001/45/!main~art_9" title="cited act repealed by eui-data-protection-regulation on 2018-12-11" lel:fault="423122e64300" lel:context="redirected">Article 9 of Regulation (EU) No 45/2001</ref>.</p></content>
         </subparagraph>
         <subparagraph eId="art_88__para_1__subpara_3">
           <content><p>Member States and ESMA may also conclude cooperation agreements providing for the exchange of information with third country authorities, bodies and natural or legal persons responsible for one or more of the following:</p></content>
@@ -4955,7 +4955,7 @@
       </paragraph>
       <paragraph eId="art_89a__para_2">
         <num>2.</num>
-        <content><p>Where reference is made to this paragraph, <ref href="/akn/eu/act/regulation/2011/182/!main#art_5">Article 5 of Regulation (EU) No 182/2011</ref> shall apply.</p></content>
+        <content><p>Where reference is made to this paragraph, <ref href="/akn/eu/act/regulation/2011/182/!main~art_5">Article 5 of Regulation (EU) No 182/2011</ref> shall apply.</p></content>
       </paragraph>
     </article>
     <article eId="art_89">
@@ -5028,7 +5028,7 @@
       </paragraph>
       <paragraph eId="art_90__para_4">
         <num>4.</num>
-        <intro><p>By 1 January 2019 the Commission shall prepare a report, after consulting ESMA and ACER, assessing the potential impact on energy prices and on the functioning of the energy market as well as the feasibility and the benefits in terms of reducing counterparty and systemic risks and the direct costs of C6 energy derivative contracts being made subject to the clearing obligation set out in <ref href="/akn/eu/act/regulation/2012/648/!main#art_4">Article 4 of Regulation (EU) No 648/2012</ref>, the risk mitigation techniques set out in <ref href="#art_11">Article 11</ref>(3) thereof and their inclusion in calculating the clearing threshold pursuant to Article 10 thereof.</p></intro>
+        <intro><p>By 1 January 2019 the Commission shall prepare a report, after consulting ESMA and ACER, assessing the potential impact on energy prices and on the functioning of the energy market as well as the feasibility and the benefits in terms of reducing counterparty and systemic risks and the direct costs of C6 energy derivative contracts being made subject to the clearing obligation set out in <ref href="/akn/eu/act/regulation/2012/648/!main~art_4">Article 4 of Regulation (EU) No 648/2012</ref>, the risk mitigation techniques set out in <ref href="#art_11">Article 11</ref>(3) thereof and their inclusion in calculating the clearing threshold pursuant to Article 10 thereof.</p></intro>
         <subparagraph eId="art_90__para_4__subpara_2">
           <content><p>If the Commission considers that it would not be feasible and beneficial to include those contracts, it shall submit, if appropriate, a legislative proposal to the European Parliament and the Council. The Commission shall be empowered to adopt delegated acts in accordance with <ref href="#art_89">Article 89</ref> of this Directive to extend the 42-month period referred to in <ref href="#art_95">Article 95</ref>(1) of this Directive once by two years and a further time by one year.</p></content>
         </subparagraph>
@@ -5078,15 +5078,7 @@
         <content><p>in point (r) of <ref href="#art_4">Article 4</ref>(1), the following point is added:</p></content>
       </point>
       <paragraph eId="art_92__para_2">
-        <intro><p>'(vii)</p></intro>
-        <point eId="art_92__para_2__point_a">
-          <num>(a)</num>
-          <content><p>the Member State in which it intends to manage AIFs directly or to establish a branch, and/or to provide the services referred to in <ref href="#art_6">Article 6</ref>(4);</p></content>
-        </point>
-        <point eId="art_92__para_2__point_b">
-          <num>(b)</num>
-          <content><p>a programme of operations stating in particular the services which it intends to perform and/or identifying the AIFs that it intends to manage.'.</p></content>
-        </point>
+        <content><p>'(vii)</p></content>
       </paragraph>
       <paragraph eId="art_92__para_3">
         <content><p>a Member State, other than the home Member State, in which an EU AIFM provides the services referred to in <ref href="#art_6">Article 6</ref>(4);';</p></content>
@@ -5112,6 +5104,14 @@
       <paragraph eId="art_92__para_6">
         <content><p>Member States shall ensure that an authorised EU AIFM may, directly or by establishing a branch:</p></content>
       </paragraph>
+      <point eId="art_92__para_2__point_a">
+        <num>(a)</num>
+        <content><p>the Member State in which it intends to manage AIFs directly or to establish a branch, and/or to provide the services referred to in <ref href="#art_6">Article 6</ref>(4);</p></content>
+      </point>
+      <point eId="art_92__para_2__point_b">
+        <num>(b)</num>
+        <content><p>a programme of operations stating in particular the services which it intends to perform and/or identifying the AIFs that it intends to manage.'.</p></content>
+      </point>
     </article>
     <article eId="art_93">
       <num>Article 93</num>
@@ -5156,10 +5156,10 @@
     <article eId="art_95a">
       <num>Article 95a</num>
       <paragraph eId="art_95a__para_1">
-        <content><p>Transitional provision on the authorisation of credit institution referred to in point (1)(b) of <ref href="/akn/eu/act/regulation/2013/575/!main#art_4__para_1">Article 4(1) of Regulation (EU) No 575/2013</ref></p></content>
+        <content><p>Transitional provision on the authorisation of credit institution referred to in point (1)(b) of <ref href="/akn/eu/act/regulation/2013/575/!main~art_4__para_1">Article 4(1) of Regulation (EU) No 575/2013</ref></p></content>
       </paragraph>
       <paragraph eId="art_95a__para_2">
-        <content><p>Competent authorities shall inform the competent authority referred to in <ref href="/akn/eu/act/directive/2013/36/!main#art_8">Article 8 of Directive 2013/36/EU</ref> where the envisaged total assets of an undertaking which has applied for authorisation pursuant to Title II of this Directive before 25 December 2019 in order to carry out the activities referred to in points (3) and (6) of Section A of Annex I are equal to or exceed EUR 30 billion, and notify the applicant thereof.</p></content>
+        <content><p>Competent authorities shall inform the competent authority referred to in <ref href="/akn/eu/act/directive/2013/36/!main~art_8">Article 8 of Directive 2013/36/EU</ref> where the envisaged total assets of an undertaking which has applied for authorisation pursuant to Title II of this Directive before 25 December 2019 in order to carry out the activities referred to in points (3) and (6) of Section A of Annex I are equal to or exceed EUR 30 billion, and notify the applicant thereof.</p></content>
       </paragraph>
     </article>
     <article eId="art_95">
@@ -5169,11 +5169,11 @@
         <intro><p>Until 3 January 2021:</p></intro>
         <point eId="art_95__para_1__point_a">
           <num>(a)</num>
-          <content><p>the clearing obligation set out in <ref href="/akn/eu/act/regulation/2012/648/!main#art_4">Article 4 of Regulation (EU) No 648/2012</ref> and the risk mitigation techniques set out in <ref href="#art_11">Article 11</ref>(3) thereof shall not apply to C6 energy derivative contracts entered into by non-financial counterparties that meet the conditions in <ref href="/akn/eu/act/regulation/2012/648/!main#art_10__para_1">Article 10(1) of Regulation (EU) No 648/2012</ref> or by non-financial counterparties that shall be authorised for the first time as investment firms as from 3 January 2018; and</p></content>
+          <content><p>the clearing obligation set out in <ref href="/akn/eu/act/regulation/2012/648/!main~art_4">Article 4 of Regulation (EU) No 648/2012</ref> and the risk mitigation techniques set out in <ref href="#art_11">Article 11</ref>(3) thereof shall not apply to C6 energy derivative contracts entered into by non-financial counterparties that meet the conditions in <ref href="/akn/eu/act/regulation/2012/648/!main~art_10__para_1">Article 10(1) of Regulation (EU) No 648/2012</ref> or by non-financial counterparties that shall be authorised for the first time as investment firms as from 3 January 2018; and</p></content>
         </point>
         <point eId="art_95__para_1__point_b">
           <num>(b)</num>
-          <content><p>such C6 energy derivative contracts shall not be considered to be OTC derivative contracts for the purposes of the clearing threshold set out in <ref href="/akn/eu/act/regulation/2012/648/!main#art_10">Article 10 of Regulation (EU) No 648/2012</ref>.</p></content>
+          <content><p>such C6 energy derivative contracts shall not be considered to be OTC derivative contracts for the purposes of the clearing threshold set out in <ref href="/akn/eu/act/regulation/2012/648/!main~art_10">Article 10 of Regulation (EU) No 648/2012</ref>.</p></content>
         </point>
         <subparagraph eId="art_95__para_1__subpara_1">
           <content><p>C6 energy derivative contracts benefiting from the transitional regime set out in the first subparagraph shall be subject to all other requirements laid down in <ref href="/akn/eu/act/regulation/2012/648/!main">Regulation (EU) No 648/2012</ref>.</p></content>

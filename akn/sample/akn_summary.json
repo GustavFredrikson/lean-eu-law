@@ -1,10 +1,12 @@
 {
  "acts_exported": 5,
+ "refs_in_input": 1519,
  "refs_placed": 1519,
  "refs_ok": 1458,
  "refs_marked_repealed_target": 29,
  "distinct_faults_marked": 26,
  "faults_in_exported_acts": 26,
+ "faults_total": 18452,
  "faults_not_marked": [],
  "refs_repealed_target_not_fault": 8,
  "refs_unresolved": {
@@ -20,5 +22,8 @@
   "point": 1647,
   "subparagraph": 654
  },
- "acts_without_iso_date": 0
+ "acts_without_iso_date": 0,
+ "acts_expression_date_fallback": 0,
+ "articles_with_unnested_paths": 2,
+ "subdivisions_out_of_parent": 10
 }

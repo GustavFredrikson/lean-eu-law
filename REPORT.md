@@ -59,10 +59,11 @@ as **19,018** `<ref class="repealed-target">` elements (one fault site can cite 
 once). CI validates every file against the vendored OASIS Akoma Ntoso 3.0 XSD; a 5-act sample is in
 [`akn/sample/`](akn/sample/), and the full set is a CI artifact. See [akn/README.md](akn/README.md).
 
-The export is a reformatting of the fixed-rule parse. It is not an official EU text. EUR-Lex / Cellar publishes
-Formex 4, not Akoma Ntoso, for these acts (checked 14 December 2026). The corpus has no chapter or section level and
-no article headings, so the export has none. XSD validity shows that the files are well-formed Akoma Ntoso, not that
-the structure or references are read correctly.
+The export is a reformatting of the fixed-rule parse. It is not an official EU text. We found no official Akoma
+Ntoso to reuse: a Cellar query on 14 December 2026 found AKN4EU schema files but no act texts in Akoma Ntoso, and
+in a 30-act sample Cellar had Formex 4 for 23 acts and Akoma Ntoso for none. The export has no chapter or section
+level (not in the corpus) and no article headings (not kept by the parser). XSD validity shows that the files
+are valid Akoma Ntoso, not that the structure or references are read correctly.
 
 ## Companion Reports
 

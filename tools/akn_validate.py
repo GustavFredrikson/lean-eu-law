@@ -44,10 +44,14 @@ def main():
         if dup:
             errors.append(f"duplicate eId: {sorted(dup)[:5]}")
         eidset = set(eids)
+        missing = []
         for ref in doc.iter(f"{NS}ref"):
             h = ref.get("href", "")
             if h.startswith("#") and h[1:] and h[1:] not in eidset and "unresolved" not in (ref.get("class") or ""):
-                dangling += 1
+                missing.append(h)
+        if missing:
+            dangling += len(missing)
+            errors.append(f"internal href to a missing eId (not marked unresolved): {missing[:5]}")
         if errors:
             bad += 1
             print(f"FAIL {path}")
@@ -55,7 +59,7 @@ def main():
                 print(f"  {e}")
         else:
             ok += 1
-    print(f"validated {ok + bad} files: {ok} pass, {bad} fail; internal refs to a missing eId (not marked unresolved): {dangling}")
+    print(f"validated {ok + bad} files: {ok} pass, {bad} fail; dangling internal refs: {dangling}")
     sys.exit(1 if bad or ok == 0 else 0)
 
 
