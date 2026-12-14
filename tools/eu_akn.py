@@ -349,7 +349,9 @@ class Exporter:
         os.makedirs(out_dir, exist_ok=True)
         ids = only or sorted(a for a, v in self.acts.items() if v.get("arts"))
         for aid in ids:
-            act = self.acts[aid]
+            act = self.acts.get(aid)
+            if act is None:
+                raise SystemExit(f"{aid}: not in build/structure.jsonl")
             if not act.get("arts"):
                 raise SystemExit(f"{aid}: no parsed articles")
             with open(os.path.join(out_dir, f"{aid}.akn.xml"), "w", encoding="utf-8", newline="\n") as f:

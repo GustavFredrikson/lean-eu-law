@@ -52,4 +52,5 @@ python3 -I tools/eu_refs.py build/structure.jsonl build/refs.jsonl
 python3 -I tools/eu_akn.py . build/akn                  # all acts; add act ids to export only those
 pip install -r tools/requirements-akn.txt
 python3 tools/akn_validate.py build/akn                 # OASIS XSD, vendored in schemas/akn/
+python3 -m unittest discover -s tests/akn -v           # round-trip + edge cases on tests/akn/fixture/
 ```

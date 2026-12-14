@@ -76,6 +76,76 @@ beyond Lean's standard ones.
 | [`results/summary.json`](results/summary.json) | all counts |
 | [`akn/`](akn/) | Akoma Ntoso 3.0 export: 5-act sample in git, all 44,633 acts as a CI artifact, faults marked `class="repealed-target"` ([akn/README.md](akn/README.md)) |
 
+## Akoma Ntoso export
+
+`tools/eu_akn.py` writes every in-force act that has parsed articles as one [Akoma Ntoso 3.0](https://docs.oasis-open.org/legaldocml/akn-core/v1.0/)
+(OASIS LegalDocML) XML file. Each file holds:
+
+- FRBR metadata: Work URI `/akn/eu/act/<regulation|directive|decision>/<year>/<number>` (other CELEX sectors:
+  `/akn/eu/act/celex/<year>/<CELEX>`), CELEX as `FRBRalias`, adoption, consolidation and snapshot dates.
+- The body as act > article > paragraph > point / subparagraph / indent, with eIds such as `art_6__para_1__point_a`.
+- Every cross-reference from `tools/eu_refs.py` as `<ref href>`. A reference that is a proved fault in
+  [`results/faults.jsonl`](results/faults.jsonl) gets `class="repealed-target"`, the fault id (`lel:fault`) and
+  `lel:context` (`live` / `redirected`).
+
+[`akn/sample/`](akn/sample/) holds 5 acts in git. CI builds the full set from the pinned corpus and uploads it as the
+`akn-full` workflow artifact (kept 14 days). Details and known parser limits: [akn/README.md](akn/README.md).
+
+### Run it
+
+```sh
+python3 -I tools/eu_parse.py ../european-union-law build/structure.jsonl
+python3 -I tools/eu_refs.py build/structure.jsonl build/refs.jsonl
+python3 -I tools/eu_akn.py . build/akn                # all acts; add act ids (e.g. gdpr) to export only those
+pip install -r tools/requirements-akn.txt             # lxml, pinned
+python3 tools/akn_validate.py build/akn               # XSD + eId checks
+python3 -m unittest discover -s tests/akn -v          # round-trip and edge-case tests (no corpus needed)
+```
+
+### How validation works
+
+- `tools/akn_validate.py` loads the OASIS `akomantoso30.xsd` vendored in [`schemas/akn/`](schemas/akn/) (source
+  URLs and SHA-256 in `schemas/akn/SOURCE.md`) with network access off, and validates each file with lxml.
+- It also fails a file with a duplicate eId, or with a local `href="#..."` that points at no eId in the file,
+  unless the `<ref>` is marked `unresolved-noArt` / `unresolved-noSub`.
+- CI job `akn-tests` (about 10 s of tests, no corpus fetch) exports Regulation (EC) No 261/2004 from the fixture in
+  `tests/akn/fixture/`, validates it against the XSD, parses it back and checks the FRBR URI, every eId, the article
+  count, every `<ref>` (text, place, href) and every fault mark against the input. It also checks that the result is
+  byte-identical to `akn/sample/air-passenger-rights.akn.xml`, and runs unit tests for edge cases: empty articles,
+  references to acts missing from the corpus, overlapping or out-of-range references, sentinel dates, XML special
+  characters, and validator rejections.
+- CI job `akoma-ntoso` fetches the pinned corpus, checks that the committed sample and the test fixture match a
+  fresh build, exports all acts, checks that every proved fault is marked and every reference is placed, and
+  validates every file.
+
+### Counts (re-run on 14 December 2026, corpus `cee7ccdd5d`)
+
+| What | Count |
+|---|---|
+| Acts exported (in force, with parsed articles) | 44,633 |
+| Files valid against the OASIS XSD | 44,633 of 44,633 (0 dangling internal hrefs) |
+| `<ref>` elements (all extracted references placed) | 364,691 |
+| &nbsp;&nbsp;resolved to an existing provision | 275,740 |
+| &nbsp;&nbsp;`repealed-target` (proved faults) | 19,018 refs, covering all 18,452 proved faults |
+| &nbsp;&nbsp;`repealed-target-not-fault` | 3,026 |
+| &nbsp;&nbsp;`unresolved-noArt` / `unresolved-noSub` | 66,360 / 547 |
+| Articles / other article-level containers | 265,251 / 1,064 |
+| Paragraphs / subparagraphs / points / indents | 815,425 / 402,737 / 375,580 / 59,226 |
+
+The `<ref>` counts are per occurrence in the text. The Lean files count de-duplicated references (one fault per citing
+provision and cited target), so 19,018 `repealed-target` refs map to 18,452 faults.
+
+### Limits
+
+- The XSD check proves only that the XML is well-formed Akoma Ntoso. It does not prove that the structure or the
+  references match the Official Journal. Structure comes from fixed-rule parsing of the corpus Markdown.
+- `repealed-target` marks only faults that the Lean kernel proved from the fixed-rule declarations. Nothing else in
+  the export is "proved". `repealed-target-not-fault` and `unresolved-*` are unchecked candidates.
+- The pipeline makes no language-model calls. If an AI-read result is ever added, it will never be marked as proved
+  and never get `class="repealed-target"`.
+- The export is not an official EU text, and no lawyer has reviewed it. `href` values to other acts are our own
+  Work URIs, not resolvable URLs. Annexes, recitals, footnotes and article headings are not exported.
+
 ## Build
 
 You need Lean 4.35.0 (installed by `elan` from `lean-toolchain`) and Python 3.10 or later.
