@@ -50,6 +50,21 @@ Every entry below is proved by Lean's kernel to be repealed in the catalogue whi
    <Act> is repealed"`, `"as regards ..."`) and future repeals (`date > 2026-11-03`). Unresolved `noArt`/`noSub`
    references are separated into [`results/candidates.jsonl`](results/candidates.jsonl) and never marked proved.
 
+## Akoma Ntoso Export
+
+[`tools/eu_akn.py`](tools/eu_akn.py) writes the **44,633** in-force acts as Akoma Ntoso 3.0 XML (act > article >
+paragraph > point / subparagraph / indent, FRBR metadata with CELEX and dates). It places all **364,691** extracted
+cross-references as `<ref href>` elements. The **18,452** proved faults from `results/faults.jsonl` are all marked,
+as **19,018** `<ref class="repealed-target">` elements (one fault site can cite the same repealed act more than
+once). CI validates every file against the vendored OASIS Akoma Ntoso 3.0 XSD; a 5-act sample is in
+[`akn/sample/`](akn/sample/), and the full set is a CI artifact. See [akn/README.md](akn/README.md).
+
+The export is a reformatting of the fixed-rule parse. It is not an official EU text. We found no official Akoma
+Ntoso to reuse: a Cellar query on 14 December 2026 found AKN4EU schema files but no act texts in Akoma Ntoso, and
+in a 30-act sample Cellar had Formex 4 for 23 acts and Akoma Ntoso for none. The export has no chapter or section
+level (not in the corpus) and no article headings (not kept by the parser). XSD validity shows that the files
+are valid Akoma Ntoso, not that the structure or references are read correctly.
+
 ## Companion Reports
 
 - [EFFECTS.md](EFFECTS.md) — operational effects of live vs. redirected stale references and temporal staleness.
