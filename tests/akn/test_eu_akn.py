@@ -260,7 +260,8 @@ class EdgeCases(unittest.TestCase):
         self.assertEqual(len(pt), 1)
         self.assertEqual(pt[0].xpath("a:num", namespaces=NS), [])  # "(a)" without text after it is not split off
         self.assertEqual(pt[0].xpath("string(a:content/a:p)", namespaces=NS), "(a)")
-        self.assertEqual(d.xpath("string(//a:paragraph[@eId='art_1__para_1']/a:intro/a:p)", namespaces=NS), "")
+        intro = d.xpath("//a:paragraph[@eId='art_1__para_1']/a:intro/a:p", namespaces=NS)
+        self.assertEqual([(p.text or "") for p in intro], [""])
         self.assert_validator_ok()
 
     def test_act_without_articles_is_rejected(self):

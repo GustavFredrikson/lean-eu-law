@@ -82,7 +82,8 @@ beyond Lean's standard ones.
 (OASIS LegalDocML) XML file. Each file holds:
 
 - FRBR metadata: Work URI `/akn/eu/act/<regulation|directive|decision>/<year>/<number>` (other CELEX sectors:
-  `/akn/eu/act/celex/<year>/<CELEX>`), CELEX as `FRBRalias`, adoption, consolidation and snapshot dates.
+  `/akn/eu/act/celex/<year>/<CELEX>`), CELEX as `FRBRalias`, and dates: Work = adoption date (or entry into force when
+  the corpus has no adoption date), Expression = latest consolidated version where known, Manifestation = corpus snapshot.
 - The body as act > article > paragraph > point / subparagraph / indent, with eIds such as `art_6__para_1__point_a`.
 - Every cross-reference from `tools/eu_refs.py` as `<ref href>`. A reference that is a proved fault in
   [`results/faults.jsonl`](results/faults.jsonl) gets `class="repealed-target"`, the fault id (`lel:fault`) and
