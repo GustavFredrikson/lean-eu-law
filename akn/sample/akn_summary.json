@@ -1,0 +1,24 @@
+{
+ "acts_exported": 5,
+ "refs_placed": 1519,
+ "refs_ok": 1458,
+ "refs_marked_repealed_target": 29,
+ "distinct_faults_marked": 26,
+ "faults_in_exported_acts": 26,
+ "faults_not_marked": [],
+ "refs_repealed_target_not_fault": 8,
+ "refs_unresolved": {
+  "noArt": 23,
+  "noSub": 1
+ },
+ "refs_not_placed_overlap_or_range": 0,
+ "elements": {
+  "article": 645,
+  "hcontainer": 1,
+  "indent": 118,
+  "paragraph": 2065,
+  "point": 1647,
+  "subparagraph": 654
+ },
+ "acts_without_iso_date": 0
+}

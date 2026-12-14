@@ -74,6 +74,7 @@ beyond Lean's standard ones.
 | [`results/temporal_faults.csv`](results/temporal_faults.csv) | live faults enriched with repeal date, repealing act, and years stale |
 | [`results/candidates.jsonl`](results/candidates.jsonl) | unproved `noArt` / `noSub` candidates |
 | [`results/summary.json`](results/summary.json) | all counts |
+| [`akn/`](akn/) | Akoma Ntoso 3.0 export: 5-act sample in git, all 44,633 acts as a CI artifact, faults marked `class="repealed-target"` ([akn/README.md](akn/README.md)) |
 
 ## Build
 

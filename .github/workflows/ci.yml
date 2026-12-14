@@ -28,3 +28,53 @@ jobs:
 
       - name: Build and verify all Lean modules
         run: lake build
+
+  akoma-ntoso:
+    runs-on: ubuntu-latest
+    env:
+      # Full SHA of the corpus commit in SOURCE_COMMIT (checked below)
+      CORPUS_SHA: cee7ccdd5d7fd5c963b28e2b8f336a6e83fb5668
+      SAMPLE_ACTS: accounting-directive air-passenger-rights gdpr mifid-ii tfeu
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Install lxml
+        run: pip install -r tools/requirements-akn.txt
+
+      - name: Validate the committed 5-act sample against the OASIS Akoma Ntoso 3.0 XSD
+        run: python3 tools/akn_validate.py akn/sample
+
+      - name: Fetch the EU corpus at SOURCE_COMMIT
+        run: |
+          case "$CORPUS_SHA" in "$(cat SOURCE_COMMIT)"*) ;; *) echo "CORPUS_SHA does not match SOURCE_COMMIT"; exit 1;; esac
+          git init -q ../european-union-law
+          git -C ../european-union-law fetch -q --depth 1 https://github.com/lexifina/european-union-law.git "$CORPUS_SHA"
+          git -C ../european-union-law checkout -q FETCH_HEAD
+
+      - name: Parse corpus and extract references
+        run: |
+          python3 -I tools/eu_parse.py ../european-union-law build/structure.jsonl
+          python3 -I tools/eu_refs.py build/structure.jsonl build/refs.jsonl
+
+      - name: Committed sample matches a fresh export
+        run: |
+          python3 -I tools/eu_akn.py . build/akn-sample $SAMPLE_ACTS
+          diff -r akn/sample build/akn-sample
+
+      - name: Export all acts and validate
+        run: |
+          python3 -I tools/eu_akn.py . build/akn
+          python3 -c "import json,sys; s=json.load(open('build/akn/akn_summary.json')); sys.exit(1 if s['faults_not_marked'] else 0)"
+          python3 tools/akn_validate.py build/akn
+          tar -czf akn-full.tar.gz -C build akn
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: akn-full
+          path: akn-full.tar.gz
+          retention-days: 14
+          if-no-files-found: error
