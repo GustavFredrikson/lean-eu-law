@@ -1,0 +1,52 @@
+name: Full build (no cache)
+
+# Clean Lean build with no restored .lake, so every proof is re-checked from scratch.
+# Runs weekly (Monday 01:00 UTC = Sunday night Stockholm), on demand, on v* tag pushes,
+# and as a required gate inside release.yml (workflow_call) before a release is created.
+# (Tags created by release.yml use GITHUB_TOKEN and so do not fire `push: tags`; the
+# workflow_call gate is what guarantees every release is fully re-verified.)
+on:
+  schedule:
+    - cron: "0 1 * * 1"
+  workflow_dispatch:
+  push:
+    tags: ["v*"]
+  workflow_call:
+    inputs:
+      ref:
+        description: Commit to build
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  full-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.ref }}
+          persist-credentials: false
+
+      - name: Check for sorry, native_decide, or custom axioms
+        run: |
+          if grep -rnE '\b(sorry|native_decide|axiom|admit)\b' EuLaw/ EuLaw.lean; then
+            echo "Forbidden proof escape found!"
+            exit 1
+          fi
+
+      - name: Install elan and Lean toolchain
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      # Deliberately no actions/cache: .lake starts empty so every module is re-elaborated.
+      - name: Ensure no prior build output
+        run: rm -rf .lake
+
+      - name: Build and verify all Lean modules (from scratch)
+        run: lake build
