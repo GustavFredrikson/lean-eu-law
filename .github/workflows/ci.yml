@@ -45,6 +45,24 @@ jobs:
       - name: Build and verify all Lean modules
         run: lake build
 
+  akn-tests:
+    # Fast check (no corpus fetch): export the Air Passenger Rights fixture, validate it against the vendored
+    # OASIS XSD, parse it back and check FRBR URI, eIds, article count and refs, plus exporter edge cases.
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Install lxml
+        run: pip install -r tools/requirements-akn.txt
+
+      - name: Akoma Ntoso round-trip and exporter unit tests
+        run: python3 -m unittest discover -s tests/akn -v
+
   akoma-ntoso:
     runs-on: ubuntu-latest
     env:
@@ -80,6 +98,11 @@ jobs:
         run: |
           python3 -I tools/eu_akn.py . build/akn-sample $SAMPLE_ACTS
           diff -r akn/sample build/akn-sample
+
+      - name: Test fixture matches a fresh build
+        run: |
+          python3 -I tests/akn/make_fixture.py .
+          git diff --exit-code -- tests/akn/fixture
 
       - name: Export all acts and validate
         run: |
