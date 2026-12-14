@@ -17,7 +17,17 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Full no-cache Lean build of the exact commit being released; release only if it passes.
+  full-build:
+    if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push'
+    uses: ./.github/workflows/full-build.yml
+    permissions:
+      contents: read
+    with:
+      ref: ${{ github.event.workflow_run.head_sha }}
+
   release:
+    needs: full-build
     if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push'
     runs-on: ubuntu-latest
     steps:
