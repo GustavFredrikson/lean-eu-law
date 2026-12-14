@@ -4,8 +4,8 @@
   <meta>
     <identification source="#lean-eu-law">
       <FRBRWork>
-        <FRBRthis value="/akn/eu/act/celex/12016E-TXT/!main"/>
-        <FRBRuri value="/akn/eu/act/celex/12016E-TXT"/>
+        <FRBRthis value="/akn/eu/act/celex/2009/12016E-TXT/!main"/>
+        <FRBRuri value="/akn/eu/act/celex/2009/12016E-TXT"/>
         <FRBRalias name="CELEX" value="12016E/TXT"/>
         <FRBRalias name="lean-eu-law-id" value="tfeu"/>
         <FRBRdate date="2009-12-01" name="entryIntoForce"/>
@@ -14,15 +14,15 @@
         <FRBRname value="TFEU"/>
       </FRBRWork>
       <FRBRExpression>
-        <FRBRthis value="/akn/eu/act/celex/12016E-TXT/eng@2016-06-07/!main"/>
-        <FRBRuri value="/akn/eu/act/celex/12016E-TXT/eng@2016-06-07"/>
+        <FRBRthis value="/akn/eu/act/celex/2009/12016E-TXT/eng@2016-06-07/!main"/>
+        <FRBRuri value="/akn/eu/act/celex/2009/12016E-TXT/eng@2016-06-07"/>
         <FRBRdate date="2016-06-07" name="latestVersion"/>
         <FRBRauthor href="#eu"/>
         <FRBRlanguage language="eng"/>
       </FRBRExpression>
       <FRBRManifestation>
-        <FRBRthis value="/akn/eu/act/celex/12016E-TXT/eng@2016-06-07/!main.xml"/>
-        <FRBRuri value="/akn/eu/act/celex/12016E-TXT/eng@2016-06-07.akn"/>
+        <FRBRthis value="/akn/eu/act/celex/2009/12016E-TXT/eng@2016-06-07/!main.xml"/>
+        <FRBRuri value="/akn/eu/act/celex/2009/12016E-TXT/eng@2016-06-07.akn"/>
         <FRBRdate date="2026-11-03" name="sourceSnapshot"/>
         <FRBRauthor href="#lean-eu-law"/>
       </FRBRManifestation>
@@ -274,7 +274,7 @@
     <article eId="art_14">
       <num>Article 14</num>
       <paragraph eId="art_14__para_1">
-        <content><p>Without prejudice to <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_4">Article 4 of the Treaty on European Union</ref> or to Articles 93, 106 and 107 of this Treaty, and given the place occupied by services of general economic interest in the shared values of the Union as well as their role in promoting social and territorial cohesion, the Union and the Member States, each within their respective powers and within the scope of application of the Treaties, shall take care that such services operate on the basis of principles and conditions, particularly economic and financial conditions, which enable them to fulfil their missions. The European Parliament and the Council, acting by means of regulations in accordance with the ordinary legislative procedure, shall establish these principles and set these conditions without prejudice to the competence of Member States, in compliance with the Treaties, to provide, to commission and to fund such services.</p></content>
+        <content><p>Without prejudice to <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_4">Article 4 of the Treaty on European Union</ref> or to Articles 93, 106 and 107 of this Treaty, and given the place occupied by services of general economic interest in the shared values of the Union as well as their role in promoting social and territorial cohesion, the Union and the Member States, each within their respective powers and within the scope of application of the Treaties, shall take care that such services operate on the basis of principles and conditions, particularly economic and financial conditions, which enable them to fulfil their missions. The European Parliament and the Council, acting by means of regulations in accordance with the ordinary legislative procedure, shall establish these principles and set these conditions without prejudice to the competence of Member States, in compliance with the Treaties, to provide, to commission and to fund such services.</p></content>
       </paragraph>
     </article>
     <article eId="art_15">
@@ -314,7 +314,7 @@
         <num>2.</num>
         <intro><p>The European Parliament and the Council, acting in accordance with the ordinary legislative procedure, shall lay down the rules relating to the protection of individuals with regard to the processing of personal data by Union institutions, bodies, offices and agencies, and by the Member States when carrying out activities which fall within the scope of Union law, and the rules relating to the free movement of such data. Compliance with these rules shall be subject to the control of independent authorities.</p></intro>
         <subparagraph eId="art_16__para_2__subpara_1">
-          <content><p>The rules adopted on the basis of this Article shall be without prejudice to the specific rules laid down in <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_39">Article 39 of the Treaty on European Union</ref>.</p></content>
+          <content><p>The rules adopted on the basis of this Article shall be without prejudice to the specific rules laid down in <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_39">Article 39 of the Treaty on European Union</ref>.</p></content>
         </subparagraph>
       </paragraph>
     </article>
@@ -421,7 +421,7 @@
     <article eId="art_24">
       <num>Article 24</num>
       <paragraph eId="art_24__para_1">
-        <content><p>The European Parliament and the Council, acting by means of regulations in accordance with the ordinary legislative procedure, shall adopt the provisions for the procedures and conditions required for a citizens' initiative within the meaning of <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_11">Article 11 of the Treaty on European Union</ref>, including the minimum number of Member States from which such citizens must come.</p></content>
+        <content><p>The European Parliament and the Council, acting by means of regulations in accordance with the ordinary legislative procedure, shall adopt the provisions for the procedures and conditions required for a citizens' initiative within the meaning of <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_11">Article 11 of the Treaty on European Union</ref>, including the minimum number of Member States from which such citizens must come.</p></content>
       </paragraph>
       <paragraph eId="art_24__para_2">
         <content><p>Every citizen of the Union shall have the right to petition the European Parliament in accordance with <ref href="#art_227">Article 227</ref>.</p></content>
@@ -430,7 +430,7 @@
         <content><p>Every citizen of the Union may apply to the Ombudsman established in accordance with <ref href="#art_228">Article 228</ref>.</p></content>
       </paragraph>
       <paragraph eId="art_24__para_4">
-        <content><p>Every citizen of the Union may write to any of the institutions or bodies referred to in this Article or in <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_13">Article 13 of the Treaty on European Union</ref> in one of the languages mentioned in <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_55__para_1">Article 55(1) of the Treaty on European Union</ref> and have an answer in the same language.</p></content>
+        <content><p>Every citizen of the Union may write to any of the institutions or bodies referred to in this Article or in <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_13">Article 13 of the Treaty on European Union</ref> in one of the languages mentioned in <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_55__para_1">Article 55(1) of the Treaty on European Union</ref> and have an answer in the same language.</p></content>
       </paragraph>
     </article>
     <article eId="art_25">
@@ -1393,7 +1393,7 @@
         <num>3.</num>
         <intro><p>Where a member of the Council considers that a draft directive as referred to in paragraph 2 would affect fundamental aspects of its criminal justice system, it may request that the draft directive be referred to the European Council. In that case, the ordinary legislative procedure shall be suspended. After discussion, and in case of a consensus, the European Council shall, within four months of this suspension, refer the draft back to the Council, which shall terminate the suspension of the ordinary legislative procedure.</p></intro>
         <subparagraph eId="art_82__para_3__subpara_4">
-          <content><p>Within the same timeframe, in case of disagreement, and if at least nine Member States wish to establish enhanced cooperation on the basis of the draft directive concerned, they shall notify the European Parliament, the Council and the Commission accordingly. In such a case, the authorisation to proceed with enhanced cooperation referred to in <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_20__para_2">Article 20(2) of the Treaty on European Union</ref> and <ref href="#art_329">Article 329</ref>(1) of this Treaty shall be deemed to be granted and the provisions on enhanced cooperation shall apply.</p></content>
+          <content><p>Within the same timeframe, in case of disagreement, and if at least nine Member States wish to establish enhanced cooperation on the basis of the draft directive concerned, they shall notify the European Parliament, the Council and the Commission accordingly. In such a case, the authorisation to proceed with enhanced cooperation referred to in <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_20__para_2">Article 20(2) of the Treaty on European Union</ref> and <ref href="#art_329">Article 329</ref>(1) of this Treaty shall be deemed to be granted and the provisions on enhanced cooperation shall apply.</p></content>
         </subparagraph>
       </paragraph>
     </article>
@@ -1417,7 +1417,7 @@
         <num>3.</num>
         <intro><p>Where a member of the Council considers that a draft directive as referred to in paragraph 1 or 2 would affect fundamental aspects of its criminal justice system, it may request that the draft directive be referred to the European Council. In that case, the ordinary legislative procedure shall be suspended. After discussion, and in case of a consensus, the European Council shall, within four months of this suspension, refer the draft back to the Council, which shall terminate the suspension of the ordinary legislative procedure.</p></intro>
         <subparagraph eId="art_83__para_3__subpara_3">
-          <content><p>Within the same timeframe, in case of disagreement, and if at least nine Member States wish to establish enhanced cooperation on the basis of the draft directive concerned, they shall notify the European Parliament, the Council and the Commission accordingly. In such a case, the authorisation to proceed with enhanced cooperation referred to in <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_20__para_2">Article 20(2) of the Treaty on European Union</ref> and <ref href="#art_329">Article 329</ref>(1) of this Treaty shall be deemed to be granted and the provisions on enhanced cooperation shall apply.</p></content>
+          <content><p>Within the same timeframe, in case of disagreement, and if at least nine Member States wish to establish enhanced cooperation on the basis of the draft directive concerned, they shall notify the European Parliament, the Council and the Commission accordingly. In such a case, the authorisation to proceed with enhanced cooperation referred to in <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_20__para_2">Article 20(2) of the Treaty on European Union</ref> and <ref href="#art_329">Article 329</ref>(1) of this Treaty shall be deemed to be granted and the provisions on enhanced cooperation shall apply.</p></content>
         </subparagraph>
       </paragraph>
     </article>
@@ -1465,7 +1465,7 @@
           <content><p>In the absence of unanimity in the Council, a group of at least nine Member States may request that the draft regulation be referred to the European Council. In that case, the procedure in the Council shall be suspended. After discussion, and in case of a consensus, the European Council shall, within four months of this suspension, refer the draft back to the Council for adoption.</p></content>
         </subparagraph>
         <subparagraph eId="art_86__para_1__subpara_2">
-          <content><p>Within the same timeframe, in case of disagreement, and if at least nine Member States wish to establish enhanced cooperation on the basis of the draft regulation concerned, they shall notify the European Parliament, the Council and the Commission accordingly. In such a case, the authorisation to proceed with enhanced cooperation referred to in <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_20__para_2">Article 20(2) of the Treaty on European Union</ref> and <ref href="#art_329">Article 329</ref>(1) of this Treaty shall be deemed to be granted and the provisions on enhanced cooperation shall apply.</p></content>
+          <content><p>Within the same timeframe, in case of disagreement, and if at least nine Member States wish to establish enhanced cooperation on the basis of the draft regulation concerned, they shall notify the European Parliament, the Council and the Commission accordingly. In such a case, the authorisation to proceed with enhanced cooperation referred to in <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_20__para_2">Article 20(2) of the Treaty on European Union</ref> and <ref href="#art_329">Article 329</ref>(1) of this Treaty shall be deemed to be granted and the provisions on enhanced cooperation shall apply.</p></content>
         </subparagraph>
       </paragraph>
       <paragraph eId="art_86__para_2">
@@ -1510,7 +1510,7 @@
           <content><p>In case of the absence of unanimity in the Council, a group of at least nine Member States may request that the draft measures be referred to the European Council. In that case, the procedure in the Council shall be suspended. After discussion, and in case of a consensus, the European Council shall, within four months of this suspension, refer the draft back to the Council for adoption.</p></content>
         </subparagraph>
         <subparagraph eId="art_87__para_3__subpara_2">
-          <content><p>Within the same timeframe, in case of disagreement, and if at least nine Member States wish to establish enhanced cooperation on the basis of the draft measures concerned, they shall notify the European Parliament, the Council and the Commission accordingly. In such a case, the authorisation to proceed with enhanced cooperation referred to in <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_20__para_2">Article 20(2) of the Treaty on European Union</ref> and <ref href="#art_329">Article 329</ref>(1) of this Treaty shall be deemed to be granted and the provisions on enhanced cooperation shall apply.</p></content>
+          <content><p>Within the same timeframe, in case of disagreement, and if at least nine Member States wish to establish enhanced cooperation on the basis of the draft measures concerned, they shall notify the European Parliament, the Council and the Commission accordingly. In such a case, the authorisation to proceed with enhanced cooperation referred to in <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_20__para_2">Article 20(2) of the Treaty on European Union</ref> and <ref href="#art_329">Article 329</ref>(1) of this Treaty shall be deemed to be granted and the provisions on enhanced cooperation shall apply.</p></content>
         </subparagraph>
         <subparagraph eId="art_87__para_3__subpara_3">
           <content><p>The specific procedure provided for in the second and third subparagraphs shall not apply to acts which constitute a development of the Schengen acquis.</p></content>
@@ -2021,7 +2021,7 @@
       <num>Article 119</num>
       <paragraph eId="art_119__para_1">
         <num>1.</num>
-        <content><p>For the purposes set out in <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_3">Article 3 of the Treaty on European Union</ref>, the activities of the Member States and the Union shall include, as provided in the Treaties, the adoption of an economic policy which is based on the close coordination of Member States' economic policies, on the internal market and on the definition of common objectives, and conducted in accordance with the principle of an open market economy with free competition.</p></content>
+        <content><p>For the purposes set out in <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_3">Article 3 of the Treaty on European Union</ref>, the activities of the Member States and the Union shall include, as provided in the Treaties, the adoption of an economic policy which is based on the close coordination of Member States' economic policies, on the internal market and on the definition of common objectives, and conducted in accordance with the principle of an open market economy with free competition.</p></content>
       </paragraph>
       <paragraph eId="art_119__para_2">
         <num>2.</num>
@@ -2035,7 +2035,7 @@
     <article eId="art_120">
       <num>Article 120</num>
       <paragraph eId="art_120__para_1">
-        <content><p>Member States shall conduct their economic policies with a view to contributing to the achievement of the objectives of the Union, as defined in <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_3">Article 3 of the Treaty on European Union</ref>, and in the context of the broad guidelines referred to in <ref href="#art_121">Article 121</ref>(2). The Member States and the Union shall act in accordance with the principle of an open market economy with free competition, favouring an efficient allocation of resources, and in compliance with the principles set out in <ref href="#art_119">Article 119</ref>.</p></content>
+        <content><p>Member States shall conduct their economic policies with a view to contributing to the achievement of the objectives of the Union, as defined in <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_3">Article 3 of the Treaty on European Union</ref>, and in the context of the broad guidelines referred to in <ref href="#art_121">Article 121</ref>(2). The Member States and the Union shall act in accordance with the principle of an open market economy with free competition, favouring an efficient allocation of resources, and in compliance with the principles set out in <ref href="#art_119">Article 119</ref>.</p></content>
       </paragraph>
     </article>
     <article eId="art_121">
@@ -2238,7 +2238,7 @@
       <num>Article 127</num>
       <paragraph eId="art_127__para_1">
         <num>1.</num>
-        <content><p>The primary objective of the European System of Central Banks (hereinafter referred to as 'the ESCB') shall be to maintain price stability. Without prejudice to the objective of price stability, the ESCB shall support the general economic policies in the Union with a view to contributing to the achievement of the objectives of the Union as laid down in <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_3">Article 3 of the Treaty on European Union</ref>. The ESCB shall act in accordance with the principle of an open market economy with free competition, favouring an efficient allocation of resources, and in compliance with the principles set out in <ref href="#art_119">Article 119</ref>.</p></content>
+        <content><p>The primary objective of the European System of Central Banks (hereinafter referred to as 'the ESCB') shall be to maintain price stability. Without prejudice to the objective of price stability, the ESCB shall support the general economic policies in the Union with a view to contributing to the achievement of the objectives of the Union as laid down in <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_3">Article 3 of the Treaty on European Union</ref>. The ESCB shall act in accordance with the principle of an open market economy with free competition, favouring an efficient allocation of resources, and in compliance with the principles set out in <ref href="#art_119">Article 119</ref>.</p></content>
       </paragraph>
       <paragraph eId="art_127__para_2">
         <num>2.</num>
@@ -2661,7 +2661,7 @@
     <article eId="art_145">
       <num>Article 145</num>
       <paragraph eId="art_145__para_1">
-        <content><p>Member States and the Union shall, in accordance with this Title, work towards developing a coordinated strategy for employment and particularly for promoting a skilled, trained and adaptable workforce and labour markets responsive to economic change with a view to achieving the objectives defined in <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_3">Article 3 of the Treaty on European Union</ref>.</p></content>
+        <content><p>Member States and the Union shall, in accordance with this Title, work towards developing a coordinated strategy for employment and particularly for promoting a skilled, trained and adaptable workforce and labour markets responsive to economic change with a view to achieving the objectives defined in <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_3">Article 3 of the Treaty on European Union</ref>.</p></content>
       </paragraph>
     </article>
     <article eId="art_146">
@@ -3931,7 +3931,7 @@
       </paragraph>
       <paragraph eId="art_209__para_2">
         <num>2.</num>
-        <intro><p>The Union may conclude with third countries and competent international organisations any agreement helping to achieve the objectives referred to in <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_21">Article 21 of the Treaty on European Union</ref> and in <ref href="#art_208">Article 208</ref> of this Treaty.</p></intro>
+        <intro><p>The Union may conclude with third countries and competent international organisations any agreement helping to achieve the objectives referred to in <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_21">Article 21 of the Treaty on European Union</ref> and in <ref href="#art_208">Article 208</ref> of this Treaty.</p></intro>
         <subparagraph eId="art_209__para_2__subpara_1">
           <content><p>The first subparagraph shall be without prejudice to Member States' competence to negotiate in international bodies and to conclude agreements.</p></content>
         </subparagraph>
@@ -3998,7 +3998,7 @@
       </paragraph>
       <paragraph eId="art_214__para_4">
         <num>4.</num>
-        <intro><p>The Union may conclude with third countries and competent international organisations any agreement helping to achieve the objectives referred to in paragraph 1 and in <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_21">Article 21 of the Treaty on European Union</ref>.</p></intro>
+        <intro><p>The Union may conclude with third countries and competent international organisations any agreement helping to achieve the objectives referred to in paragraph 1 and in <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_21">Article 21 of the Treaty on European Union</ref>.</p></intro>
         <subparagraph eId="art_214__para_4__subpara_1">
           <content><p>The first subparagraph shall be without prejudice to Member States' competence to negotiate in international bodies and to conclude agreements.</p></content>
         </subparagraph>
@@ -4207,7 +4207,7 @@
       </paragraph>
       <paragraph eId="art_222__para_3">
         <num>3.</num>
-        <intro><p>The arrangements for the implementation by the Union of the solidarity clause shall be defined by a decision adopted by the Council acting on a joint proposal by the Commission and the High Representative of the Union for Foreign Affairs and Security Policy. The Council shall act in accordance with <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_31__para_1">Article 31(1) of the Treaty on European Union</ref> where this decision has defence implications. The European Parliament shall be informed.</p></intro>
+        <intro><p>The arrangements for the implementation by the Union of the solidarity clause shall be defined by a decision adopted by the Council acting on a joint proposal by the Commission and the High Representative of the Union for Foreign Affairs and Security Policy. The Council shall act in accordance with <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_31__para_1">Article 31(1) of the Treaty on European Union</ref> where this decision has defence implications. The European Parliament shall be informed.</p></intro>
         <subparagraph eId="art_222__para_3__subpara_1">
           <content><p>For the purposes of this paragraph and without prejudice to <ref href="#art_240">Article 240</ref>, the Council shall be assisted by the Political and Security Committee with the support of the structures developed in the context of the common security and defence policy and by the Committee referred to in <ref href="#art_71">Article 71</ref>; the two committees shall, if necessary, submit joint opinions.</p></content>
         </subparagraph>
@@ -4234,7 +4234,7 @@
     <article eId="art_224">
       <num>Article 224</num>
       <paragraph eId="art_224__para_1">
-        <content><p>The European Parliament and the Council, acting in accordance with the ordinary legislative procedure, by means of regulations, shall lay down the regulations governing political parties at European level referred to in <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_10__para_4">Article 10(4) of the Treaty on European Union</ref> and in particular the rules regarding their funding.</p></content>
+        <content><p>The European Parliament and the Council, acting in accordance with the ordinary legislative procedure, by means of regulations, shall lay down the regulations governing political parties at European level referred to in <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_10__para_4">Article 10(4) of the Treaty on European Union</ref> and in particular the rules regarding their funding.</p></content>
       </paragraph>
     </article>
     <article eId="art_225">
@@ -4340,7 +4340,7 @@
         <content><p>If a motion of censure on the activities of the Commission is tabled before it, the European Parliament shall not vote thereon until at least three days after the motion has been tabled and only by open vote.</p></content>
       </paragraph>
       <paragraph eId="art_234__para_2">
-        <content><p>If the motion of censure is carried by a two-thirds majority of the votes cast, representing a majority of the component Members of the European Parliament, the members of the Commission shall resign as a body and the High Representative of the Union for Foreign Affairs and Security Policy shall resign from duties that he or she carries out in the Commission. They shall remain in office and continue to deal with current business until they are replaced in accordance with <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_17">Article 17 of the Treaty on European Union</ref>. In this case, the term of office of the members of the Commission appointed to replace them shall expire on the date on which the term of office of the members of the Commission obliged to resign as a body would have expired.</p></content>
+        <content><p>If the motion of censure is carried by a two-thirds majority of the votes cast, representing a majority of the component Members of the European Parliament, the members of the Commission shall resign as a body and the High Representative of the Union for Foreign Affairs and Security Policy shall resign from duties that he or she carries out in the Commission. They shall remain in office and continue to deal with current business until they are replaced in accordance with <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_17">Article 17 of the Treaty on European Union</ref>. In this case, the term of office of the members of the Commission appointed to replace them shall expire on the date on which the term of office of the members of the Commission obliged to resign as a body would have expired.</p></content>
       </paragraph>
     </article>
     <article eId="art_235">
@@ -4349,7 +4349,7 @@
         <num>1.</num>
         <intro><p>Where a vote is taken, any member of the European Council may also act on behalf of not more than one other member.</p></intro>
         <subparagraph eId="art_235__para_1__subpara_1">
-          <content><p><ref href="/akn/eu/act/celex/12016M-TXT/!main~art_16__para_4">Article 16(4) of the Treaty on European Union</ref> and <ref href="#art_238">Article 238</ref>(2) of this Treaty shall apply to the European Council when it is acting by a qualified majority. Where the European Council decides by vote, its President and the President of the Commission shall not take part in the vote.</p></content>
+          <content><p><ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_16__para_4">Article 16(4) of the Treaty on European Union</ref> and <ref href="#art_238">Article 238</ref>(2) of this Treaty shall apply to the European Council when it is acting by a qualified majority. Where the European Council decides by vote, its President and the President of the Commission shall not take part in the vote.</p></content>
         </subparagraph>
         <subparagraph eId="art_235__para_1__subpara_2">
           <content><p>Abstentions by members present in person or represented shall not prevent the adoption by the European Council of acts which require unanimity.</p></content>
@@ -4374,11 +4374,11 @@
         <intro><p>The European Council shall adopt by a qualified majority:</p></intro>
         <point eId="art_236__para_1__point_a">
           <num>(a)</num>
-          <content><p>a decision establishing the list of Council configurations, other than those of the General Affairs Council and of the Foreign Affairs Council, in accordance with <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_16__para_6">Article 16(6) of the Treaty on European Union</ref>;</p></content>
+          <content><p>a decision establishing the list of Council configurations, other than those of the General Affairs Council and of the Foreign Affairs Council, in accordance with <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_16__para_6">Article 16(6) of the Treaty on European Union</ref>;</p></content>
         </point>
         <point eId="art_236__para_1__point_b">
           <num>(b)</num>
-          <content><p>a decision on the Presidency of Council configurations, other than that of Foreign Affairs, in accordance with <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_16__para_9">Article 16(9) of the Treaty on European Union</ref>.</p></content>
+          <content><p>a decision on the Presidency of Council configurations, other than that of Foreign Affairs, in accordance with <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_16__para_9">Article 16(9) of the Treaty on European Union</ref>.</p></content>
         </point>
       </paragraph>
     </article>
@@ -4396,7 +4396,7 @@
       </paragraph>
       <paragraph eId="art_238__para_2">
         <num>2.</num>
-        <content><p>By way of derogation from <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_16__para_4">Article 16(4) of the Treaty on European Union</ref>, as from 1 November 2014 and subject to the provisions laid down in the Protocol on transitional provisions, where the Council does not act on a proposal from the Commission or from the High Representative of the Union for Foreign Affairs and Security Policy, the qualified majority shall be defined as at least 72 % of the members of the Council, representing Member States comprising at least 65 % of the population of the Union.</p></content>
+        <content><p>By way of derogation from <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_16__para_4">Article 16(4) of the Treaty on European Union</ref>, as from 1 November 2014 and subject to the provisions laid down in the Protocol on transitional provisions, where the Council does not act on a proposal from the Commission or from the High Representative of the Union for Foreign Affairs and Security Policy, the qualified majority shall be defined as at least 72 % of the members of the Council, representing Member States comprising at least 65 % of the population of the Union.</p></content>
       </paragraph>
       <paragraph eId="art_238__para_3">
         <num>3.</num>
@@ -4463,7 +4463,7 @@
     <article eId="art_244">
       <num>Article 244</num>
       <paragraph eId="art_244__para_1">
-        <intro><p>In accordance with <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_17__para_5">Article 17(5) of the Treaty on European Union</ref>, the Members of the Commission shall be chosen on the basis of a system of rotation established unanimously by the European Council and on the basis of the following principles:</p></intro>
+        <intro><p>In accordance with <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_17__para_5">Article 17(5) of the Treaty on European Union</ref>, the Members of the Commission shall be chosen on the basis of a system of rotation established unanimously by the European Council and on the basis of the following principles:</p></intro>
         <point eId="art_244__para_1__point_a">
           <num>(a)</num>
           <content><p>Member States shall be treated on a strictly equal footing as regards determination of the sequence of, and the time spent by, their nationals as members of the Commission; consequently, the difference between the total number of terms of office held by nationals of any given pair of Member States may never be more than one;</p></content>
@@ -4489,19 +4489,19 @@
         <content><p>Apart from normal replacement, or death, the duties of a Member of the Commission shall end when he resigns or is compulsorily retired.</p></content>
       </paragraph>
       <paragraph eId="art_246__para_2">
-        <content><p>A vacancy caused by resignation, compulsory retirement or death shall be filled for the remainder of the Member's term of office by a new Member of the same nationality appointed by the Council, by common accord with the President of the Commission, after consulting the European Parliament and in accordance with the criteria set out in the second subparagraph of <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_17__para_3">Article 17(3) of the Treaty on European Union</ref>.</p></content>
+        <content><p>A vacancy caused by resignation, compulsory retirement or death shall be filled for the remainder of the Member's term of office by a new Member of the same nationality appointed by the Council, by common accord with the President of the Commission, after consulting the European Parliament and in accordance with the criteria set out in the second subparagraph of <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_17__para_3">Article 17(3) of the Treaty on European Union</ref>.</p></content>
       </paragraph>
       <paragraph eId="art_246__para_3">
         <content><p>The Council may, acting unanimously on a proposal from the President of the Commission, decide that such a vacancy need not be filled, in particular when the remainder of the Member's term of office is short.</p></content>
       </paragraph>
       <paragraph eId="art_246__para_4">
-        <content><p>In the event of resignation, compulsory retirement or death, the President shall be replaced for the remainder of his term of office. The procedure laid down in the first subparagraph of <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_17__para_7">Article 17(7) of the Treaty on European Union</ref> shall be applicable for the replacement of the President.</p></content>
+        <content><p>In the event of resignation, compulsory retirement or death, the President shall be replaced for the remainder of his term of office. The procedure laid down in the first subparagraph of <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_17__para_7">Article 17(7) of the Treaty on European Union</ref> shall be applicable for the replacement of the President.</p></content>
       </paragraph>
       <paragraph eId="art_246__para_5">
-        <content><p>In the event of resignation, compulsory retirement or death, the High Representative of the Union for Foreign Affairs and Security Policy shall be replaced, for the remainder of his or her term of office, in accordance with <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_18__para_1">Article 18(1) of the Treaty on European Union</ref>.</p></content>
+        <content><p>In the event of resignation, compulsory retirement or death, the High Representative of the Union for Foreign Affairs and Security Policy shall be replaced, for the remainder of his or her term of office, in accordance with <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_18__para_1">Article 18(1) of the Treaty on European Union</ref>.</p></content>
       </paragraph>
       <paragraph eId="art_246__para_6">
-        <content><p>In the case of the resignation of all the Members of the Commission, they shall remain in office and continue to deal with current business until they have been replaced, for the remainder of their term of office, in accordance with <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_17">Article 17 of the Treaty on European Union</ref>.</p></content>
+        <content><p>In the case of the resignation of all the Members of the Commission, they shall remain in office and continue to deal with current business until they have been replaced, for the remainder of their term of office, in accordance with <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_17">Article 17 of the Treaty on European Union</ref>.</p></content>
       </paragraph>
     </article>
     <article eId="art_247">
@@ -4513,7 +4513,7 @@
     <article eId="art_248">
       <num>Article 248</num>
       <paragraph eId="art_248__para_1">
-        <content><p>Without prejudice to <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_18__para_4">Article 18(4) of the Treaty on European Union</ref>, the responsibilities incumbent upon the Commission shall be structured and allocated among its members by its President, in accordance with <ref href="#art_17">Article 17</ref>(6) of that Treaty. The President may reshuffle the allocation of those responsibilities during the Commission's term of office. The Members of the Commission shall carry out the duties devolved upon them by the President under his authority.</p></content>
+        <content><p>Without prejudice to <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_18__para_4">Article 18(4) of the Treaty on European Union</ref>, the responsibilities incumbent upon the Commission shall be structured and allocated among its members by its President, in accordance with <ref href="#art_17">Article 17</ref>(6) of that Treaty. The President may reshuffle the allocation of those responsibilities during the Commission's term of office. The Members of the Commission shall carry out the duties devolved upon them by the President under his authority.</p></content>
       </paragraph>
     </article>
     <article eId="art_249">
@@ -4796,7 +4796,7 @@
     <article eId="art_269">
       <num>Article 269</num>
       <paragraph eId="art_269__para_1">
-        <content><p>The Court of Justice shall have jurisdiction to decide on the legality of an act adopted by the European Council or by the Council pursuant to <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_7">Article 7 of the Treaty on European Union</ref> solely at the request of the Member State concerned by a determination of the European Council or of the Council and in respect solely of the procedural stipulations contained in that Article.</p></content>
+        <content><p>The Court of Justice shall have jurisdiction to decide on the legality of an act adopted by the European Council or by the Council pursuant to <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_7">Article 7 of the Treaty on European Union</ref> solely at the request of the Member State concerned by a determination of the European Council or of the Council and in respect solely of the procedural stipulations contained in that Article.</p></content>
       </paragraph>
       <paragraph eId="art_269__para_2">
         <content><p>Such a request must be made within one month from the date of such determination. The Court shall rule within one month from the date of the request.</p></content>
@@ -4854,7 +4854,7 @@
         <content><p>The Court of Justice of the European Union shall not have jurisdiction with respect to the provisions relating to the common foreign and security policy nor with respect to acts adopted on the basis of those provisions.</p></content>
       </paragraph>
       <paragraph eId="art_275__para_2">
-        <content><p>However, the Court shall have jurisdiction to monitor compliance with <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_40">Article 40 of the Treaty on European Union</ref> and to rule on proceedings, brought in accordance with the conditions laid down in the fourth paragraph of <ref href="#art_263">Article 263</ref> of this Treaty, reviewing the legality of decisions providing for restrictive measures against natural or legal persons adopted by the Council on the basis of Chapter 2 of Title V of the Treaty on European Union.</p></content>
+        <content><p>However, the Court shall have jurisdiction to monitor compliance with <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_40">Article 40 of the Treaty on European Union</ref> and to rule on proceedings, brought in accordance with the conditions laid down in the fourth paragraph of <ref href="#art_263">Article 263</ref> of this Treaty, reviewing the legality of decisions providing for restrictive measures against natural or legal persons adopted by the Council on the basis of Chapter 2 of Title V of the Treaty on European Union.</p></content>
       </paragraph>
     </article>
     <article eId="art_276">
@@ -6025,7 +6025,7 @@
       </paragraph>
       <paragraph eId="art_352__para_2">
         <num>2.</num>
-        <content><p>Using the procedure for monitoring the subsidiarity principle referred to in <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_5__para_3">Article 5(3) of the Treaty on European Union</ref>, the Commission shall draw national Parliaments' attention to proposals based on this Article.</p></content>
+        <content><p>Using the procedure for monitoring the subsidiarity principle referred to in <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_5__para_3">Article 5(3) of the Treaty on European Union</ref>, the Commission shall draw national Parliaments' attention to proposals based on this Article.</p></content>
       </paragraph>
       <paragraph eId="art_352__para_3">
         <num>3.</num>
@@ -6039,7 +6039,7 @@
     <article eId="art_353">
       <num>Article 353</num>
       <paragraph eId="art_353__para_1">
-        <intro><p><ref href="/akn/eu/act/celex/12016M-TXT/!main~art_48__para_7">Article 48(7) of the Treaty on European Union</ref> shall not apply to the following Articles:</p></intro>
+        <intro><p><ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_48__para_7">Article 48(7) of the Treaty on European Union</ref> shall not apply to the following Articles:</p></intro>
         <indent eId="art_353__para_1__indent_1">
           <num>-</num>
           <content><p><ref href="#art_311">Article 311</ref>, third and fourth paragraphs,</p></content>
@@ -6061,22 +6061,22 @@
     <article eId="art_354">
       <num>Article 354</num>
       <paragraph eId="art_354__para_1">
-        <content><p>For the purposes of <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_7">Article 7 of the Treaty on European Union</ref> on the suspension of certain rights resulting from Union membership, the member of the European Council or of the Council representing the Member State in question shall not take part in the vote and the Member State in question shall not be counted in the calculation of the one third or four fifths of Member States referred to in paragraphs 1 and 2 of that Article. Abstentions by members present in person or represented shall not prevent the adoption of decisions referred to in paragraph 2 of that Article.</p></content>
+        <content><p>For the purposes of <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_7">Article 7 of the Treaty on European Union</ref> on the suspension of certain rights resulting from Union membership, the member of the European Council or of the Council representing the Member State in question shall not take part in the vote and the Member State in question shall not be counted in the calculation of the one third or four fifths of Member States referred to in paragraphs 1 and 2 of that Article. Abstentions by members present in person or represented shall not prevent the adoption of decisions referred to in paragraph 2 of that Article.</p></content>
       </paragraph>
       <paragraph eId="art_354__para_2">
-        <content><p>For the adoption of the decisions referred to in paragraphs 3 and 4 of <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_7">Article 7 of the Treaty on European Union</ref>, a qualified majority shall be defined in accordance with <ref href="#art_238">Article 238</ref>(3)(b) of this Treaty.</p></content>
+        <content><p>For the adoption of the decisions referred to in paragraphs 3 and 4 of <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_7">Article 7 of the Treaty on European Union</ref>, a qualified majority shall be defined in accordance with <ref href="#art_238">Article 238</ref>(3)(b) of this Treaty.</p></content>
       </paragraph>
       <paragraph eId="art_354__para_3">
-        <content><p>Where, following a decision to suspend voting rights adopted pursuant to paragraph 3 of <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_7">Article 7 of the Treaty on European Union</ref>, the Council acts by a qualified majority on the basis of a provision of the Treaties, that qualified majority shall be defined in accordance with <ref href="#art_238">Article 238</ref>(3)(b) of this Treaty, or, where the Council acts on a proposal from the Commission or from the High Representative of the Union for Foreign Affairs and Security Policy, in accordance with <ref href="#art_238">Article 238</ref>(3)(a).</p></content>
+        <content><p>Where, following a decision to suspend voting rights adopted pursuant to paragraph 3 of <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_7">Article 7 of the Treaty on European Union</ref>, the Council acts by a qualified majority on the basis of a provision of the Treaties, that qualified majority shall be defined in accordance with <ref href="#art_238">Article 238</ref>(3)(b) of this Treaty, or, where the Council acts on a proposal from the Commission or from the High Representative of the Union for Foreign Affairs and Security Policy, in accordance with <ref href="#art_238">Article 238</ref>(3)(a).</p></content>
       </paragraph>
       <paragraph eId="art_354__para_4">
-        <content><p>For the purposes of <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_7">Article 7 of the Treaty on European Union</ref>, the European Parliament shall act by a two-thirds majority of the votes cast, representing the majority of its component Members.</p></content>
+        <content><p>For the purposes of <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_7">Article 7 of the Treaty on European Union</ref>, the European Parliament shall act by a two-thirds majority of the votes cast, representing the majority of its component Members.</p></content>
       </paragraph>
     </article>
     <article eId="art_355">
       <num>Article 355</num>
       <paragraph eId="art_355__para_1">
-        <content><p>In addition to the provisions of <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_52">Article 52 of the Treaty on European Union</ref> relating to the territorial scope of the Treaties, the following provisions shall apply:</p></content>
+        <content><p>In addition to the provisions of <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_52">Article 52 of the Treaty on European Union</ref> relating to the territorial scope of the Treaties, the following provisions shall apply:</p></content>
       </paragraph>
       <paragraph eId="art_355__para_2">
         <num>2.</num>
@@ -6095,7 +6095,7 @@
       </paragraph>
       <paragraph eId="art_355__para_5">
         <num>5.</num>
-        <intro><p>Notwithstanding <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_52">Article 52 of the Treaty on European Union</ref> and paragraphs 1 to 4 of this Article:</p></intro>
+        <intro><p>Notwithstanding <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_52">Article 52 of the Treaty on European Union</ref> and paragraphs 1 to 4 of this Article:</p></intro>
         <point eId="art_355__para_5__point_a">
           <num>(a)</num>
           <content><p>the Treaties shall not apply to the Faeroe Islands;</p></content>
@@ -6132,7 +6132,7 @@
     <article eId="art_358">
       <num>Article 358</num>
       <paragraph eId="art_358__para_1">
-        <content><p>The provisions of <ref href="/akn/eu/act/celex/12016M-TXT/!main~art_55">Article 55 of the Treaty on European Union</ref> shall apply to this Treaty.</p></content>
+        <content><p>The provisions of <ref href="/akn/eu/act/celex/2009/12016M-TXT/!main~art_55">Article 55 of the Treaty on European Union</ref> shall apply to this Treaty.</p></content>
       </paragraph>
     </article>
     <hcontainer eId="preamble" name="preamble">

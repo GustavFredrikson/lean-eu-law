@@ -5,7 +5,7 @@ Needs lxml (pip install lxml). The schema is loaded from disk only; network acce
 Usage:
     python3 tools/akn_validate.py <file-or-dir> [...]
 Exit code 1 if any file fails. Also checks that every eId is unique within its document and that every
-internal href="#..." points at an eId in the same document.
+local href="#..." points at an eId in the same document (except <ref class="unresolved-...">).
 """
 import os
 import sys
@@ -45,10 +45,14 @@ def main():
             errors.append(f"duplicate eId: {sorted(dup)[:5]}")
         eidset = set(eids)
         missing = []
-        for ref in doc.iter(f"{NS}ref"):
-            h = ref.get("href", "")
-            if h.startswith("#") and h[1:] and h[1:] not in eidset and "unresolved" not in (ref.get("class") or ""):
-                missing.append(h)
+        for el in doc.iter():
+            h = el.get("href") or ""
+            if not (h.startswith("#") and h[1:]) or h[1:] in eidset:
+                continue
+            classes = (el.get("class") or "").split()
+            if el.tag == f"{NS}ref" and any(c.startswith("unresolved-") for c in classes):
+                continue  # reference the parser could not resolve; marked as such
+            missing.append(h)
         if missing:
             dangling += len(missing)
             errors.append(f"internal href to a missing eId (not marked unresolved): {missing[:5]}")

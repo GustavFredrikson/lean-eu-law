@@ -25,7 +25,8 @@ Akoma Ntoso.
   (for example "Lawfulness of processing"), but `tools/eu_parse.py` does not keep them, so the export has none.
 - Points are flat. Sub-points such as `(i)` sit beside `(a)`, not under it, as in `tools/eu_parse.py`.
 - Structure comes from fixed-rule parsing of the corpus Markdown, not from the Official Journal. Annexes,
-  recitals, footnotes and tables are not in the parsed text model and are not exported. About 1,060 acts have
+  recitals and footnotes are not in the parsed text model and are not exported. Table rows that the corpus keeps
+  inside an article are exported as plain paragraph text, without table structure. About 1,060 acts have
   no article files in the corpus; their whole text is one `<hcontainer name="text">`.
 - The parser keeps only the first of two subdivisions with the same path, so a little text can be missing.
 - In about 2,300 articles (for example amending articles that quote numbered text) the parser's paths do not nest in
@@ -34,7 +35,7 @@ Akoma Ntoso.
 - References are those of `tools/eu_refs.py`, the same ones the Lean proofs use. Some are resolved to the wrong
   act, for example a citation inside an amending article that the rules resolve to the amending act itself.
 - FRBR: Work URI `/akn/eu/act/<regulation|directive|decision>/<year>/<number>` for sector-3 CELEX ids, else
-  `/akn/eu/act/celex/<CELEX>`. The year is the CELEX / official-number year, which can differ from the adoption
+  `/akn/eu/act/celex/<year>/<CELEX>`. The year is the CELEX / official-number year, which can differ from the adoption
   year (Regulation 1/2003 was adopted on 16 December 2002). CELEX is in `FRBRalias`. The Work date is the adoption
   date, the Expression date is the latest consolidated version in the corpus (sentinel dates such as 1001-01-01 are
   skipped, and the `name` says which date was used), the Manifestation date is the corpus snapshot (2026-11-03).

@@ -73,7 +73,8 @@ jobs:
           s = json.load(open("build/akn/akn_summary.json"))
           checks = {
               "every proved fault marked": s["distinct_faults_marked"] == s["faults_total"] and not s["faults_not_marked"],
-              "every extracted reference placed": s["refs_placed"] == s["refs_in_input"],
+              "no fault-key collisions": s["fault_key_collisions"] == 0,
+              "every extracted reference placed": s["refs_placed"] == s["refs_in_input_all_acts"],
           }
           for name, ok in checks.items():
               print(("PASS " if ok else "FAIL ") + name)

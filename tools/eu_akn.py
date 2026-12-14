@@ -19,6 +19,7 @@ Structure is act > article > paragraph > point/subparagraph/indent. The corpus h
 section level and no article headings, so the export has none either. A reference to a repealed act that is
 in results/faults.jsonl becomes <ref class="repealed-target" lel:fault="<fault id>">.
 """
+import datetime
 import json
 import os
 import re
@@ -63,9 +64,10 @@ def work_uri(act):
     m = CELEX_SEC3_RE.match(act.get("celex") or "")
     if m:
         return f"/akn/eu/act/{DOCTYPE[m.group(2)]}/{m.group(1)}/{int(m.group(3))}"
+    year = act.get("year") or 0
     if act.get("celex"):
-        return f"/akn/eu/act/celex/{safe(act['celex'])}"
-    return f"/akn/eu/act/id/{safe(act['id'])}"
+        return f"/akn/eu/act/celex/{year}/{safe(act['celex'])}"
+    return f"/akn/eu/act/id/{year}/{safe(act['id'])}"
 
 
 def doc_name(act):
@@ -95,9 +97,18 @@ def full_eid(art_id, path):
     return f"{a}__{path_eid(path)}" if path else a
 
 
+SENTINEL_DATES = {"1001-01-01"}  # placeholder used by the corpus for unknown dates
+
+
 def good_date(v):
-    """ISO date from the corpus, rejecting sentinels such as 1001-01-01 (EU acts start in 1951)."""
-    return bool(v) and bool(ISO_RE.match(v)) and "1951-01-01" <= v <= "2100-12-31"
+    """A real calendar date from the corpus, not a sentinel (older signature dates such as 1949 are kept)."""
+    if not v or not ISO_RE.match(v) or v in SENTINEL_DATES or not "1900-01-01" <= v <= "2100-12-31":
+        return False
+    try:
+        datetime.date.fromisoformat(v)
+    except ValueError:
+        return False
+    return True
 
 
 def first_date(*pairs):
@@ -119,14 +130,16 @@ class Exporter:
                 self.acts[a["id"]] = a
         # Proved faults keyed like gen_lean.py de-duplicates them: (citing site, cited act).
         self.faults = {}
+        self.fault_ids_all = set()  # every reference-fault id in the committed list, before keying
         with open(os.path.join(repo, "results", "faults.jsonl"), encoding="utf-8") as f:
             for line in f:
                 r = json.loads(line)
                 if r.get("family") != "reference":
                     continue
+                self.fault_ids_all.add(r["id"])
                 self.faults[self.fault_key(r["result"], (r["src_act"], r["src_par"], r["src_path"]),
                                            (r["dst_act"], r["dst_par"], r["dst_path"]))] = r
-        self.fault_ids_all = {f["id"] for f in self.faults.values()}
+        self.fault_key_collisions = len(self.fault_ids_all) - len({f["id"] for f in self.faults.values()})
         self.refs_total = Counter()  # citing act -> number of refs in refs.jsonl
         self.refs = defaultdict(list)  # (act, art, path) -> refs
         with open(os.path.join(b, "refs.jsonl"), encoding="utf-8") as f:
@@ -154,7 +167,7 @@ class Exporter:
         if da == src_act:
             return f"#{frag}" if frag else "#"
         a = self.acts.get(da)
-        base = work_uri(a) if a else f"/akn/eu/act/id/{safe(da)}"
+        base = work_uri(a) if a else f"/akn/eu/act/id/0/{safe(da)}"
         return f"{base}/!main~{frag}" if frag else f"{base}/!main"
 
     def inline(self, act_id, art_id, path, text, shift):
@@ -347,12 +360,14 @@ class Exporter:
         summary = {
             "acts_exported": self.stats["acts_exported"],
             "refs_in_input": sum(self.refs_total[a] for a in exported),
+            "refs_in_input_all_acts": sum(self.refs_total.values()),
             "refs_placed": self.stats["refs_placed"],
             "refs_ok": self.stats["refs_ok"],
             "refs_marked_repealed_target": self.stats["refs_marked_repealed_target"],
             "distinct_faults_marked": len(self.fault_ids_marked),
             "faults_in_exported_acts": len(expected),
             "faults_total": len(self.fault_ids_all),
+            "fault_key_collisions": self.fault_key_collisions,
             "faults_not_marked": sorted(expected - self.fault_ids_marked),
             "refs_repealed_target_not_fault": self.stats["refs_repealed_target_not_fault"],
             "refs_unresolved": {k[5:]: v for k, v in sorted(self.stats.items())
