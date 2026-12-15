@@ -91,12 +91,14 @@ appears) and deploys `docs/` to GitHub Pages. See [REPRODUCE.md](REPRODUCE.md) f
 
 ## VLRS
 
-[`vlrs/`](vlrs/README.md) gives each row of `results/faults.jsonl` a dated row of
-[VLRS](https://github.com/checkablelaw/vlrs), a draft standard for dated, checkable references in law. Each row
-adds the day the citing act took effect and the day the cited act ended, read from Cellar's metadata, so a fault
-says whether the reference broke after it was made or was dead from the start. Rows whose end rests on an AI
-model's reading of the repealing act, unchecked by a person, are in their own file,
-`vlrs/results/faults_ai_read_unproved.jsonl`. The rows are checkable by hand with
+[`vlrs/`](vlrs/README.md) restates the 18,452 rows of `results/faults.jsonl` in the columns of
+[VLRS](https://github.com/checkablelaw/vlrs), a draft standard for dated, checkable references in law: 1,150 cite an
+act still in force and are no fault, and of the other 17,302, 17,189 give the day the citing act took effect and
+13,443 the day the cited act ended, so those faults say whether the reference broke after it was made or was dead
+from the start. The days come from Cellar's metadata, except 1,141 ends taken from the repealing act's text (1,014
+read by an AI model, 127 from a repeal clause a program found), and 3,859 rows stay undetermined; the 1,803 rows
+that rest on a model's reading, unchecked by a person, are in `vlrs/results/faults_ai_read_unproved.jsonl`. The rows
+are checkable by hand with
 [Checkable CLI](https://github.com/checkablelaw/checkable-cli), as `vlrs/README.md` says. They claim no conformance
 level: they reach Level 1 only once VLRS has an annex for Cellar.
 

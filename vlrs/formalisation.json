@@ -33,7 +33,7 @@
     {
       "file": "results/faults.jsonl",
       "basis": "mechanical",
-      "note": "Rows dated from Cellar's metadata, some with the day a repeal clause names, found by a program."
+      "note": "Rows dated from Cellar's metadata, some with the day a repeal clause names, found by a program. Some explanations quote an AI model's reading that agrees with Cellar's end, settles no end or gives no day; those rows' dates follow the mechanical rule, not the reading."
     },
     {
       "file": "results/faults_ai_read_unproved.jsonl",
