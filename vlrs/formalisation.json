@@ -29,6 +29,23 @@
   ],
   "prover": "none (Cellar metadata lookups)",
   "results": "results/",
+  "result_files": [
+    {
+      "file": "results/faults.jsonl",
+      "basis": "mechanical",
+      "note": "Rows dated from Cellar's metadata, some with the day a repeal clause names, found by a program."
+    },
+    {
+      "file": "results/faults_ai_read_unproved.jsonl",
+      "basis": "reading",
+      "note": "Rows whose end rests on an AI model's reading of the repealing act. No person has checked them."
+    },
+    {
+      "file": "results/not-faults.csv",
+      "basis": "mechanical",
+      "note": "Rows whose target Cellar flags in force on as_of: no fault."
+    }
+  ],
   "licence": {
     "data": "CC0-1.0"
   }
