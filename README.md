@@ -41,7 +41,9 @@ These are kept strictly apart:
 - **Unproved candidates** ([`results/candidates.jsonl`](results/candidates.jsonl)). References to an article or
   subdivision (`noArt` / `noSub`) not found in the parsed text. Many are misreadings. They are not faults until a person
   checks them.
-- **AI-flagged contradictions: none.** The pipeline uses fixed rules only and makes no calls to a language model.
+- **AI-flagged contradictions: none.** The pipeline uses fixed rules only and makes no calls to a language model. The
+  one exception is [`vlrs/results/faults_ai_read_unproved.jsonl`](vlrs/results/faults_ai_read_unproved.jsonl): its end
+  dates rest on an AI model's reading of the repealing acts, made outside this pipeline and not checked by a person.
 
 ## What is in it
 

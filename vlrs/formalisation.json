@@ -33,12 +33,12 @@
     {
       "file": "results/faults.jsonl",
       "basis": "mechanical",
-      "note": "Rows dated from Cellar's metadata, some with the day a repeal clause names, found by a program. Some explanations quote an AI model's reading that agrees with Cellar's end, settles no end or gives no day; those rows' dates follow the mechanical rule, not the reading."
+      "note": "Rows dated from Cellar's metadata, some with the day a repeal clause names, found by a program. No row quotes or rests on an AI model's reading."
     },
     {
       "file": "results/faults_ai_read_unproved.jsonl",
       "basis": "reading",
-      "note": "Rows whose end rests on an AI model's reading of the repealing act. No person has checked them."
+      "note": "Rows whose end rests on an AI model's reading of the repealing act. No person has checked them. read_by, from the 0.1.0-beta.2 draft, says a model read it, and which model and on what day where that was recorded."
     },
     {
       "file": "results/not-faults.csv",
