@@ -18,7 +18,7 @@ The 3,859 undetermined rows: Cellar states several ends of validity for the targ
 
 ## What the rows rest on
 
-- Dates come from Cellar's metadata, read on 11 December 2026: entry into force, document date, end of validity, in-force flag and the acts that repealed the target. Every row carries the caveat `windows_as_stated_now`.
+- Dates come from Cellar's metadata: entry into force, document date, end of validity, in-force flag and the acts that repealed the target. The 18,452 rows of the three files rest on 15,806 metadata answers, 10,516 read on 11 December 2026 and 5,290 on 12 December, and on the English texts of 42 repealing acts, 18 read on 11 December and 24 on 13 December. Every row carries the caveat `windows_as_stated_now`.
 - S is the earliest date Cellar lists as an entry into force that falls on or after the act's own date. The act's own date is the latest of its document date, the date its title prints and 18 April 1951. Cellar lists application dates under the same property, some of them before the act, and placeholders such as 1001-01-01 and 1002-02-02; none of these is taken as S.
 - Where Cellar lists several dates on or after the act's own date (885 source acts, a count from the register cache that the published files don't carry), S takes the earliest. Nobody has labelled those dates as entry into force or application, so where an application date falls between adoption and entry into force, S is that date.
 - The level is the act, not the article: S is the source act's, and the end is the target act's. Where a reference came into the source by a later amendment, S is earlier than the day the reference was made.
