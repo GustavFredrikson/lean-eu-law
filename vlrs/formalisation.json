@@ -1,0 +1,52 @@
+{
+  "jurisdiction": "EU",
+  "scope": [
+    "regulations",
+    "directives",
+    "decisions"
+  ],
+  "as_of": "2026-12-11",
+  "as_known_on": "2026-12-11",
+  "sources": [
+    {
+      "name": "lean-eu-law, proved faults",
+      "url": "https://github.com/GustavFredrikson/lean-eu-law",
+      "commit": "b6e8ae52e89fa0f2d51a2c779df9f63ddd77fa6f",
+      "file": "results/faults.jsonl",
+      "sha256": "b32ee31faecc639473ca18765141f9fa8cbcc803b32923ded3d5085feeb44301",
+      "retrieved": "2026-12-11"
+    },
+    {
+      "name": "Cellar, the Publications Office of the European Union, SPARQL endpoint",
+      "register": "cellar",
+      "url": "https://publications.europa.eu/webapi/rdf/sparql",
+      "retrieved": "2026-12-13",
+      "note": "Act metadata: entry into force, document date, end of validity, in-force flag, repealed by. Rows with basis reading take the target's end from the repealing act's English text, served by Cellar's content negotiation."
+    }
+  ],
+  "levels": [
+    "references"
+  ],
+  "prover": "none (Cellar metadata lookups)",
+  "results": "results/",
+  "result_files": [
+    {
+      "file": "results/faults.jsonl",
+      "basis": "mechanical",
+      "note": "Rows dated from Cellar's metadata, some with the day a repeal clause names, found by a program. No row quotes or rests on an AI model's reading."
+    },
+    {
+      "file": "results/faults_ai_read_unproved.jsonl",
+      "basis": "reading",
+      "note": "Rows whose end rests on an AI model's reading of the repealing act. No person has checked them. read_by, from the 0.1.0-beta.2 draft, says a model read it, and which model and on what day where that was recorded."
+    },
+    {
+      "file": "results/not-faults.csv",
+      "basis": "mechanical",
+      "note": "Rows whose target Cellar flags in force on as_of: no fault."
+    }
+  ],
+  "licence": {
+    "data": "CC0-1.0"
+  }
+}

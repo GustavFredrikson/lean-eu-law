@@ -41,7 +41,9 @@ These are kept strictly apart:
 - **Unproved candidates** ([`results/candidates.jsonl`](results/candidates.jsonl)). References to an article or
   subdivision (`noArt` / `noSub`) not found in the parsed text. Many are misreadings. They are not faults until a person
   checks them.
-- **AI-flagged contradictions: none.** The pipeline uses fixed rules only and makes no calls to a language model.
+- **AI-flagged contradictions: none.** The pipeline uses fixed rules only and makes no calls to a language model. The
+  one exception is [`vlrs/results/faults_ai_read_unproved.jsonl`](vlrs/results/faults_ai_read_unproved.jsonl): its end
+  dates rest on an AI model's reading of the repealing acts, made outside this pipeline and not checked by a person.
 
 ## What is in it
 
@@ -160,6 +162,19 @@ python3 tools/as_of.py 2018-05-24 directive-1995-46  # point-in-time validity ch
 
 GitHub Actions runs `lake build` on every push (failing if `sorry`, `admit`, `native_decide`, or a custom `axiom`
 appears) and deploys `docs/` to GitHub Pages. See [REPRODUCE.md](REPRODUCE.md) for the full steps.
+
+## VLRS
+
+[`vlrs/`](vlrs/README.md) restates the 18,452 rows of `results/faults.jsonl` in the columns of
+[VLRS](https://github.com/checkablelaw/vlrs), a draft standard for dated, checkable references in law: 1,150 cite an
+act still in force and are no fault, and of the other 17,302, 17,189 give the day the citing act took effect and
+13,443 the day the cited act ended, so those faults say whether the reference broke after it was made or was dead
+from the start. The days come from Cellar's metadata, except 1,141 ends taken from the repealing act's text (1,014
+read by an AI model, 127 from a repeal clause a program found), and 3,859 rows stay undetermined; the 1,803 rows
+that rest on a model's reading, unchecked by a person, are in `vlrs/results/faults_ai_read_unproved.jsonl`. The rows
+are checkable by hand with
+[Checkable CLI](https://github.com/checkablelaw/checkable-cli), as `vlrs/README.md` says. They claim no conformance
+level: they reach Level 1 only once VLRS has an annex for Cellar.
 
 ## Credit
 
