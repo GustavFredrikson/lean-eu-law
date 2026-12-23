@@ -1,1 +1,8 @@
-lxml==6.1.0
+# Validator dependency for tools/akn_validate.py (CI jobs akn-tests and akoma-ntoso).
+# Pinned with hashes: pip install --only-binary ":all:" --require-hashes -r tools/requirements-akn.txt
+# Hashes: CPython 3.12 manylinux x86_64 and macOS wheels of lxml 6.1.0, from https://pypi.org/pypi/lxml/6.1.0/json
+lxml==6.1.0 \
+    --hash=sha256:9147d8e386ec3b82c3b15d88927f734f565b0aaadef7def562b853adca45784a \
+    --hash=sha256:bc783ee3147e60a25aa0445ea82b3e8aabb83b240f2b95d32cb75587ff781814 \
+    --hash=sha256:d2f17a16cd8751e8eb233a7e41aecdf8e511712e00088bf9be455f604cd0d28d \
+    --hash=sha256:f0cea5b1d3e6e77d71bd2b9972eb2446221a69dc52bb0b9c3c6f6e5700592d93
