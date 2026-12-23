@@ -57,8 +57,13 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install lxml
-        run: pip install -r tools/requirements-akn.txt
+      - name: Install lxml (pinned by hash)
+        run: python -m pip install --only-binary ":all:" --require-hashes -r tools/requirements-akn.txt
+
+      - name: Check the vendored XSD files
+        run: |
+          echo "6f61fe84cbb6f8cb0e8418cd67b74a63da9990e6573b5a3491f623184f45c4fd  schemas/akn/akomantoso30.xsd" | sha256sum -c
+          echo "61960fb3131e38022caad5360e2f33a3382578ab3c80cd58bd74320ede61b20c  schemas/akn/xml.xsd" | sha256sum -c
 
       - name: Akoma Ntoso round-trip and exporter unit tests
         run: python3 -m unittest discover -s tests/akn -v
@@ -76,8 +81,13 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install lxml
-        run: pip install -r tools/requirements-akn.txt
+      - name: Install lxml (pinned by hash)
+        run: python -m pip install --only-binary ":all:" --require-hashes -r tools/requirements-akn.txt
+
+      - name: Check the vendored XSD files
+        run: |
+          echo "6f61fe84cbb6f8cb0e8418cd67b74a63da9990e6573b5a3491f623184f45c4fd  schemas/akn/akomantoso30.xsd" | sha256sum -c
+          echo "61960fb3131e38022caad5360e2f33a3382578ab3c80cd58bd74320ede61b20c  schemas/akn/xml.xsd" | sha256sum -c
 
       - name: Validate the committed 5-act sample against the OASIS Akoma Ntoso 3.0 XSD
         run: python3 tools/akn_validate.py akn/sample
